@@ -29,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added `VK_KHR_device_address_commands` device extension (#1034)
 - Added `VK_NV_partitioned_acceleration_structure` device extension (#1035)
 - Added `VK_KHR_fragment_shading_rate` device extension (#1063)
+- Added `core::fmt::Debug` implementations for `Device`, `Instance`, and `Entry` (#1062)
 
 ### Changed
 
