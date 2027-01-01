@@ -1347,6 +1347,24 @@ pub fn generate_extension_commands<'a>(
         }
     }
 
+    let deprecatedby = extension.deprecatedby.as_ref().map(|e| {
+        let e = format!("Deprecated by {e}");
+        quote!(#[deprecated = #e])
+    });
+    let deprecatedby_doc = extension.deprecatedby.as_ref().map(|e| {
+        let e = format!("Deprecated by {e}");
+        quote!(#[doc = ""] #[doc = #e])
+    });
+    // TODO: Include `promotedto`?
+    let obsoletedby = extension.obsoletedby.as_ref().map(|e| {
+        let e = format!("Obsoleted by {e}");
+        quote!(#[deprecated = #e])
+    });
+    let obsoletedby_doc = extension.obsoletedby.as_ref().map(|e| {
+        let e = format!("Obsoleted by {e}");
+        quote!(#[doc = ""] #[doc = #e])
+    });
+
     let instance_fp = (!instance_commands.is_empty()).then(|| {
         let instance_ident = format_ident!("InstanceFn");
 
@@ -1365,6 +1383,8 @@ pub fn generate_extension_commands<'a>(
 
         (fp, quote! {
             #[doc = #doc]
+            #deprecatedby_doc
+            #obsoletedby_doc
             #[derive(Clone)]
             pub struct Instance {
                 pub(crate) fp: InstanceFn,
@@ -1372,6 +1392,8 @@ pub fn generate_extension_commands<'a>(
             }
 
             impl Instance {
+                #deprecatedby
+                #obsoletedby
                 pub fn load(entry: &crate::Entry, instance: &crate::Instance) -> Self {
                     let handle = instance.handle;
                     let fp = InstanceFn::load(|name| unsafe {
@@ -1411,6 +1433,8 @@ pub fn generate_extension_commands<'a>(
 
         (fp, quote! {
             #[doc = #doc]
+            #deprecatedby_doc
+            #obsoletedby_doc
             #[derive(Clone)]
             pub struct Device {
                 pub(crate) fp: DeviceFn,
@@ -1418,6 +1442,8 @@ pub fn generate_extension_commands<'a>(
             }
 
             impl Device {
+                #deprecatedby
+                #obsoletedby
                 pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                     let handle = device.handle;
                     let fp = DeviceFn::load(|name| unsafe {
@@ -1465,16 +1491,6 @@ pub fn generate_extension_commands<'a>(
         .provisional
         .then(|| quote!(#[cfg(feature = "provisional")]));
 
-    let deprecatedby = extension.deprecatedby.as_ref().map(|e| {
-        let e = format!("Deprecated by {e}");
-        quote!(#[deprecated = #e])
-    });
-    // TODO: Include `promotedto`?
-    let obsoletedby = extension.obsoletedby.as_ref().map(|e| {
-        let e = format!("Obsoleted by {e}");
-        quote!(#[deprecated = #e])
-    });
-
     ExtensionCommands {
         vendor,
         raw: quote! {
@@ -1491,13 +1507,18 @@ pub fn generate_extension_commands<'a>(
         },
         high_level: quote! {
             #[doc = #full_extension_name]
+            #deprecatedby_doc
+            #obsoletedby_doc
             #provisional
-            #deprecatedby
-            #obsoletedby
             pub mod #extension_ident {
                 #hl_imports
 
-                pub use {crate::vk::#spec_version_ident as SPEC_VERSION, crate::vk::#name_ident as NAME};
+                #deprecatedby
+                #obsoletedby
+                pub const NAME: &::core::ffi::CStr = #c_name_ident;
+                #deprecatedby
+                #obsoletedby
+                pub const SPEC_VERSION: u32 = #v;
 
                 #hl_instance_fp
                 #hl_device_fp
