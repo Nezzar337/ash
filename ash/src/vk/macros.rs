@@ -144,6 +144,12 @@ macro_rules! define_handle {
             }
         }
         $(#[$cfgs])?
+        impl $crate::vk::DispatchableHandle for $name {
+            fn from_raw_ptr(x: *mut u8) -> Self {
+                Self(x)
+            }
+        }
+        $(#[$cfgs])?
         unsafe impl Send for $name {}
         $(#[$cfgs])?
         unsafe impl Sync for $name {}
