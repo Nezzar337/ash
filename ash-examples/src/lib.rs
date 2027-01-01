@@ -17,8 +17,9 @@ use ash::{
     vk, Device, Entry, Instance,
 };
 use winit::{
-    event::{ElementState, Event, KeyEvent, WindowEvent},
-    event_loop::{ControlFlow, EventLoop},
+    application::ApplicationHandler,
+    event::{ElementState, KeyEvent, WindowEvent},
+    event_loop::{ActiveEventLoop, ControlFlow, EventLoop},
     keyboard::{Key, NamedKey},
     platform::run_on_demand::EventLoopExtRunOnDemand,
     raw_window_handle::{HasDisplayHandle, HasWindowHandle},
@@ -169,58 +170,105 @@ pub struct ExampleBase {
 
 impl ExampleBase {
     pub fn render_loop<F: Fn(usize)>(&self, f: F) -> Result<(), impl Error> {
-        self.event_loop.borrow_mut().run_on_demand(|event, elwp| {
-            elwp.set_control_flow(ControlFlow::Poll);
-            match event {
-                Event::WindowEvent {
-                    event:
-                        WindowEvent::CloseRequested
-                        | WindowEvent::KeyboardInput {
-                            event:
-                                KeyEvent {
-                                    state: ElementState::Pressed,
-                                    logical_key: Key::Named(NamedKey::Escape),
-                                    ..
-                                },
-                            ..
-                        },
-                    ..
-                } => {
-                    elwp.exit();
-                }
-                Event::AboutToWait => {
-                    let mut frame_index = self.frame_index.borrow_mut();
+        struct RenderLoop<'a, F: Fn(usize)> {
+            base: &'a ExampleBase,
+            f: F,
+        }
 
-                    // The fence from 3 frames ago, that will also be signaled this frame
-                    let draw_commands_reuse_fence =
-                        self.draw_commands_reuse_fences[*frame_index % MAX_FRAME_LATENCY];
-                    unsafe {
-                        self.device
-                            .wait_for_fences(&[draw_commands_reuse_fence], true, u64::MAX)
+        impl<F: Fn(usize)> ApplicationHandler for RenderLoop<'_, F> {
+            fn resumed(&mut self, _event_loop: &ActiveEventLoop) {}
+
+            fn window_event(
+                &mut self,
+                event_loop: &ActiveEventLoop,
+                _window_id: winit::window::WindowId,
+                event: WindowEvent,
+            ) {
+                match event {
+                    WindowEvent::CloseRequested
+                    | WindowEvent::KeyboardInput {
+                        event:
+                            KeyEvent {
+                                state: ElementState::Pressed,
+                                logical_key: Key::Named(NamedKey::Escape),
+                                ..
+                            },
+                        ..
+                    } => {
+                        event_loop.exit();
                     }
-                    .expect("Wait for fence failed.");
-
-                    unsafe { self.device.reset_fences(&[draw_commands_reuse_fence]) }
-                        .expect("Reset fences failed.");
-
-                    f(*frame_index);
-                    *frame_index += 1;
+                    _ => (),
                 }
-                _ => (),
             }
-        })
+
+            fn about_to_wait(&mut self, event_loop: &ActiveEventLoop) {
+                event_loop.set_control_flow(ControlFlow::Poll);
+                let mut frame_index = self.base.frame_index.borrow_mut();
+
+                // The fence from 3 frames ago, that will also be signaled this frame
+                let draw_commands_reuse_fence =
+                    self.base.draw_commands_reuse_fences[*frame_index % MAX_FRAME_LATENCY];
+                unsafe {
+                    self.base
+                        .device
+                        .wait_for_fences(&[draw_commands_reuse_fence], true, u64::MAX)
+                }
+                .expect("Wait for fence failed.");
+
+                unsafe { self.base.device.reset_fences(&[draw_commands_reuse_fence]) }
+                    .expect("Reset fences failed.");
+
+                (self.f)(*frame_index);
+                *frame_index += 1;
+            }
+        }
+
+        let mut event_loop = self.event_loop.borrow_mut();
+        event_loop.set_control_flow(ControlFlow::Poll);
+        let mut app = RenderLoop { base: self, f };
+        event_loop.run_app_on_demand(&mut app)
     }
 
     pub fn new(window_width: u32, window_height: u32) -> Result<Self, Box<dyn Error>> {
         unsafe {
-            let event_loop = EventLoop::new()?;
-            let window_attributes = WindowAttributes::default()
-                .with_title("Ash - Example")
-                .with_inner_size(winit::dpi::LogicalSize::new(
-                    f64::from(window_width),
-                    f64::from(window_height),
-                ));
-            let window = event_loop.create_window(window_attributes)?;
+            struct WindowInit {
+                window_attributes: Option<WindowAttributes>,
+                window: Option<Result<winit::window::Window, winit::error::OsError>>,
+            }
+
+            impl ApplicationHandler for WindowInit {
+                fn resumed(&mut self, event_loop: &ActiveEventLoop) {
+                    if let Some(attributes) = self.window_attributes.take() {
+                        self.window = Some(event_loop.create_window(attributes));
+                    }
+                    event_loop.exit();
+                }
+
+                fn window_event(
+                    &mut self,
+                    _event_loop: &ActiveEventLoop,
+                    _window_id: winit::window::WindowId,
+                    _event: WindowEvent,
+                ) {
+                }
+            }
+
+            let mut event_loop = EventLoop::new()?;
+            let mut window_init = WindowInit {
+                window_attributes: Some(
+                    WindowAttributes::default()
+                        .with_title("Ash - Example")
+                        .with_inner_size(winit::dpi::LogicalSize::new(
+                            f64::from(window_width),
+                            f64::from(window_height),
+                        )),
+                ),
+                window: None,
+            };
+            event_loop.run_app_on_demand(&mut window_init)?;
+            let window = window_init
+                .window
+                .ok_or("Event loop exited without creating a window")??;
             let entry = Entry::linked();
             let app_name = c"VulkanTriangle";
 
