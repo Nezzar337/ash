@@ -6304,7 +6304,7 @@ pub const NV_DEDICATED_ALLOCATION_NAME: &CStr = c"VK_NV_dedicated_allocation";
 pub const NV_DEDICATED_ALLOCATION_SPEC_VERSION: u32 = 1u32;
 pub const EXT_TRANSFORM_FEEDBACK_NAME: &CStr = c"VK_EXT_transform_feedback";
 pub const EXT_TRANSFORM_FEEDBACK_SPEC_VERSION: u32 = 1u32;
-#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdBindTransformFeedbackBuffersEXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -6314,7 +6314,7 @@ pub type PFN_vkCmdBindTransformFeedbackBuffersEXT = unsafe extern "system" fn(
     p_offsets: *const DeviceSize,
     p_sizes: *const DeviceSize,
 );
-#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdBeginTransformFeedbackEXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -6323,7 +6323,7 @@ pub type PFN_vkCmdBeginTransformFeedbackEXT = unsafe extern "system" fn(
     p_counter_buffers: *const Buffer,
     p_counter_buffer_offsets: *const DeviceSize,
 );
-#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdEndTransformFeedbackEXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -6347,7 +6347,7 @@ pub type PFN_vkCmdEndQueryIndexedEXT = unsafe extern "system" fn(
     query: u32,
     index: u32,
 );
-#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdDrawIndirectByteCountEXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -8864,6 +8864,7 @@ pub type PFN_vkCmdBeginConditionalRendering2EXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
     p_conditional_rendering_begin: *const ConditionalRenderingBeginInfo2EXT<'_>,
 );
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdBindTransformFeedbackBuffers2EXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -8871,6 +8872,7 @@ pub type PFN_vkCmdBindTransformFeedbackBuffers2EXT = unsafe extern "system" fn(
     binding_count: u32,
     p_binding_infos: *const BindTransformFeedbackBuffer2InfoEXT<'_>,
 );
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdBeginTransformFeedback2EXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -8878,6 +8880,7 @@ pub type PFN_vkCmdBeginTransformFeedback2EXT = unsafe extern "system" fn(
     counter_range_count: u32,
     p_counter_infos: *const BindTransformFeedbackBuffer2InfoEXT<'_>,
 );
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdEndTransformFeedback2EXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -8885,6 +8888,7 @@ pub type PFN_vkCmdEndTransformFeedback2EXT = unsafe extern "system" fn(
     counter_range_count: u32,
     p_counter_infos: *const BindTransformFeedbackBuffer2InfoEXT<'_>,
 );
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdDrawIndirectByteCount2EXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
@@ -9605,6 +9609,7 @@ pub type PFN_vkCmdSetTessellationDomainOriginEXT = unsafe extern "system" fn(
     command_buffer: CommandBuffer,
     domain_origin: TessellationDomainOrigin,
 );
+#[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
 #[allow(non_camel_case_types)]
 pub type PFN_vkCmdSetRasterizationStreamEXT =
     unsafe extern "system" fn(command_buffer: CommandBuffer, rasterization_stream: u32);
