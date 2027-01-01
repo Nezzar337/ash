@@ -25,6 +25,7 @@ pub mod image_drm_format_modifier;
 pub mod mesh_shader;
 pub mod metal_objects;
 pub mod metal_surface;
+pub mod opacity_micromap;
 pub mod pipeline_properties;
 pub mod present_timing;
 pub mod private_data;
