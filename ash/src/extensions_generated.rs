@@ -90,8 +90,7 @@ pub mod amd {
                                 stringify!(cmd_draw_indirect_count_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndirectCountAMD\0");
+                        let cname = c"vkCmdDrawIndirectCountAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect_count_amd
@@ -114,9 +113,7 @@ pub mod amd {
                                 stringify!(cmd_draw_indexed_indirect_count_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawIndexedIndirectCountAMD\0",
-                        );
+                        let cname = c"vkCmdDrawIndexedIndirectCountAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indexed_indirect_count_amd
@@ -213,7 +210,7 @@ pub mod amd {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_shader_info_amd)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetShaderInfoAMD\0");
+                        let cname = c"vkGetShaderInfoAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             get_shader_info_amd
@@ -307,7 +304,7 @@ pub mod amd {
                                 stringify!(create_gpa_session_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateGpaSessionAMD\0");
+                        let cname = c"vkCreateGpaSessionAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             create_gpa_session_amd
@@ -326,8 +323,7 @@ pub mod amd {
                                 stringify!(destroy_gpa_session_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyGpaSessionAMD\0");
+                        let cname = c"vkDestroyGpaSessionAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_gpa_session_amd
@@ -345,8 +341,7 @@ pub mod amd {
                                 stringify!(set_gpa_device_clock_mode_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetGpaDeviceClockModeAMD\0");
+                        let cname = c"vkSetGpaDeviceClockModeAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             set_gpa_device_clock_mode_amd
@@ -364,8 +359,7 @@ pub mod amd {
                                 stringify!(get_gpa_device_clock_info_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetGpaDeviceClockInfoAMD\0");
+                        let cname = c"vkGetGpaDeviceClockInfoAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             get_gpa_device_clock_info_amd
@@ -383,8 +377,7 @@ pub mod amd {
                                 stringify!(cmd_begin_gpa_session_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginGpaSessionAMD\0");
+                        let cname = c"vkCmdBeginGpaSessionAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_gpa_session_amd
@@ -402,7 +395,7 @@ pub mod amd {
                                 stringify!(cmd_end_gpa_session_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEndGpaSessionAMD\0");
+                        let cname = c"vkCmdEndGpaSessionAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_gpa_session_amd
@@ -422,8 +415,7 @@ pub mod amd {
                                 stringify!(cmd_begin_gpa_sample_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginGpaSampleAMD\0");
+                        let cname = c"vkCmdBeginGpaSampleAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_gpa_sample_amd
@@ -442,7 +434,7 @@ pub mod amd {
                                 stringify!(cmd_end_gpa_sample_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEndGpaSampleAMD\0");
+                        let cname = c"vkCmdEndGpaSampleAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_gpa_sample_amd
@@ -460,8 +452,7 @@ pub mod amd {
                                 stringify!(get_gpa_session_status_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetGpaSessionStatusAMD\0");
+                        let cname = c"vkGetGpaSessionStatusAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             get_gpa_session_status_amd
@@ -482,8 +473,7 @@ pub mod amd {
                                 stringify!(get_gpa_session_results_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetGpaSessionResultsAMD\0");
+                        let cname = c"vkGetGpaSessionResultsAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             get_gpa_session_results_amd
@@ -501,7 +491,7 @@ pub mod amd {
                                 stringify!(reset_gpa_session_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkResetGpaSessionAMD\0");
+                        let cname = c"vkResetGpaSessionAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             reset_gpa_session_amd
@@ -519,8 +509,7 @@ pub mod amd {
                                 stringify!(cmd_copy_gpa_session_results_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyGpaSessionResultsAMD\0");
+                        let cname = c"vkCmdCopyGpaSessionResultsAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_gpa_session_results_amd
@@ -605,8 +594,7 @@ pub mod amd {
                                 stringify!(cmd_write_buffer_marker_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdWriteBufferMarkerAMD\0");
+                        let cname = c"vkCmdWriteBufferMarkerAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_buffer_marker_amd
@@ -627,8 +615,7 @@ pub mod amd {
                                 stringify!(cmd_write_buffer_marker2_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdWriteBufferMarker2AMD\0");
+                        let cname = c"vkCmdWriteBufferMarker2AMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_buffer_marker2_amd
@@ -716,7 +703,7 @@ pub mod amd {
                                 stringify!(set_local_dimming_amd)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkSetLocalDimmingAMD\0");
+                        let cname = c"vkSetLocalDimmingAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             set_local_dimming_amd
@@ -800,7 +787,7 @@ pub mod amd {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(anti_lag_update_amd)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkAntiLagUpdateAMD\0");
+                        let cname = c"vkAntiLagUpdateAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             anti_lag_update_amd
@@ -882,9 +869,7 @@ pub mod amdx {
                                 stringify!(create_execution_graph_pipelines_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateExecutionGraphPipelinesAMDX\0",
-                        );
+                        let cname = c"vkCreateExecutionGraphPipelinesAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             create_execution_graph_pipelines_amdx
@@ -903,9 +888,7 @@ pub mod amdx {
                                 stringify!(get_execution_graph_pipeline_scratch_size_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetExecutionGraphPipelineScratchSizeAMDX\0",
-                        );
+                        let cname = c"vkGetExecutionGraphPipelineScratchSizeAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_execution_graph_pipeline_scratch_size_amdx
@@ -925,9 +908,7 @@ pub mod amdx {
                                 stringify!(get_execution_graph_pipeline_node_index_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetExecutionGraphPipelineNodeIndexAMDX\0",
-                        );
+                        let cname = c"vkGetExecutionGraphPipelineNodeIndexAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_execution_graph_pipeline_node_index_amdx
@@ -947,9 +928,7 @@ pub mod amdx {
                                 stringify!(cmd_initialize_graph_scratch_memory_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdInitializeGraphScratchMemoryAMDX\0",
-                        );
+                        let cname = c"vkCmdInitializeGraphScratchMemoryAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_initialize_graph_scratch_memory_amdx
@@ -969,8 +948,7 @@ pub mod amdx {
                                 stringify!(cmd_dispatch_graph_amdx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDispatchGraphAMDX\0");
+                        let cname = c"vkCmdDispatchGraphAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_graph_amdx
@@ -990,9 +968,7 @@ pub mod amdx {
                                 stringify!(cmd_dispatch_graph_indirect_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDispatchGraphIndirectAMDX\0",
-                        );
+                        let cname = c"vkCmdDispatchGraphIndirectAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_graph_indirect_amdx
@@ -1012,9 +988,7 @@ pub mod amdx {
                                 stringify!(cmd_dispatch_graph_indirect_count_amdx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDispatchGraphIndirectCountAMDX\0",
-                        );
+                        let cname = c"vkCmdDispatchGraphIndirectCountAMDX";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_graph_indirect_count_amdx
@@ -1104,9 +1078,7 @@ pub mod android {
                                 stringify!(get_swapchain_gralloc_usage_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSwapchainGrallocUsageANDROID\0",
-                        );
+                        let cname = c"vkGetSwapchainGrallocUsageANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_gralloc_usage_android
@@ -1127,7 +1099,7 @@ pub mod android {
                                 stringify!(acquire_image_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkAcquireImageANDROID\0");
+                        let cname = c"vkAcquireImageANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_image_android
@@ -1148,9 +1120,7 @@ pub mod android {
                                 stringify!(queue_signal_release_image_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkQueueSignalReleaseImageANDROID\0",
-                        );
+                        let cname = c"vkQueueSignalReleaseImageANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_signal_release_image_android
@@ -1172,9 +1142,7 @@ pub mod android {
                                 stringify!(get_swapchain_gralloc_usage2_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSwapchainGrallocUsage2ANDROID\0",
-                        );
+                        let cname = c"vkGetSwapchainGrallocUsage2ANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_gralloc_usage2_android
@@ -1244,9 +1212,7 @@ pub mod android {
                                 stringify!(get_android_hardware_buffer_properties_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAndroidHardwareBufferPropertiesANDROID\0",
-                        );
+                        let cname = c"vkGetAndroidHardwareBufferPropertiesANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             get_android_hardware_buffer_properties_android
@@ -1265,9 +1231,7 @@ pub mod android {
                                 stringify!(get_memory_android_hardware_buffer_android)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryAndroidHardwareBufferANDROID\0",
-                        );
+                        let cname = c"vkGetMemoryAndroidHardwareBufferANDROID";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_android_hardware_buffer_android
@@ -1357,8 +1321,7 @@ pub mod arm {
                                 stringify!(cmd_set_dispatch_parameters_arm)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDispatchParametersARM\0");
+                        let cname = c"vkCmdSetDispatchParametersARM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_dispatch_parameters_arm
@@ -1433,9 +1396,7 @@ pub mod arm {
                                 stringify!(get_physical_device_external_tensor_properties_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceExternalTensorPropertiesARM\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceExternalTensorPropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_external_tensor_properties_arm
@@ -1503,7 +1464,7 @@ pub mod arm {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_tensor_arm)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateTensorARM\0");
+                        let cname = c"vkCreateTensorARM";
                         let val = _f(cname);
                         if val.is_null() {
                             create_tensor_arm
@@ -1519,7 +1480,7 @@ pub mod arm {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(destroy_tensor_arm)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroyTensorARM\0");
+                        let cname = c"vkDestroyTensorARM";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_tensor_arm
@@ -1539,7 +1500,7 @@ pub mod arm {
                                 stringify!(create_tensor_view_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateTensorViewARM\0");
+                        let cname = c"vkCreateTensorViewARM";
                         let val = _f(cname);
                         if val.is_null() {
                             create_tensor_view_arm
@@ -1558,8 +1519,7 @@ pub mod arm {
                                 stringify!(destroy_tensor_view_arm)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyTensorViewARM\0");
+                        let cname = c"vkDestroyTensorViewARM";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_tensor_view_arm
@@ -1578,9 +1538,7 @@ pub mod arm {
                                 stringify!(get_tensor_memory_requirements_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetTensorMemoryRequirementsARM\0",
-                        );
+                        let cname = c"vkGetTensorMemoryRequirementsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_tensor_memory_requirements_arm
@@ -1599,7 +1557,7 @@ pub mod arm {
                                 stringify!(bind_tensor_memory_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkBindTensorMemoryARM\0");
+                        let cname = c"vkBindTensorMemoryARM";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_tensor_memory_arm
@@ -1618,9 +1576,7 @@ pub mod arm {
                                 stringify!(get_device_tensor_memory_requirements_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceTensorMemoryRequirementsARM\0",
-                        );
+                        let cname = c"vkGetDeviceTensorMemoryRequirementsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_tensor_memory_requirements_arm
@@ -1635,7 +1591,7 @@ pub mod arm {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_copy_tensor_arm)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyTensorARM\0");
+                        let cname = c"vkCmdCopyTensorARM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_tensor_arm
@@ -1654,9 +1610,7 @@ pub mod arm {
                                 stringify!(get_tensor_opaque_capture_descriptor_data_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetTensorOpaqueCaptureDescriptorDataARM\0",
-                        );
+                        let cname = c"vkGetTensorOpaqueCaptureDescriptorDataARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_tensor_opaque_capture_descriptor_data_arm
@@ -1675,9 +1629,7 @@ pub mod arm {
                                 stringify!(get_tensor_view_opaque_capture_descriptor_data_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetTensorViewOpaqueCaptureDescriptorDataARM\0",
-                        );
+                        let cname = c"vkGetTensorViewOpaqueCaptureDescriptorDataARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_tensor_view_opaque_capture_descriptor_data_arm
@@ -1757,9 +1709,7 @@ pub mod arm {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceQueueFamilyDataGraphPropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_data_graph_properties_arm
@@ -1775,7 +1725,8 @@ pub mod arm {
                         ) {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_queue_family_data_graph_processing_engine_properties_arm)))
                         }
-                        let cname = CStr :: from_bytes_with_nul_unchecked (b"vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM\0") ;
+                        let cname =
+                            c"vkGetPhysicalDeviceQueueFamilyDataGraphProcessingEnginePropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_data_graph_processing_engine_properties_arm
@@ -1849,8 +1800,7 @@ pub mod arm {
                                 stringify!(create_data_graph_pipelines_arm)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateDataGraphPipelinesARM\0");
+                        let cname = c"vkCreateDataGraphPipelinesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             create_data_graph_pipelines_arm
@@ -1870,9 +1820,7 @@ pub mod arm {
                                 stringify!(create_data_graph_pipeline_session_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateDataGraphPipelineSessionARM\0",
-                        );
+                        let cname = c"vkCreateDataGraphPipelineSessionARM";
                         let val = _f(cname);
                         if val.is_null() {
                             create_data_graph_pipeline_session_arm
@@ -1896,9 +1844,7 @@ pub mod arm {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDataGraphPipelineSessionBindPointRequirementsARM\0",
-                        );
+                        let cname = c"vkGetDataGraphPipelineSessionBindPointRequirementsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_data_graph_pipeline_session_bind_point_requirements_arm
@@ -1917,9 +1863,7 @@ pub mod arm {
                                 stringify!(get_data_graph_pipeline_session_memory_requirements_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDataGraphPipelineSessionMemoryRequirementsARM\0",
-                        );
+                        let cname = c"vkGetDataGraphPipelineSessionMemoryRequirementsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_data_graph_pipeline_session_memory_requirements_arm
@@ -1938,9 +1882,7 @@ pub mod arm {
                                 stringify!(bind_data_graph_pipeline_session_memory_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkBindDataGraphPipelineSessionMemoryARM\0",
-                        );
+                        let cname = c"vkBindDataGraphPipelineSessionMemoryARM";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_data_graph_pipeline_session_memory_arm
@@ -1959,9 +1901,7 @@ pub mod arm {
                                 stringify!(destroy_data_graph_pipeline_session_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyDataGraphPipelineSessionARM\0",
-                        );
+                        let cname = c"vkDestroyDataGraphPipelineSessionARM";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_data_graph_pipeline_session_arm
@@ -1980,8 +1920,7 @@ pub mod arm {
                                 stringify!(cmd_dispatch_data_graph_arm)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDispatchDataGraphARM\0");
+                        let cname = c"vkCmdDispatchDataGraphARM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_data_graph_arm
@@ -2001,9 +1940,7 @@ pub mod arm {
                                 stringify!(get_data_graph_pipeline_available_properties_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDataGraphPipelineAvailablePropertiesARM\0",
-                        );
+                        let cname = c"vkGetDataGraphPipelineAvailablePropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_data_graph_pipeline_available_properties_arm
@@ -2023,9 +1960,7 @@ pub mod arm {
                                 stringify!(get_data_graph_pipeline_properties_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDataGraphPipelinePropertiesARM\0",
-                        );
+                        let cname = c"vkGetDataGraphPipelinePropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_data_graph_pipeline_properties_arm
@@ -2104,7 +2039,8 @@ pub mod arm {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_queue_family_data_graph_engine_operation_properties_arm)))
                         }
-                        let cname = CStr :: from_bytes_with_nul_unchecked (b"vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM\0") ;
+                        let cname =
+                            c"vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_data_graph_engine_operation_properties_arm
@@ -2185,9 +2121,8 @@ pub mod arm {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (enumerate_physical_device_queue_family_performance_counters_by_region_arm)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM\0",
-                        );
+                        let cname =
+                            c"vkEnumeratePhysicalDeviceQueueFamilyPerformanceCountersByRegionARM";
                         let val = _f(cname);
                         if val.is_null() {
                             enumerate_physical_device_queue_family_performance_counters_by_region_arm
@@ -2257,9 +2192,7 @@ pub mod arm {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM\0",
-                        );
+                        let cname = c"vkEnumeratePhysicalDeviceShaderInstrumentationMetricsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             enumerate_physical_device_shader_instrumentation_metrics_arm
@@ -2324,9 +2257,7 @@ pub mod arm {
                                 stringify!(create_shader_instrumentation_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateShaderInstrumentationARM\0",
-                        );
+                        let cname = c"vkCreateShaderInstrumentationARM";
                         let val = _f(cname);
                         if val.is_null() {
                             create_shader_instrumentation_arm
@@ -2345,9 +2276,7 @@ pub mod arm {
                                 stringify!(destroy_shader_instrumentation_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyShaderInstrumentationARM\0",
-                        );
+                        let cname = c"vkDestroyShaderInstrumentationARM";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_shader_instrumentation_arm
@@ -2365,9 +2294,7 @@ pub mod arm {
                                 stringify!(cmd_begin_shader_instrumentation_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginShaderInstrumentationARM\0",
-                        );
+                        let cname = c"vkCmdBeginShaderInstrumentationARM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_shader_instrumentation_arm
@@ -2384,9 +2311,7 @@ pub mod arm {
                                 stringify!(cmd_end_shader_instrumentation_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdEndShaderInstrumentationARM\0",
-                        );
+                        let cname = c"vkCmdEndShaderInstrumentationARM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_shader_instrumentation_arm
@@ -2407,9 +2332,7 @@ pub mod arm {
                                 stringify!(get_shader_instrumentation_values_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetShaderInstrumentationValuesARM\0",
-                        );
+                        let cname = c"vkGetShaderInstrumentationValuesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_shader_instrumentation_values_arm
@@ -2427,9 +2350,7 @@ pub mod arm {
                                 stringify!(clear_shader_instrumentation_metrics_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkClearShaderInstrumentationMetricsARM\0",
-                        );
+                        let cname = c"vkClearShaderInstrumentationMetricsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             clear_shader_instrumentation_metrics_arm
@@ -2519,9 +2440,8 @@ pub mod arm {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_queue_family_data_graph_optical_flow_image_formats_arm)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM\0",
-                        );
+                        let cname =
+                            c"vkGetPhysicalDeviceQueueFamilyDataGraphOpticalFlowImageFormatsARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_data_graph_optical_flow_image_formats_arm
@@ -2538,7 +2458,8 @@ pub mod arm {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_queue_family_data_graph_engine_operation_properties_arm)))
                         }
-                        let cname = CStr :: from_bytes_with_nul_unchecked (b"vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM\0") ;
+                        let cname =
+                            c"vkGetPhysicalDeviceQueueFamilyDataGraphEngineOperationPropertiesARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_data_graph_engine_operation_properties_arm
@@ -2626,9 +2547,7 @@ pub mod ext {
                                 stringify!(create_debug_report_callback_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateDebugReportCallbackEXT\0",
-                        );
+                        let cname = c"vkCreateDebugReportCallbackEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_debug_report_callback_ext
@@ -2647,9 +2566,7 @@ pub mod ext {
                                 stringify!(destroy_debug_report_callback_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyDebugReportCallbackEXT\0",
-                        );
+                        let cname = c"vkDestroyDebugReportCallbackEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_debug_report_callback_ext
@@ -2673,8 +2590,7 @@ pub mod ext {
                                 stringify!(debug_report_message_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDebugReportMessageEXT\0");
+                        let cname = c"vkDebugReportMessageEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             debug_report_message_ext
@@ -2751,8 +2667,7 @@ pub mod ext {
                                 stringify!(debug_marker_set_object_tag_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDebugMarkerSetObjectTagEXT\0");
+                        let cname = c"vkDebugMarkerSetObjectTagEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             debug_marker_set_object_tag_ext
@@ -2770,8 +2685,7 @@ pub mod ext {
                                 stringify!(debug_marker_set_object_name_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDebugMarkerSetObjectNameEXT\0");
+                        let cname = c"vkDebugMarkerSetObjectNameEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             debug_marker_set_object_name_ext
@@ -2789,8 +2703,7 @@ pub mod ext {
                                 stringify!(cmd_debug_marker_begin_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDebugMarkerBeginEXT\0");
+                        let cname = c"vkCmdDebugMarkerBeginEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_debug_marker_begin_ext
@@ -2807,8 +2720,7 @@ pub mod ext {
                                 stringify!(cmd_debug_marker_end_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDebugMarkerEndEXT\0");
+                        let cname = c"vkCmdDebugMarkerEndEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_debug_marker_end_ext
@@ -2826,8 +2738,7 @@ pub mod ext {
                                 stringify!(cmd_debug_marker_insert_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDebugMarkerInsertEXT\0");
+                        let cname = c"vkCmdDebugMarkerInsertEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_debug_marker_insert_ext
@@ -2906,9 +2817,7 @@ pub mod ext {
                                 stringify!(cmd_bind_transform_feedback_buffers_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBindTransformFeedbackBuffersEXT\0",
-                        );
+                        let cname = c"vkCmdBindTransformFeedbackBuffersEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_transform_feedback_buffers_ext
@@ -2929,9 +2838,7 @@ pub mod ext {
                                 stringify!(cmd_begin_transform_feedback_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginTransformFeedbackEXT\0",
-                        );
+                        let cname = c"vkCmdBeginTransformFeedbackEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_transform_feedback_ext
@@ -2952,8 +2859,7 @@ pub mod ext {
                                 stringify!(cmd_end_transform_feedback_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndTransformFeedbackEXT\0");
+                        let cname = c"vkCmdEndTransformFeedbackEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_transform_feedback_ext
@@ -2974,8 +2880,7 @@ pub mod ext {
                                 stringify!(cmd_begin_query_indexed_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginQueryIndexedEXT\0");
+                        let cname = c"vkCmdBeginQueryIndexedEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_query_indexed_ext
@@ -2995,8 +2900,7 @@ pub mod ext {
                                 stringify!(cmd_end_query_indexed_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndQueryIndexedEXT\0");
+                        let cname = c"vkCmdEndQueryIndexedEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_query_indexed_ext
@@ -3019,8 +2923,7 @@ pub mod ext {
                                 stringify!(cmd_draw_indirect_byte_count_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndirectByteCountEXT\0");
+                        let cname = c"vkCmdDrawIndirectByteCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect_byte_count_ext
@@ -3135,9 +3038,7 @@ pub mod ext {
                                 stringify!(cmd_begin_conditional_rendering_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginConditionalRenderingEXT\0",
-                        );
+                        let cname = c"vkCmdBeginConditionalRenderingEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_conditional_rendering_ext
@@ -3154,9 +3055,7 @@ pub mod ext {
                                 stringify!(cmd_end_conditional_rendering_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdEndConditionalRenderingEXT\0",
-                        );
+                        let cname = c"vkCmdEndConditionalRenderingEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_conditional_rendering_ext
@@ -3219,7 +3118,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(release_display_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkReleaseDisplayEXT\0");
+                        let cname = c"vkReleaseDisplayEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             release_display_ext
@@ -3287,8 +3186,7 @@ pub mod ext {
                                 stringify!(acquire_xlib_display_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireXlibDisplayEXT\0");
+                        let cname = c"vkAcquireXlibDisplayEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_xlib_display_ext
@@ -3308,8 +3206,7 @@ pub mod ext {
                                 stringify!(get_rand_r_output_display_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetRandROutputDisplayEXT\0");
+                        let cname = c"vkGetRandROutputDisplayEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_rand_r_output_display_ext
@@ -3377,9 +3274,7 @@ pub mod ext {
                                 stringify!(get_physical_device_surface_capabilities2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceCapabilities2EXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceCapabilities2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_capabilities2_ext
@@ -3449,8 +3344,7 @@ pub mod ext {
                                 stringify!(display_power_control_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDisplayPowerControlEXT\0");
+                        let cname = c"vkDisplayPowerControlEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             display_power_control_ext
@@ -3470,8 +3364,7 @@ pub mod ext {
                                 stringify!(register_device_event_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkRegisterDeviceEventEXT\0");
+                        let cname = c"vkRegisterDeviceEventEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             register_device_event_ext
@@ -3492,8 +3385,7 @@ pub mod ext {
                                 stringify!(register_display_event_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkRegisterDisplayEventEXT\0");
+                        let cname = c"vkRegisterDisplayEventEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             register_display_event_ext
@@ -3513,8 +3405,7 @@ pub mod ext {
                                 stringify!(get_swapchain_counter_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSwapchainCounterEXT\0");
+                        let cname = c"vkGetSwapchainCounterEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_counter_ext
@@ -3584,8 +3475,7 @@ pub mod ext {
                                 stringify!(cmd_set_discard_rectangle_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDiscardRectangleEXT\0");
+                        let cname = c"vkCmdSetDiscardRectangleEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_discard_rectangle_ext
@@ -3603,9 +3493,7 @@ pub mod ext {
                                 stringify!(cmd_set_discard_rectangle_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDiscardRectangleEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetDiscardRectangleEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_discard_rectangle_enable_ext
@@ -3623,9 +3511,7 @@ pub mod ext {
                                 stringify!(cmd_set_discard_rectangle_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDiscardRectangleModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetDiscardRectangleModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_discard_rectangle_mode_ext
@@ -3711,7 +3597,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(set_hdr_metadata_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkSetHdrMetadataEXT\0");
+                        let cname = c"vkSetHdrMetadataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_hdr_metadata_ext
@@ -3795,9 +3681,7 @@ pub mod ext {
                                 stringify!(create_debug_utils_messenger_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateDebugUtilsMessengerEXT\0",
-                        );
+                        let cname = c"vkCreateDebugUtilsMessengerEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_debug_utils_messenger_ext
@@ -3816,9 +3700,7 @@ pub mod ext {
                                 stringify!(destroy_debug_utils_messenger_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyDebugUtilsMessengerEXT\0",
-                        );
+                        let cname = c"vkDestroyDebugUtilsMessengerEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_debug_utils_messenger_ext
@@ -3838,8 +3720,7 @@ pub mod ext {
                                 stringify!(submit_debug_utils_message_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSubmitDebugUtilsMessageEXT\0");
+                        let cname = c"vkSubmitDebugUtilsMessageEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             submit_debug_utils_message_ext
@@ -3903,8 +3784,7 @@ pub mod ext {
                                 stringify!(set_debug_utils_object_name_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetDebugUtilsObjectNameEXT\0");
+                        let cname = c"vkSetDebugUtilsObjectNameEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_debug_utils_object_name_ext
@@ -3922,8 +3802,7 @@ pub mod ext {
                                 stringify!(set_debug_utils_object_tag_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetDebugUtilsObjectTagEXT\0");
+                        let cname = c"vkSetDebugUtilsObjectTagEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_debug_utils_object_tag_ext
@@ -3941,9 +3820,7 @@ pub mod ext {
                                 stringify!(queue_begin_debug_utils_label_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkQueueBeginDebugUtilsLabelEXT\0",
-                        );
+                        let cname = c"vkQueueBeginDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_begin_debug_utils_label_ext
@@ -3958,8 +3835,7 @@ pub mod ext {
                                 stringify!(queue_end_debug_utils_label_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkQueueEndDebugUtilsLabelEXT\0");
+                        let cname = c"vkQueueEndDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_end_debug_utils_label_ext
@@ -3977,9 +3853,7 @@ pub mod ext {
                                 stringify!(queue_insert_debug_utils_label_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkQueueInsertDebugUtilsLabelEXT\0",
-                        );
+                        let cname = c"vkQueueInsertDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_insert_debug_utils_label_ext
@@ -3997,8 +3871,7 @@ pub mod ext {
                                 stringify!(cmd_begin_debug_utils_label_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginDebugUtilsLabelEXT\0");
+                        let cname = c"vkCmdBeginDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_debug_utils_label_ext
@@ -4015,8 +3888,7 @@ pub mod ext {
                                 stringify!(cmd_end_debug_utils_label_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndDebugUtilsLabelEXT\0");
+                        let cname = c"vkCmdEndDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_debug_utils_label_ext
@@ -4034,8 +3906,7 @@ pub mod ext {
                                 stringify!(cmd_insert_debug_utils_label_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdInsertDebugUtilsLabelEXT\0");
+                        let cname = c"vkCmdInsertDebugUtilsLabelEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_insert_debug_utils_label_ext
@@ -4108,9 +3979,7 @@ pub mod ext {
                                 stringify!(get_physical_device_descriptor_size_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDescriptorSizeEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDescriptorSizeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_descriptor_size_ext
@@ -4177,8 +4046,7 @@ pub mod ext {
                                 stringify!(write_sampler_descriptors_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkWriteSamplerDescriptorsEXT\0");
+                        let cname = c"vkWriteSamplerDescriptorsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             write_sampler_descriptors_ext
@@ -4198,8 +4066,7 @@ pub mod ext {
                                 stringify!(write_resource_descriptors_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkWriteResourceDescriptorsEXT\0");
+                        let cname = c"vkWriteResourceDescriptorsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             write_resource_descriptors_ext
@@ -4217,8 +4084,7 @@ pub mod ext {
                                 stringify!(cmd_bind_sampler_heap_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindSamplerHeapEXT\0");
+                        let cname = c"vkCmdBindSamplerHeapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_sampler_heap_ext
@@ -4236,8 +4102,7 @@ pub mod ext {
                                 stringify!(cmd_bind_resource_heap_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindResourceHeapEXT\0");
+                        let cname = c"vkCmdBindResourceHeapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_resource_heap_ext
@@ -4252,7 +4117,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_push_data_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdPushDataEXT\0");
+                        let cname = c"vkCmdPushDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_data_ext
@@ -4272,9 +4137,7 @@ pub mod ext {
                                 stringify!(get_image_opaque_capture_data_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageOpaqueCaptureDataEXT\0",
-                        );
+                        let cname = c"vkGetImageOpaqueCaptureDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_opaque_capture_data_ext
@@ -4294,9 +4157,7 @@ pub mod ext {
                                 stringify!(register_custom_border_color_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkRegisterCustomBorderColorEXT\0",
-                        );
+                        let cname = c"vkRegisterCustomBorderColorEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             register_custom_border_color_ext
@@ -4314,9 +4175,7 @@ pub mod ext {
                                 stringify!(unregister_custom_border_color_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUnregisterCustomBorderColorEXT\0",
-                        );
+                        let cname = c"vkUnregisterCustomBorderColorEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             unregister_custom_border_color_ext
@@ -4336,9 +4195,7 @@ pub mod ext {
                                 stringify!(get_tensor_opaque_capture_data_arm)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetTensorOpaqueCaptureDataARM\0",
-                        );
+                        let cname = c"vkGetTensorOpaqueCaptureDataARM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_tensor_opaque_capture_data_arm
@@ -4420,9 +4277,7 @@ pub mod ext {
                                 stringify!(get_physical_device_multisample_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceMultisamplePropertiesEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceMultisamplePropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_multisample_properties_ext
@@ -4479,8 +4334,7 @@ pub mod ext {
                                 stringify!(cmd_set_sample_locations_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetSampleLocationsEXT\0");
+                        let cname = c"vkCmdSetSampleLocationsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_sample_locations_ext
@@ -4562,9 +4416,7 @@ pub mod ext {
                                 stringify!(get_image_drm_format_modifier_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageDrmFormatModifierPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetImageDrmFormatModifierPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_drm_format_modifier_properties_ext
@@ -4635,8 +4487,7 @@ pub mod ext {
                                 stringify!(create_validation_cache_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateValidationCacheEXT\0");
+                        let cname = c"vkCreateValidationCacheEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_validation_cache_ext
@@ -4655,8 +4506,7 @@ pub mod ext {
                                 stringify!(destroy_validation_cache_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyValidationCacheEXT\0");
+                        let cname = c"vkDestroyValidationCacheEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_validation_cache_ext
@@ -4676,8 +4526,7 @@ pub mod ext {
                                 stringify!(merge_validation_caches_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkMergeValidationCachesEXT\0");
+                        let cname = c"vkMergeValidationCachesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             merge_validation_caches_ext
@@ -4697,8 +4546,7 @@ pub mod ext {
                                 stringify!(get_validation_cache_data_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetValidationCacheDataEXT\0");
+                        let cname = c"vkGetValidationCacheDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_validation_cache_data_ext
@@ -4796,9 +4644,7 @@ pub mod ext {
                                 stringify!(get_memory_host_pointer_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryHostPointerPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetMemoryHostPointerPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_host_pointer_properties_ext
@@ -4866,9 +4712,7 @@ pub mod ext {
                                 stringify!(get_physical_device_calibrateable_time_domains_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCalibrateableTimeDomainsEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCalibrateableTimeDomainsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_calibrateable_time_domains_ext
@@ -4928,8 +4772,7 @@ pub mod ext {
                                 stringify!(get_calibrated_timestamps_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetCalibratedTimestampsEXT\0");
+                        let cname = c"vkGetCalibratedTimestampsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_calibrated_timestamps_ext
@@ -5014,9 +4857,7 @@ pub mod ext {
                                 stringify!(set_swapchain_present_timing_queue_size_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkSetSwapchainPresentTimingQueueSizeEXT\0",
-                        );
+                        let cname = c"vkSetSwapchainPresentTimingQueueSizeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_swapchain_present_timing_queue_size_ext
@@ -5036,9 +4877,7 @@ pub mod ext {
                                 stringify!(get_swapchain_timing_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSwapchainTimingPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetSwapchainTimingPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_timing_properties_ext
@@ -5058,9 +4897,7 @@ pub mod ext {
                                 stringify!(get_swapchain_time_domain_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSwapchainTimeDomainPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetSwapchainTimeDomainPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_time_domain_properties_ext
@@ -5081,9 +4918,7 @@ pub mod ext {
                                 stringify!(get_past_presentation_timing_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPastPresentationTimingEXT\0",
-                        );
+                        let cname = c"vkGetPastPresentationTimingEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_past_presentation_timing_ext
@@ -5158,8 +4993,7 @@ pub mod ext {
                                 stringify!(create_metal_surface_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateMetalSurfaceEXT\0");
+                        let cname = c"vkCreateMetalSurfaceEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_metal_surface_ext
@@ -5268,8 +5102,7 @@ pub mod ext {
                                 stringify!(get_buffer_device_address_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetBufferDeviceAddressEXT\0");
+                        let cname = c"vkGetBufferDeviceAddressEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_device_address_ext
@@ -5336,9 +5169,7 @@ pub mod ext {
                                 stringify!(get_physical_device_tool_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceToolPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceToolPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_tool_properties_ext
@@ -5443,9 +5274,7 @@ pub mod ext {
                                 stringify!(get_physical_device_surface_present_modes2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfacePresentModes2EXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfacePresentModes2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_present_modes2_ext
@@ -5505,9 +5334,7 @@ pub mod ext {
                                 stringify!(acquire_full_screen_exclusive_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkAcquireFullScreenExclusiveModeEXT\0",
-                        );
+                        let cname = c"vkAcquireFullScreenExclusiveModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_full_screen_exclusive_mode_ext
@@ -5525,9 +5352,7 @@ pub mod ext {
                                 stringify!(release_full_screen_exclusive_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkReleaseFullScreenExclusiveModeEXT\0",
-                        );
+                        let cname = c"vkReleaseFullScreenExclusiveModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             release_full_screen_exclusive_mode_ext
@@ -5546,9 +5371,7 @@ pub mod ext {
                                 stringify!(get_device_group_surface_present_modes2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupSurfacePresentModes2EXT\0",
-                        );
+                        let cname = c"vkGetDeviceGroupSurfacePresentModes2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_surface_present_modes2_ext
@@ -5616,8 +5439,7 @@ pub mod ext {
                                 stringify!(create_headless_surface_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateHeadlessSurfaceEXT\0");
+                        let cname = c"vkCreateHeadlessSurfaceEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_headless_surface_ext
@@ -5684,8 +5506,7 @@ pub mod ext {
                                 stringify!(cmd_set_line_stipple_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLineStippleEXT\0");
+                        let cname = c"vkCmdSetLineStippleEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_stipple_ext
@@ -5757,7 +5578,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(reset_query_pool_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkResetQueryPoolEXT\0");
+                        let cname = c"vkResetQueryPoolEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             reset_query_pool_ext
@@ -5841,7 +5662,7 @@ pub mod ext {
                                 stringify!(cmd_set_cull_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetCullModeEXT\0");
+                        let cname = c"vkCmdSetCullModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_cull_mode_ext
@@ -5859,7 +5680,7 @@ pub mod ext {
                                 stringify!(cmd_set_front_face_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetFrontFaceEXT\0");
+                        let cname = c"vkCmdSetFrontFaceEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_front_face_ext
@@ -5877,8 +5698,7 @@ pub mod ext {
                                 stringify!(cmd_set_primitive_topology_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPrimitiveTopologyEXT\0");
+                        let cname = c"vkCmdSetPrimitiveTopologyEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_primitive_topology_ext
@@ -5897,8 +5717,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_with_count_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetViewportWithCountEXT\0");
+                        let cname = c"vkCmdSetViewportWithCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_with_count_ext
@@ -5917,8 +5736,7 @@ pub mod ext {
                                 stringify!(cmd_set_scissor_with_count_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetScissorWithCountEXT\0");
+                        let cname = c"vkCmdSetScissorWithCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_scissor_with_count_ext
@@ -5941,8 +5759,7 @@ pub mod ext {
                                 stringify!(cmd_bind_vertex_buffers2_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindVertexBuffers2EXT\0");
+                        let cname = c"vkCmdBindVertexBuffers2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_vertex_buffers2_ext
@@ -5960,8 +5777,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_test_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthTestEnableEXT\0");
+                        let cname = c"vkCmdSetDepthTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_test_enable_ext
@@ -5979,8 +5795,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_write_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthWriteEnableEXT\0");
+                        let cname = c"vkCmdSetDepthWriteEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_write_enable_ext
@@ -5998,8 +5813,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_compare_op_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthCompareOpEXT\0");
+                        let cname = c"vkCmdSetDepthCompareOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_compare_op_ext
@@ -6017,9 +5831,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_bounds_test_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDepthBoundsTestEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetDepthBoundsTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_bounds_test_enable_ext
@@ -6037,8 +5849,7 @@ pub mod ext {
                                 stringify!(cmd_set_stencil_test_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetStencilTestEnableEXT\0");
+                        let cname = c"vkCmdSetStencilTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_stencil_test_enable_ext
@@ -6060,7 +5871,7 @@ pub mod ext {
                                 stringify!(cmd_set_stencil_op_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetStencilOpEXT\0");
+                        let cname = c"vkCmdSetStencilOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_stencil_op_ext
@@ -6130,8 +5941,7 @@ pub mod ext {
                                 stringify!(copy_memory_to_image_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCopyMemoryToImageEXT\0");
+                        let cname = c"vkCopyMemoryToImageEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_memory_to_image_ext
@@ -6149,8 +5959,7 @@ pub mod ext {
                                 stringify!(copy_image_to_memory_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCopyImageToMemoryEXT\0");
+                        let cname = c"vkCopyImageToMemoryEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_image_to_memory_ext
@@ -6168,7 +5977,7 @@ pub mod ext {
                                 stringify!(copy_image_to_image_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCopyImageToImageEXT\0");
+                        let cname = c"vkCopyImageToImageEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_image_to_image_ext
@@ -6187,8 +5996,7 @@ pub mod ext {
                                 stringify!(transition_image_layout_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkTransitionImageLayoutEXT\0");
+                        let cname = c"vkTransitionImageLayoutEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             transition_image_layout_ext
@@ -6208,9 +6016,7 @@ pub mod ext {
                                 stringify!(get_image_subresource_layout2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageSubresourceLayout2EXT\0",
-                        );
+                        let cname = c"vkGetImageSubresourceLayout2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_subresource_layout2_ext
@@ -6297,8 +6103,7 @@ pub mod ext {
                                 stringify!(release_swapchain_images_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkReleaseSwapchainImagesEXT\0");
+                        let cname = c"vkReleaseSwapchainImagesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             release_swapchain_images_ext
@@ -6378,7 +6183,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_bias2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthBias2EXT\0");
+                        let cname = c"vkCmdSetDepthBias2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_bias2_ext
@@ -6453,8 +6258,7 @@ pub mod ext {
                                 stringify!(acquire_drm_display_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireDrmDisplayEXT\0");
+                        let cname = c"vkAcquireDrmDisplayEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_drm_display_ext
@@ -6471,7 +6275,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_drm_display_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetDrmDisplayEXT\0");
+                        let cname = c"vkGetDrmDisplayEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_drm_display_ext
@@ -6563,8 +6367,7 @@ pub mod ext {
                                 stringify!(create_private_data_slot_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreatePrivateDataSlotEXT\0");
+                        let cname = c"vkCreatePrivateDataSlotEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_private_data_slot_ext
@@ -6583,8 +6386,7 @@ pub mod ext {
                                 stringify!(destroy_private_data_slot_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyPrivateDataSlotEXT\0");
+                        let cname = c"vkDestroyPrivateDataSlotEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_private_data_slot_ext
@@ -6602,7 +6404,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(set_private_data_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkSetPrivateDataEXT\0");
+                        let cname = c"vkSetPrivateDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_private_data_ext
@@ -6620,7 +6422,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(get_private_data_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetPrivateDataEXT\0");
+                        let cname = c"vkGetPrivateDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_private_data_ext
@@ -6700,8 +6502,7 @@ pub mod ext {
                                 stringify!(export_metal_objects_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkExportMetalObjectsEXT\0");
+                        let cname = c"vkExportMetalObjectsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             export_metal_objects_ext
@@ -6797,9 +6598,7 @@ pub mod ext {
                                 stringify!(get_descriptor_set_layout_size_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDescriptorSetLayoutSizeEXT\0",
-                        );
+                        let cname = c"vkGetDescriptorSetLayoutSizeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_set_layout_size_ext
@@ -6819,9 +6618,7 @@ pub mod ext {
                                 stringify!(get_descriptor_set_layout_binding_offset_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDescriptorSetLayoutBindingOffsetEXT\0",
-                        );
+                        let cname = c"vkGetDescriptorSetLayoutBindingOffsetEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_set_layout_binding_offset_ext
@@ -6838,7 +6635,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(get_descriptor_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetDescriptorEXT\0");
+                        let cname = c"vkGetDescriptorEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_ext
@@ -6857,8 +6654,7 @@ pub mod ext {
                                 stringify!(cmd_bind_descriptor_buffers_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindDescriptorBuffersEXT\0");
+                        let cname = c"vkCmdBindDescriptorBuffersEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_descriptor_buffers_ext
@@ -6881,9 +6677,7 @@ pub mod ext {
                                 stringify!(cmd_set_descriptor_buffer_offsets_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDescriptorBufferOffsetsEXT\0",
-                        );
+                        let cname = c"vkCmdSetDescriptorBufferOffsetsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_descriptor_buffer_offsets_ext
@@ -6903,9 +6697,7 @@ pub mod ext {
                                 stringify!(cmd_bind_descriptor_buffer_embedded_samplers_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBindDescriptorBufferEmbeddedSamplersEXT\0",
-                        );
+                        let cname = c"vkCmdBindDescriptorBufferEmbeddedSamplersEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_descriptor_buffer_embedded_samplers_ext
@@ -6924,9 +6716,7 @@ pub mod ext {
                                 stringify!(get_buffer_opaque_capture_descriptor_data_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetBufferOpaqueCaptureDescriptorDataEXT\0",
-                        );
+                        let cname = c"vkGetBufferOpaqueCaptureDescriptorDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_opaque_capture_descriptor_data_ext
@@ -6945,9 +6735,7 @@ pub mod ext {
                                 stringify!(get_image_opaque_capture_descriptor_data_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageOpaqueCaptureDescriptorDataEXT\0",
-                        );
+                        let cname = c"vkGetImageOpaqueCaptureDescriptorDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_opaque_capture_descriptor_data_ext
@@ -6966,9 +6754,7 @@ pub mod ext {
                                 stringify!(get_image_view_opaque_capture_descriptor_data_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageViewOpaqueCaptureDescriptorDataEXT\0",
-                        );
+                        let cname = c"vkGetImageViewOpaqueCaptureDescriptorDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_view_opaque_capture_descriptor_data_ext
@@ -6987,9 +6773,7 @@ pub mod ext {
                                 stringify!(get_sampler_opaque_capture_descriptor_data_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSamplerOpaqueCaptureDescriptorDataEXT\0",
-                        );
+                        let cname = c"vkGetSamplerOpaqueCaptureDescriptorDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_sampler_opaque_capture_descriptor_data_ext
@@ -7010,9 +6794,7 @@ pub mod ext {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT\0",
-                        );
+                        let cname = c"vkGetAccelerationStructureOpaqueCaptureDescriptorDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_acceleration_structure_opaque_capture_descriptor_data_ext
@@ -7091,7 +6873,7 @@ pub mod ext {
                                 stringify!(cmd_draw_mesh_tasks_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMeshTasksEXT\0");
+                        let cname = c"vkCmdDrawMeshTasksEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_ext
@@ -7112,8 +6894,7 @@ pub mod ext {
                                 stringify!(cmd_draw_mesh_tasks_indirect_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMeshTasksIndirectEXT\0");
+                        let cname = c"vkCmdDrawMeshTasksIndirectEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect_ext
@@ -7136,9 +6917,7 @@ pub mod ext {
                                 stringify!(cmd_draw_mesh_tasks_indirect_count_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawMeshTasksIndirectCountEXT\0",
-                        );
+                        let cname = c"vkCmdDrawMeshTasksIndirectCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect_count_ext
@@ -7227,9 +7006,7 @@ pub mod ext {
                                 stringify!(get_image_subresource_layout2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageSubresourceLayout2EXT\0",
-                        );
+                        let cname = c"vkGetImageSubresourceLayout2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_subresource_layout2_ext
@@ -7310,8 +7087,7 @@ pub mod ext {
                                 stringify!(get_device_fault_info_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetDeviceFaultInfoEXT\0");
+                        let cname = c"vkGetDeviceFaultInfoEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_fault_info_ext
@@ -7388,8 +7164,7 @@ pub mod ext {
                                 stringify!(create_direct_fb_surface_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateDirectFBSurfaceEXT\0");
+                        let cname = c"vkCreateDirectFBSurfaceEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_direct_fb_surface_ext
@@ -7408,9 +7183,7 @@ pub mod ext {
                                 stringify!(get_physical_device_direct_fb_presentation_support_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDirectFBPresentationSupportEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDirectFBPresentationSupportEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_direct_fb_presentation_support_ext
@@ -7479,8 +7252,7 @@ pub mod ext {
                                 stringify!(cmd_set_vertex_input_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetVertexInputEXT\0");
+                        let cname = c"vkCmdSetVertexInputEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_vertex_input_ext
@@ -7589,8 +7361,7 @@ pub mod ext {
                                 stringify!(get_pipeline_properties_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetPipelinePropertiesEXT\0");
+                        let cname = c"vkGetPipelinePropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_properties_ext
@@ -7674,8 +7445,7 @@ pub mod ext {
                                 stringify!(cmd_set_patch_control_points_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPatchControlPointsEXT\0");
+                        let cname = c"vkCmdSetPatchControlPointsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_patch_control_points_ext
@@ -7693,9 +7463,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterizer_discard_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizerDiscardEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizerDiscardEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterizer_discard_enable_ext
@@ -7713,8 +7481,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_bias_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthBiasEnableEXT\0");
+                        let cname = c"vkCmdSetDepthBiasEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_bias_enable_ext
@@ -7729,7 +7496,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_set_logic_op_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLogicOpEXT\0");
+                        let cname = c"vkCmdSetLogicOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_logic_op_ext
@@ -7747,9 +7514,7 @@ pub mod ext {
                                 stringify!(cmd_set_primitive_restart_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPrimitiveRestartEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetPrimitiveRestartEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_primitive_restart_enable_ext
@@ -7816,8 +7581,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_write_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorWriteEnableEXT\0");
+                        let cname = c"vkCmdSetColorWriteEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_write_enable_ext
@@ -7906,7 +7670,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_draw_multi_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMultiEXT\0");
+                        let cname = c"vkCmdDrawMultiEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_multi_ext
@@ -7929,8 +7693,7 @@ pub mod ext {
                                 stringify!(cmd_draw_multi_indexed_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMultiIndexedEXT\0");
+                        let cname = c"vkCmdDrawMultiIndexedEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_multi_indexed_ext
@@ -8027,7 +7790,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_micromap_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateMicromapEXT\0");
+                        let cname = c"vkCreateMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_micromap_ext
@@ -8043,7 +7806,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(destroy_micromap_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroyMicromapEXT\0");
+                        let cname = c"vkDestroyMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_micromap_ext
@@ -8062,8 +7825,7 @@ pub mod ext {
                                 stringify!(cmd_build_micromaps_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBuildMicromapsEXT\0");
+                        let cname = c"vkCmdBuildMicromapsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_micromaps_ext
@@ -8080,7 +7842,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(build_micromaps_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkBuildMicromapsEXT\0");
+                        let cname = c"vkBuildMicromapsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             build_micromaps_ext
@@ -8096,7 +7858,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(copy_micromap_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCopyMicromapEXT\0");
+                        let cname = c"vkCopyMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_micromap_ext
@@ -8115,8 +7877,7 @@ pub mod ext {
                                 stringify!(copy_micromap_to_memory_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCopyMicromapToMemoryEXT\0");
+                        let cname = c"vkCopyMicromapToMemoryEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_micromap_to_memory_ext
@@ -8135,8 +7896,7 @@ pub mod ext {
                                 stringify!(copy_memory_to_micromap_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCopyMemoryToMicromapEXT\0");
+                        let cname = c"vkCopyMemoryToMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_memory_to_micromap_ext
@@ -8159,8 +7919,7 @@ pub mod ext {
                                 stringify!(write_micromaps_properties_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkWriteMicromapsPropertiesEXT\0");
+                        let cname = c"vkWriteMicromapsPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             write_micromaps_properties_ext
@@ -8178,7 +7937,7 @@ pub mod ext {
                                 stringify!(cmd_copy_micromap_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMicromapEXT\0");
+                        let cname = c"vkCmdCopyMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_micromap_ext
@@ -8196,8 +7955,7 @@ pub mod ext {
                                 stringify!(cmd_copy_micromap_to_memory_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMicromapToMemoryEXT\0");
+                        let cname = c"vkCmdCopyMicromapToMemoryEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_micromap_to_memory_ext
@@ -8215,8 +7973,7 @@ pub mod ext {
                                 stringify!(cmd_copy_memory_to_micromap_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMemoryToMicromapEXT\0");
+                        let cname = c"vkCmdCopyMemoryToMicromapEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_to_micromap_ext
@@ -8238,9 +7995,7 @@ pub mod ext {
                                 stringify!(cmd_write_micromaps_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdWriteMicromapsPropertiesEXT\0",
-                        );
+                        let cname = c"vkCmdWriteMicromapsPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_micromaps_properties_ext
@@ -8259,9 +8014,7 @@ pub mod ext {
                                 stringify!(get_device_micromap_compatibility_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceMicromapCompatibilityEXT\0",
-                        );
+                        let cname = c"vkGetDeviceMicromapCompatibilityEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_micromap_compatibility_ext
@@ -8281,8 +8034,7 @@ pub mod ext {
                                 stringify!(get_micromap_build_sizes_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMicromapBuildSizesEXT\0");
+                        let cname = c"vkGetMicromapBuildSizesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_micromap_build_sizes_ext
@@ -8363,8 +8115,7 @@ pub mod ext {
                                 stringify!(set_device_memory_priority_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetDeviceMemoryPriorityEXT\0");
+                        let cname = c"vkSetDeviceMemoryPriorityEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             set_device_memory_priority_ext
@@ -8507,8 +8258,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clamp_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClampEnableEXT\0");
+                        let cname = c"vkCmdSetDepthClampEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clamp_enable_ext
@@ -8526,8 +8276,7 @@ pub mod ext {
                                 stringify!(cmd_set_polygon_mode_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPolygonModeEXT\0");
+                        let cname = c"vkCmdSetPolygonModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_polygon_mode_ext
@@ -8545,9 +8294,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterization_samples_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizationSamplesEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizationSamplesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterization_samples_ext
@@ -8566,7 +8313,7 @@ pub mod ext {
                                 stringify!(cmd_set_sample_mask_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetSampleMaskEXT\0");
+                        let cname = c"vkCmdSetSampleMaskEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_sample_mask_ext
@@ -8584,9 +8331,7 @@ pub mod ext {
                                 stringify!(cmd_set_alpha_to_coverage_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetAlphaToCoverageEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetAlphaToCoverageEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_alpha_to_coverage_enable_ext
@@ -8604,8 +8349,7 @@ pub mod ext {
                                 stringify!(cmd_set_alpha_to_one_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetAlphaToOneEnableEXT\0");
+                        let cname = c"vkCmdSetAlphaToOneEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_alpha_to_one_enable_ext
@@ -8623,8 +8367,7 @@ pub mod ext {
                                 stringify!(cmd_set_logic_op_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLogicOpEnableEXT\0");
+                        let cname = c"vkCmdSetLogicOpEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_logic_op_enable_ext
@@ -8644,8 +8387,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendEnableEXT\0");
+                        let cname = c"vkCmdSetColorBlendEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_enable_ext
@@ -8665,8 +8407,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_equation_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendEquationEXT\0");
+                        let cname = c"vkCmdSetColorBlendEquationEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_equation_ext
@@ -8686,8 +8427,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_write_mask_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorWriteMaskEXT\0");
+                        let cname = c"vkCmdSetColorWriteMaskEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_write_mask_ext
@@ -8705,9 +8445,7 @@ pub mod ext {
                                 stringify!(cmd_set_tessellation_domain_origin_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetTessellationDomainOriginEXT\0",
-                        );
+                        let cname = c"vkCmdSetTessellationDomainOriginEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_tessellation_domain_origin_ext
@@ -8725,9 +8463,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterization_stream_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizationStreamEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizationStreamEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterization_stream_ext
@@ -8745,9 +8481,7 @@ pub mod ext {
                                 stringify!(cmd_set_conservative_rasterization_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetConservativeRasterizationModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetConservativeRasterizationModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_conservative_rasterization_mode_ext
@@ -8765,9 +8499,7 @@ pub mod ext {
                                 stringify!(cmd_set_extra_primitive_overestimation_size_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetExtraPrimitiveOverestimationSizeEXT\0",
-                        );
+                        let cname = c"vkCmdSetExtraPrimitiveOverestimationSizeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_extra_primitive_overestimation_size_ext
@@ -8785,8 +8517,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clip_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClipEnableEXT\0");
+                        let cname = c"vkCmdSetDepthClipEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clip_enable_ext
@@ -8804,9 +8535,7 @@ pub mod ext {
                                 stringify!(cmd_set_sample_locations_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetSampleLocationsEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetSampleLocationsEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_sample_locations_enable_ext
@@ -8826,8 +8555,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_advanced_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendAdvancedEXT\0");
+                        let cname = c"vkCmdSetColorBlendAdvancedEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_advanced_ext
@@ -8845,9 +8573,7 @@ pub mod ext {
                                 stringify!(cmd_set_provoking_vertex_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetProvokingVertexModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetProvokingVertexModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_provoking_vertex_mode_ext
@@ -8865,9 +8591,7 @@ pub mod ext {
                                 stringify!(cmd_set_line_rasterization_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetLineRasterizationModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetLineRasterizationModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_rasterization_mode_ext
@@ -8885,8 +8609,7 @@ pub mod ext {
                                 stringify!(cmd_set_line_stipple_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLineStippleEnableEXT\0");
+                        let cname = c"vkCmdSetLineStippleEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_stipple_enable_ext
@@ -8904,9 +8627,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clip_negative_one_to_one_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDepthClipNegativeOneToOneEXT\0",
-                        );
+                        let cname = c"vkCmdSetDepthClipNegativeOneToOneEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clip_negative_one_to_one_ext
@@ -8924,9 +8645,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_w_scaling_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetViewportWScalingEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetViewportWScalingEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_w_scaling_enable_nv
@@ -8946,8 +8665,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_swizzle_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetViewportSwizzleNV\0");
+                        let cname = c"vkCmdSetViewportSwizzleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_swizzle_nv
@@ -8965,9 +8683,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_to_color_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageToColorEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageToColorEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_to_color_enable_nv
@@ -8985,9 +8701,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_to_color_location_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageToColorLocationNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageToColorLocationNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_to_color_location_nv
@@ -9005,9 +8719,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_mode_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationModeNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationModeNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_mode_nv
@@ -9025,9 +8737,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_table_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationTableEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationTableEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_table_enable_nv
@@ -9046,9 +8756,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_table_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationTableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationTableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_table_nv
@@ -9066,9 +8774,7 @@ pub mod ext {
                                 stringify!(cmd_set_shading_rate_image_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetShadingRateImageEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetShadingRateImageEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_shading_rate_image_enable_nv
@@ -9086,9 +8792,7 @@ pub mod ext {
                                 stringify!(cmd_set_representative_fragment_test_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRepresentativeFragmentTestEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetRepresentativeFragmentTestEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_representative_fragment_test_enable_nv
@@ -9106,9 +8810,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_reduction_mode_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageReductionModeNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageReductionModeNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_reduction_mode_nv
@@ -9184,9 +8886,7 @@ pub mod ext {
                                 stringify!(get_shader_module_identifier_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetShaderModuleIdentifierEXT\0",
-                        );
+                        let cname = c"vkGetShaderModuleIdentifierEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_shader_module_identifier_ext
@@ -9205,9 +8905,7 @@ pub mod ext {
                                 stringify!(get_shader_module_create_info_identifier_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetShaderModuleCreateInfoIdentifierEXT\0",
-                        );
+                        let cname = c"vkGetShaderModuleCreateInfoIdentifierEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_shader_module_create_info_identifier_ext
@@ -9352,7 +9050,7 @@ pub mod ext {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_shaders_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateShadersEXT\0");
+                        let cname = c"vkCreateShadersEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_shaders_ext
@@ -9368,7 +9066,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(destroy_shader_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroyShaderEXT\0");
+                        let cname = c"vkDestroyShaderEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_shader_ext
@@ -9388,8 +9086,7 @@ pub mod ext {
                                 stringify!(get_shader_binary_data_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetShaderBinaryDataEXT\0");
+                        let cname = c"vkGetShaderBinaryDataEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_shader_binary_data_ext
@@ -9406,7 +9103,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_bind_shaders_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdBindShadersEXT\0");
+                        let cname = c"vkCmdBindShadersEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_shaders_ext
@@ -9424,7 +9121,7 @@ pub mod ext {
                                 stringify!(cmd_set_cull_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetCullModeEXT\0");
+                        let cname = c"vkCmdSetCullModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_cull_mode_ext
@@ -9442,7 +9139,7 @@ pub mod ext {
                                 stringify!(cmd_set_front_face_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetFrontFaceEXT\0");
+                        let cname = c"vkCmdSetFrontFaceEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_front_face_ext
@@ -9460,8 +9157,7 @@ pub mod ext {
                                 stringify!(cmd_set_primitive_topology_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPrimitiveTopologyEXT\0");
+                        let cname = c"vkCmdSetPrimitiveTopologyEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_primitive_topology_ext
@@ -9480,8 +9176,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_with_count_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetViewportWithCountEXT\0");
+                        let cname = c"vkCmdSetViewportWithCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_with_count_ext
@@ -9500,8 +9195,7 @@ pub mod ext {
                                 stringify!(cmd_set_scissor_with_count_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetScissorWithCountEXT\0");
+                        let cname = c"vkCmdSetScissorWithCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_scissor_with_count_ext
@@ -9524,8 +9218,7 @@ pub mod ext {
                                 stringify!(cmd_bind_vertex_buffers2_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindVertexBuffers2EXT\0");
+                        let cname = c"vkCmdBindVertexBuffers2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_vertex_buffers2_ext
@@ -9543,8 +9236,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_test_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthTestEnableEXT\0");
+                        let cname = c"vkCmdSetDepthTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_test_enable_ext
@@ -9562,8 +9254,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_write_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthWriteEnableEXT\0");
+                        let cname = c"vkCmdSetDepthWriteEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_write_enable_ext
@@ -9581,8 +9272,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_compare_op_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthCompareOpEXT\0");
+                        let cname = c"vkCmdSetDepthCompareOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_compare_op_ext
@@ -9600,9 +9290,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_bounds_test_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDepthBoundsTestEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetDepthBoundsTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_bounds_test_enable_ext
@@ -9620,8 +9308,7 @@ pub mod ext {
                                 stringify!(cmd_set_stencil_test_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetStencilTestEnableEXT\0");
+                        let cname = c"vkCmdSetStencilTestEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_stencil_test_enable_ext
@@ -9643,7 +9330,7 @@ pub mod ext {
                                 stringify!(cmd_set_stencil_op_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetStencilOpEXT\0");
+                        let cname = c"vkCmdSetStencilOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_stencil_op_ext
@@ -9664,8 +9351,7 @@ pub mod ext {
                                 stringify!(cmd_set_vertex_input_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetVertexInputEXT\0");
+                        let cname = c"vkCmdSetVertexInputEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_vertex_input_ext
@@ -9683,8 +9369,7 @@ pub mod ext {
                                 stringify!(cmd_set_patch_control_points_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPatchControlPointsEXT\0");
+                        let cname = c"vkCmdSetPatchControlPointsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_patch_control_points_ext
@@ -9702,9 +9387,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterizer_discard_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizerDiscardEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizerDiscardEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterizer_discard_enable_ext
@@ -9722,8 +9405,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_bias_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthBiasEnableEXT\0");
+                        let cname = c"vkCmdSetDepthBiasEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_bias_enable_ext
@@ -9738,7 +9420,7 @@ pub mod ext {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_set_logic_op_ext)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLogicOpEXT\0");
+                        let cname = c"vkCmdSetLogicOpEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_logic_op_ext
@@ -9756,9 +9438,7 @@ pub mod ext {
                                 stringify!(cmd_set_primitive_restart_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPrimitiveRestartEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetPrimitiveRestartEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_primitive_restart_enable_ext
@@ -9776,9 +9456,7 @@ pub mod ext {
                                 stringify!(cmd_set_tessellation_domain_origin_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetTessellationDomainOriginEXT\0",
-                        );
+                        let cname = c"vkCmdSetTessellationDomainOriginEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_tessellation_domain_origin_ext
@@ -9796,8 +9474,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clamp_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClampEnableEXT\0");
+                        let cname = c"vkCmdSetDepthClampEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clamp_enable_ext
@@ -9815,8 +9492,7 @@ pub mod ext {
                                 stringify!(cmd_set_polygon_mode_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetPolygonModeEXT\0");
+                        let cname = c"vkCmdSetPolygonModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_polygon_mode_ext
@@ -9834,9 +9510,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterization_samples_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizationSamplesEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizationSamplesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterization_samples_ext
@@ -9855,7 +9529,7 @@ pub mod ext {
                                 stringify!(cmd_set_sample_mask_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetSampleMaskEXT\0");
+                        let cname = c"vkCmdSetSampleMaskEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_sample_mask_ext
@@ -9873,9 +9547,7 @@ pub mod ext {
                                 stringify!(cmd_set_alpha_to_coverage_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetAlphaToCoverageEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetAlphaToCoverageEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_alpha_to_coverage_enable_ext
@@ -9893,8 +9565,7 @@ pub mod ext {
                                 stringify!(cmd_set_alpha_to_one_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetAlphaToOneEnableEXT\0");
+                        let cname = c"vkCmdSetAlphaToOneEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_alpha_to_one_enable_ext
@@ -9912,8 +9583,7 @@ pub mod ext {
                                 stringify!(cmd_set_logic_op_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLogicOpEnableEXT\0");
+                        let cname = c"vkCmdSetLogicOpEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_logic_op_enable_ext
@@ -9933,8 +9603,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendEnableEXT\0");
+                        let cname = c"vkCmdSetColorBlendEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_enable_ext
@@ -9954,8 +9623,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_equation_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendEquationEXT\0");
+                        let cname = c"vkCmdSetColorBlendEquationEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_equation_ext
@@ -9975,8 +9643,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_write_mask_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorWriteMaskEXT\0");
+                        let cname = c"vkCmdSetColorWriteMaskEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_write_mask_ext
@@ -9994,9 +9661,7 @@ pub mod ext {
                                 stringify!(cmd_set_rasterization_stream_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRasterizationStreamEXT\0",
-                        );
+                        let cname = c"vkCmdSetRasterizationStreamEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rasterization_stream_ext
@@ -10014,9 +9679,7 @@ pub mod ext {
                                 stringify!(cmd_set_conservative_rasterization_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetConservativeRasterizationModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetConservativeRasterizationModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_conservative_rasterization_mode_ext
@@ -10034,9 +9697,7 @@ pub mod ext {
                                 stringify!(cmd_set_extra_primitive_overestimation_size_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetExtraPrimitiveOverestimationSizeEXT\0",
-                        );
+                        let cname = c"vkCmdSetExtraPrimitiveOverestimationSizeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_extra_primitive_overestimation_size_ext
@@ -10054,8 +9715,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clip_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClipEnableEXT\0");
+                        let cname = c"vkCmdSetDepthClipEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clip_enable_ext
@@ -10073,9 +9733,7 @@ pub mod ext {
                                 stringify!(cmd_set_sample_locations_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetSampleLocationsEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetSampleLocationsEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_sample_locations_enable_ext
@@ -10095,8 +9753,7 @@ pub mod ext {
                                 stringify!(cmd_set_color_blend_advanced_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetColorBlendAdvancedEXT\0");
+                        let cname = c"vkCmdSetColorBlendAdvancedEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_color_blend_advanced_ext
@@ -10114,9 +9771,7 @@ pub mod ext {
                                 stringify!(cmd_set_provoking_vertex_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetProvokingVertexModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetProvokingVertexModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_provoking_vertex_mode_ext
@@ -10134,9 +9789,7 @@ pub mod ext {
                                 stringify!(cmd_set_line_rasterization_mode_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetLineRasterizationModeEXT\0",
-                        );
+                        let cname = c"vkCmdSetLineRasterizationModeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_rasterization_mode_ext
@@ -10154,8 +9807,7 @@ pub mod ext {
                                 stringify!(cmd_set_line_stipple_enable_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLineStippleEnableEXT\0");
+                        let cname = c"vkCmdSetLineStippleEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_stipple_enable_ext
@@ -10173,9 +9825,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clip_negative_one_to_one_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDepthClipNegativeOneToOneEXT\0",
-                        );
+                        let cname = c"vkCmdSetDepthClipNegativeOneToOneEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clip_negative_one_to_one_ext
@@ -10193,9 +9843,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_w_scaling_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetViewportWScalingEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetViewportWScalingEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_w_scaling_enable_nv
@@ -10215,8 +9863,7 @@ pub mod ext {
                                 stringify!(cmd_set_viewport_swizzle_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetViewportSwizzleNV\0");
+                        let cname = c"vkCmdSetViewportSwizzleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_swizzle_nv
@@ -10234,9 +9881,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_to_color_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageToColorEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageToColorEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_to_color_enable_nv
@@ -10254,9 +9899,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_to_color_location_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageToColorLocationNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageToColorLocationNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_to_color_location_nv
@@ -10274,9 +9917,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_mode_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationModeNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationModeNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_mode_nv
@@ -10294,9 +9935,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_table_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationTableEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationTableEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_table_enable_nv
@@ -10315,9 +9954,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_modulation_table_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageModulationTableNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageModulationTableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_modulation_table_nv
@@ -10335,9 +9972,7 @@ pub mod ext {
                                 stringify!(cmd_set_shading_rate_image_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetShadingRateImageEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetShadingRateImageEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_shading_rate_image_enable_nv
@@ -10355,9 +9990,7 @@ pub mod ext {
                                 stringify!(cmd_set_representative_fragment_test_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRepresentativeFragmentTestEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetRepresentativeFragmentTestEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_representative_fragment_test_enable_nv
@@ -10375,9 +10008,7 @@ pub mod ext {
                                 stringify!(cmd_set_coverage_reduction_mode_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetCoverageReductionModeNV\0",
-                        );
+                        let cname = c"vkCmdSetCoverageReductionModeNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coverage_reduction_mode_nv
@@ -10396,8 +10027,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clamp_range_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClampRangeEXT\0");
+                        let cname = c"vkCmdSetDepthClampRangeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clamp_range_ext
@@ -10499,9 +10129,7 @@ pub mod ext {
                                 stringify!(cmd_set_attachment_feedback_loop_enable_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetAttachmentFeedbackLoopEnableEXT\0",
-                        );
+                        let cname = c"vkCmdSetAttachmentFeedbackLoopEnableEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_attachment_feedback_loop_enable_ext
@@ -10568,8 +10196,7 @@ pub mod ext {
                                 stringify!(cmd_decompress_memory_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDecompressMemoryEXT\0");
+                        let cname = c"vkCmdDecompressMemoryEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_decompress_memory_ext
@@ -10591,9 +10218,7 @@ pub mod ext {
                                 stringify!(cmd_decompress_memory_indirect_count_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDecompressMemoryIndirectCountEXT\0",
-                        );
+                        let cname = c"vkCmdDecompressMemoryIndirectCountEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_decompress_memory_indirect_count_ext
@@ -10684,9 +10309,7 @@ pub mod ext {
                                 stringify!(get_generated_commands_memory_requirements_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetGeneratedCommandsMemoryRequirementsEXT\0",
-                        );
+                        let cname = c"vkGetGeneratedCommandsMemoryRequirementsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_generated_commands_memory_requirements_ext
@@ -10705,9 +10328,7 @@ pub mod ext {
                                 stringify!(cmd_preprocess_generated_commands_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdPreprocessGeneratedCommandsEXT\0",
-                        );
+                        let cname = c"vkCmdPreprocessGeneratedCommandsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_preprocess_generated_commands_ext
@@ -10726,9 +10347,7 @@ pub mod ext {
                                 stringify!(cmd_execute_generated_commands_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdExecuteGeneratedCommandsEXT\0",
-                        );
+                        let cname = c"vkCmdExecuteGeneratedCommandsEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_execute_generated_commands_ext
@@ -10748,9 +10367,7 @@ pub mod ext {
                                 stringify!(create_indirect_commands_layout_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateIndirectCommandsLayoutEXT\0",
-                        );
+                        let cname = c"vkCreateIndirectCommandsLayoutEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_indirect_commands_layout_ext
@@ -10769,9 +10386,7 @@ pub mod ext {
                                 stringify!(destroy_indirect_commands_layout_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyIndirectCommandsLayoutEXT\0",
-                        );
+                        let cname = c"vkDestroyIndirectCommandsLayoutEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_indirect_commands_layout_ext
@@ -10791,9 +10406,7 @@ pub mod ext {
                                 stringify!(create_indirect_execution_set_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateIndirectExecutionSetEXT\0",
-                        );
+                        let cname = c"vkCreateIndirectExecutionSetEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             create_indirect_execution_set_ext
@@ -10812,9 +10425,7 @@ pub mod ext {
                                 stringify!(destroy_indirect_execution_set_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyIndirectExecutionSetEXT\0",
-                        );
+                        let cname = c"vkDestroyIndirectExecutionSetEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_indirect_execution_set_ext
@@ -10836,9 +10447,7 @@ pub mod ext {
                                 stringify!(update_indirect_execution_set_pipeline_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUpdateIndirectExecutionSetPipelineEXT\0",
-                        );
+                        let cname = c"vkUpdateIndirectExecutionSetPipelineEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             update_indirect_execution_set_pipeline_ext
@@ -10858,9 +10467,7 @@ pub mod ext {
                                 stringify!(update_indirect_execution_set_shader_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUpdateIndirectExecutionSetShaderEXT\0",
-                        );
+                        let cname = c"vkUpdateIndirectExecutionSetShaderEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             update_indirect_execution_set_shader_ext
@@ -10934,8 +10541,7 @@ pub mod ext {
                                 stringify!(cmd_set_depth_clamp_range_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDepthClampRangeEXT\0");
+                        let cname = c"vkCmdSetDepthClampRangeEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_depth_clamp_range_ext
@@ -11003,8 +10609,7 @@ pub mod ext {
                                 stringify!(get_memory_metal_handle_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryMetalHandleEXT\0");
+                        let cname = c"vkGetMemoryMetalHandleEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_metal_handle_ext
@@ -11026,9 +10631,7 @@ pub mod ext {
                                 stringify!(get_memory_metal_handle_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryMetalHandlePropertiesEXT\0",
-                        );
+                        let cname = c"vkGetMemoryMetalHandlePropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_metal_handle_properties_ext
@@ -11108,7 +10711,7 @@ pub mod ext {
                                 stringify!(cmd_end_rendering2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEndRendering2EXT\0");
+                        let cname = c"vkCmdEndRendering2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_rendering2_ext
@@ -11188,8 +10791,7 @@ pub mod ext {
                                 stringify!(cmd_begin_custom_resolve_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginCustomResolveEXT\0");
+                        let cname = c"vkCmdBeginCustomResolveEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_custom_resolve_ext
@@ -11361,9 +10963,7 @@ pub mod ext {
                                 stringify!(cmd_set_primitive_restart_index_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPrimitiveRestartIndexEXT\0",
-                        );
+                        let cname = c"vkCmdSetPrimitiveRestartIndexEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_primitive_restart_index_ext
@@ -11607,9 +11207,7 @@ pub mod fuchsia {
                                 stringify!(create_image_pipe_surface_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateImagePipeSurfaceFUCHSIA\0",
-                        );
+                        let cname = c"vkCreateImagePipeSurfaceFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             create_image_pipe_surface_fuchsia
@@ -11678,9 +11276,7 @@ pub mod fuchsia {
                                 stringify!(get_memory_zircon_handle_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryZirconHandleFUCHSIA\0",
-                        );
+                        let cname = c"vkGetMemoryZirconHandleFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_zircon_handle_fuchsia
@@ -11700,9 +11296,7 @@ pub mod fuchsia {
                                 stringify!(get_memory_zircon_handle_properties_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryZirconHandlePropertiesFUCHSIA\0",
-                        );
+                        let cname = c"vkGetMemoryZirconHandlePropertiesFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_zircon_handle_properties_fuchsia
@@ -11769,9 +11363,7 @@ pub mod fuchsia {
                                 stringify!(import_semaphore_zircon_handle_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkImportSemaphoreZirconHandleFUCHSIA\0",
-                        );
+                        let cname = c"vkImportSemaphoreZirconHandleFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             import_semaphore_zircon_handle_fuchsia
@@ -11792,9 +11384,7 @@ pub mod fuchsia {
                                 stringify!(get_semaphore_zircon_handle_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetSemaphoreZirconHandleFUCHSIA\0",
-                        );
+                        let cname = c"vkGetSemaphoreZirconHandleFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             get_semaphore_zircon_handle_fuchsia
@@ -11869,9 +11459,7 @@ pub mod fuchsia {
                                 stringify!(create_buffer_collection_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateBufferCollectionFUCHSIA\0",
-                        );
+                        let cname = c"vkCreateBufferCollectionFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             create_buffer_collection_fuchsia
@@ -11890,9 +11478,7 @@ pub mod fuchsia {
                                 stringify!(set_buffer_collection_image_constraints_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkSetBufferCollectionImageConstraintsFUCHSIA\0",
-                        );
+                        let cname = c"vkSetBufferCollectionImageConstraintsFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             set_buffer_collection_image_constraints_fuchsia
@@ -11911,9 +11497,7 @@ pub mod fuchsia {
                                 stringify!(set_buffer_collection_buffer_constraints_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkSetBufferCollectionBufferConstraintsFUCHSIA\0",
-                        );
+                        let cname = c"vkSetBufferCollectionBufferConstraintsFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             set_buffer_collection_buffer_constraints_fuchsia
@@ -11932,9 +11516,7 @@ pub mod fuchsia {
                                 stringify!(destroy_buffer_collection_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyBufferCollectionFUCHSIA\0",
-                        );
+                        let cname = c"vkDestroyBufferCollectionFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_buffer_collection_fuchsia
@@ -11953,9 +11535,7 @@ pub mod fuchsia {
                                 stringify!(get_buffer_collection_properties_fuchsia)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetBufferCollectionPropertiesFUCHSIA\0",
-                        );
+                        let cname = c"vkGetBufferCollectionPropertiesFUCHSIA";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_collection_properties_fuchsia
@@ -12026,9 +11606,7 @@ pub mod ggp {
                                 stringify!(create_stream_descriptor_surface_ggp)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateStreamDescriptorSurfaceGGP\0",
-                        );
+                        let cname = c"vkCreateStreamDescriptorSurfaceGGP";
                         let val = _f(cname);
                         if val.is_null() {
                             create_stream_descriptor_surface_ggp
@@ -12106,9 +11684,7 @@ pub mod google {
                                 stringify!(get_refresh_cycle_duration_google)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRefreshCycleDurationGOOGLE\0",
-                        );
+                        let cname = c"vkGetRefreshCycleDurationGOOGLE";
                         let val = _f(cname);
                         if val.is_null() {
                             get_refresh_cycle_duration_google
@@ -12128,9 +11704,7 @@ pub mod google {
                                 stringify!(get_past_presentation_timing_google)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPastPresentationTimingGOOGLE\0",
-                        );
+                        let cname = c"vkGetPastPresentationTimingGOOGLE";
                         let val = _f(cname);
                         if val.is_null() {
                             get_past_presentation_timing_google
@@ -12237,9 +11811,7 @@ pub mod huawei {
                                 stringify!(get_device_subpass_shading_max_workgroup_size_huawei)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI\0",
-                        );
+                        let cname = c"vkGetDeviceSubpassShadingMaxWorkgroupSizeHUAWEI";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_subpass_shading_max_workgroup_size_huawei
@@ -12256,8 +11828,7 @@ pub mod huawei {
                                 stringify!(cmd_subpass_shading_huawei)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSubpassShadingHUAWEI\0");
+                        let cname = c"vkCmdSubpassShadingHUAWEI";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_subpass_shading_huawei
@@ -12324,8 +11895,7 @@ pub mod huawei {
                                 stringify!(cmd_bind_invocation_mask_huawei)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindInvocationMaskHUAWEI\0");
+                        let cname = c"vkCmdBindInvocationMaskHUAWEI";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_invocation_mask_huawei
@@ -12394,8 +11964,7 @@ pub mod huawei {
                                 stringify!(cmd_draw_cluster_huawei)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawClusterHUAWEI\0");
+                        let cname = c"vkCmdDrawClusterHUAWEI";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_cluster_huawei
@@ -12414,9 +11983,7 @@ pub mod huawei {
                                 stringify!(cmd_draw_cluster_indirect_huawei)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawClusterIndirectHUAWEI\0",
-                        );
+                        let cname = c"vkCmdDrawClusterIndirectHUAWEI";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_cluster_indirect_huawei
@@ -12540,9 +12107,7 @@ pub mod intel {
                                 stringify!(initialize_performance_api_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkInitializePerformanceApiINTEL\0",
-                        );
+                        let cname = c"vkInitializePerformanceApiINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             initialize_performance_api_intel
@@ -12559,9 +12124,7 @@ pub mod intel {
                                 stringify!(uninitialize_performance_api_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUninitializePerformanceApiINTEL\0",
-                        );
+                        let cname = c"vkUninitializePerformanceApiINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             uninitialize_performance_api_intel
@@ -12579,9 +12142,7 @@ pub mod intel {
                                 stringify!(cmd_set_performance_marker_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPerformanceMarkerINTEL\0",
-                        );
+                        let cname = c"vkCmdSetPerformanceMarkerINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_performance_marker_intel
@@ -12599,9 +12160,7 @@ pub mod intel {
                                 stringify!(cmd_set_performance_stream_marker_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPerformanceStreamMarkerINTEL\0",
-                        );
+                        let cname = c"vkCmdSetPerformanceStreamMarkerINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_performance_stream_marker_intel
@@ -12619,9 +12178,7 @@ pub mod intel {
                                 stringify!(cmd_set_performance_override_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetPerformanceOverrideINTEL\0",
-                        );
+                        let cname = c"vkCmdSetPerformanceOverrideINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_performance_override_intel
@@ -12640,9 +12197,7 @@ pub mod intel {
                                 stringify!(acquire_performance_configuration_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkAcquirePerformanceConfigurationINTEL\0",
-                        );
+                        let cname = c"vkAcquirePerformanceConfigurationINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_performance_configuration_intel
@@ -12660,9 +12215,7 @@ pub mod intel {
                                 stringify!(release_performance_configuration_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkReleasePerformanceConfigurationINTEL\0",
-                        );
+                        let cname = c"vkReleasePerformanceConfigurationINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             release_performance_configuration_intel
@@ -12680,9 +12233,7 @@ pub mod intel {
                                 stringify!(queue_set_performance_configuration_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkQueueSetPerformanceConfigurationINTEL\0",
-                        );
+                        let cname = c"vkQueueSetPerformanceConfigurationINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_set_performance_configuration_intel
@@ -12701,9 +12252,7 @@ pub mod intel {
                                 stringify!(get_performance_parameter_intel)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPerformanceParameterINTEL\0",
-                        );
+                        let cname = c"vkGetPerformanceParameterINTEL";
                         let val = _f(cname);
                         if val.is_null() {
                             get_performance_parameter_intel
@@ -12785,7 +12334,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(destroy_surface_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroySurfaceKHR\0");
+                        let cname = c"vkDestroySurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_surface_khr
@@ -12805,9 +12354,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceSupportKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_support_khr
@@ -12826,9 +12373,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_capabilities_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceCapabilitiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceCapabilitiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_capabilities_khr
@@ -12848,9 +12393,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_formats_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceFormatsKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceFormatsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_formats_khr
@@ -12870,9 +12413,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_present_modes_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfacePresentModesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfacePresentModesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_present_modes_khr
@@ -12941,9 +12482,7 @@ pub mod khr {
                                 stringify!(get_physical_device_present_rectangles_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDevicePresentRectanglesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDevicePresentRectanglesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_present_rectangles_khr
@@ -13008,7 +12547,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_swapchain_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateSwapchainKHR\0");
+                        let cname = c"vkCreateSwapchainKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_swapchain_khr
@@ -13027,7 +12566,7 @@ pub mod khr {
                                 stringify!(destroy_swapchain_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroySwapchainKHR\0");
+                        let cname = c"vkDestroySwapchainKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_swapchain_khr
@@ -13047,8 +12586,7 @@ pub mod khr {
                                 stringify!(get_swapchain_images_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSwapchainImagesKHR\0");
+                        let cname = c"vkGetSwapchainImagesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_images_khr
@@ -13070,7 +12608,7 @@ pub mod khr {
                                 stringify!(acquire_next_image_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkAcquireNextImageKHR\0");
+                        let cname = c"vkAcquireNextImageKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_next_image_khr
@@ -13085,7 +12623,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(queue_present_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkQueuePresentKHR\0");
+                        let cname = c"vkQueuePresentKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_present_khr
@@ -13103,9 +12641,7 @@ pub mod khr {
                                 stringify!(get_device_group_present_capabilities_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupPresentCapabilitiesKHR\0",
-                        );
+                        let cname = c"vkGetDeviceGroupPresentCapabilitiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_present_capabilities_khr
@@ -13124,9 +12660,7 @@ pub mod khr {
                                 stringify!(get_device_group_surface_present_modes_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupSurfacePresentModesKHR\0",
-                        );
+                        let cname = c"vkGetDeviceGroupSurfacePresentModesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_surface_present_modes_khr
@@ -13145,8 +12679,7 @@ pub mod khr {
                                 stringify!(acquire_next_image2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireNextImage2KHR\0");
+                        let cname = c"vkAcquireNextImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_next_image2_khr
@@ -13221,9 +12754,7 @@ pub mod khr {
                                 stringify!(get_physical_device_display_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDisplayPropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDisplayPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_display_properties_khr
@@ -13242,9 +12773,7 @@ pub mod khr {
                                 stringify!(get_physical_device_display_plane_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDisplayPlanePropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDisplayPlanePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_display_plane_properties_khr
@@ -13264,9 +12793,7 @@ pub mod khr {
                                 stringify!(get_display_plane_supported_displays_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDisplayPlaneSupportedDisplaysKHR\0",
-                        );
+                        let cname = c"vkGetDisplayPlaneSupportedDisplaysKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_display_plane_supported_displays_khr
@@ -13286,8 +12813,7 @@ pub mod khr {
                                 stringify!(get_display_mode_properties_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetDisplayModePropertiesKHR\0");
+                        let cname = c"vkGetDisplayModePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_display_mode_properties_khr
@@ -13308,8 +12834,7 @@ pub mod khr {
                                 stringify!(create_display_mode_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateDisplayModeKHR\0");
+                        let cname = c"vkCreateDisplayModeKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_display_mode_khr
@@ -13329,9 +12854,7 @@ pub mod khr {
                                 stringify!(get_display_plane_capabilities_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDisplayPlaneCapabilitiesKHR\0",
-                        );
+                        let cname = c"vkGetDisplayPlaneCapabilitiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_display_plane_capabilities_khr
@@ -13351,9 +12874,7 @@ pub mod khr {
                                 stringify!(create_display_plane_surface_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateDisplayPlaneSurfaceKHR\0",
-                        );
+                        let cname = c"vkCreateDisplayPlaneSurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_display_plane_surface_khr
@@ -13422,8 +12943,7 @@ pub mod khr {
                                 stringify!(create_shared_swapchains_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateSharedSwapchainsKHR\0");
+                        let cname = c"vkCreateSharedSwapchainsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_shared_swapchains_khr
@@ -13493,8 +13013,7 @@ pub mod khr {
                                 stringify!(create_xlib_surface_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateXlibSurfaceKHR\0");
+                        let cname = c"vkCreateXlibSurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_xlib_surface_khr
@@ -13514,9 +13033,7 @@ pub mod khr {
                                 stringify!(get_physical_device_xlib_presentation_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceXlibPresentationSupportKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceXlibPresentationSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_xlib_presentation_support_khr
@@ -13586,7 +13103,7 @@ pub mod khr {
                                 stringify!(create_xcb_surface_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateXcbSurfaceKHR\0");
+                        let cname = c"vkCreateXcbSurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_xcb_surface_khr
@@ -13606,9 +13123,7 @@ pub mod khr {
                                 stringify!(get_physical_device_xcb_presentation_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceXcbPresentationSupportKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceXcbPresentationSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_xcb_presentation_support_khr
@@ -13678,8 +13193,7 @@ pub mod khr {
                                 stringify!(create_wayland_surface_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateWaylandSurfaceKHR\0");
+                        let cname = c"vkCreateWaylandSurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_wayland_surface_khr
@@ -13698,9 +13212,7 @@ pub mod khr {
                                 stringify!(get_physical_device_wayland_presentation_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceWaylandPresentationSupportKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceWaylandPresentationSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_wayland_presentation_support_khr
@@ -13768,8 +13280,7 @@ pub mod khr {
                                 stringify!(create_android_surface_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateAndroidSurfaceKHR\0");
+                        let cname = c"vkCreateAndroidSurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_android_surface_khr
@@ -13839,8 +13350,7 @@ pub mod khr {
                                 stringify!(create_win32_surface_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateWin32SurfaceKHR\0");
+                        let cname = c"vkCreateWin32SurfaceKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_win32_surface_khr
@@ -13858,9 +13368,7 @@ pub mod khr {
                                 stringify!(get_physical_device_win32_presentation_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceWin32PresentationSupportKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceWin32PresentationSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_win32_presentation_support_khr
@@ -13937,9 +13445,7 @@ pub mod khr {
                                 stringify!(get_physical_device_video_capabilities_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceVideoCapabilitiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceVideoCapabilitiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_video_capabilities_khr
@@ -13959,9 +13465,7 @@ pub mod khr {
                                 stringify!(get_physical_device_video_format_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceVideoFormatPropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceVideoFormatPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_video_format_properties_khr
@@ -14030,8 +13534,7 @@ pub mod khr {
                                 stringify!(create_video_session_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateVideoSessionKHR\0");
+                        let cname = c"vkCreateVideoSessionKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_video_session_khr
@@ -14050,8 +13553,7 @@ pub mod khr {
                                 stringify!(destroy_video_session_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyVideoSessionKHR\0");
+                        let cname = c"vkDestroyVideoSessionKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_video_session_khr
@@ -14071,9 +13573,7 @@ pub mod khr {
                                 stringify!(get_video_session_memory_requirements_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetVideoSessionMemoryRequirementsKHR\0",
-                        );
+                        let cname = c"vkGetVideoSessionMemoryRequirementsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_video_session_memory_requirements_khr
@@ -14093,8 +13593,7 @@ pub mod khr {
                                 stringify!(bind_video_session_memory_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkBindVideoSessionMemoryKHR\0");
+                        let cname = c"vkBindVideoSessionMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_video_session_memory_khr
@@ -14114,9 +13613,7 @@ pub mod khr {
                                 stringify!(create_video_session_parameters_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateVideoSessionParametersKHR\0",
-                        );
+                        let cname = c"vkCreateVideoSessionParametersKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_video_session_parameters_khr
@@ -14135,9 +13632,7 @@ pub mod khr {
                                 stringify!(update_video_session_parameters_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUpdateVideoSessionParametersKHR\0",
-                        );
+                        let cname = c"vkUpdateVideoSessionParametersKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             update_video_session_parameters_khr
@@ -14156,9 +13651,7 @@ pub mod khr {
                                 stringify!(destroy_video_session_parameters_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyVideoSessionParametersKHR\0",
-                        );
+                        let cname = c"vkDestroyVideoSessionParametersKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_video_session_parameters_khr
@@ -14176,8 +13669,7 @@ pub mod khr {
                                 stringify!(cmd_begin_video_coding_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginVideoCodingKHR\0");
+                        let cname = c"vkCmdBeginVideoCodingKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_video_coding_khr
@@ -14195,8 +13687,7 @@ pub mod khr {
                                 stringify!(cmd_end_video_coding_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndVideoCodingKHR\0");
+                        let cname = c"vkCmdEndVideoCodingKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_video_coding_khr
@@ -14214,8 +13705,7 @@ pub mod khr {
                                 stringify!(cmd_control_video_coding_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdControlVideoCodingKHR\0");
+                        let cname = c"vkCmdControlVideoCodingKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_control_video_coding_khr
@@ -14278,7 +13768,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_decode_video_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDecodeVideoKHR\0");
+                        let cname = c"vkCmdDecodeVideoKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_decode_video_khr
@@ -14366,8 +13856,7 @@ pub mod khr {
                                 stringify!(cmd_begin_rendering_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginRenderingKHR\0");
+                        let cname = c"vkCmdBeginRenderingKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_rendering_khr
@@ -14384,7 +13873,7 @@ pub mod khr {
                                 stringify!(cmd_end_rendering_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEndRenderingKHR\0");
+                        let cname = c"vkCmdEndRenderingKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_rendering_khr
@@ -14468,9 +13957,7 @@ pub mod khr {
                                 stringify!(get_physical_device_features2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceFeatures2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceFeatures2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_features2_khr
@@ -14488,9 +13975,7 @@ pub mod khr {
                                 stringify!(get_physical_device_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_properties2_khr
@@ -14509,9 +13994,7 @@ pub mod khr {
                                 stringify!(get_physical_device_format_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceFormatProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceFormatProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_format_properties2_khr
@@ -14530,9 +14013,7 @@ pub mod khr {
                                 stringify!(get_physical_device_image_format_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceImageFormatProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceImageFormatProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_image_format_properties2_khr
@@ -14551,9 +14032,7 @@ pub mod khr {
                                 stringify!(get_physical_device_queue_family_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceQueueFamilyProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceQueueFamilyProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_properties2_khr
@@ -14571,9 +14050,7 @@ pub mod khr {
                                 stringify!(get_physical_device_memory_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceMemoryProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceMemoryProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_memory_properties2_khr
@@ -14593,9 +14070,7 @@ pub mod khr {
                                 stringify!(get_physical_device_sparse_image_format_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSparseImageFormatProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSparseImageFormatProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_sparse_image_format_properties2_khr
@@ -14664,9 +14139,7 @@ pub mod khr {
                                 stringify!(get_physical_device_present_rectangles_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDevicePresentRectanglesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDevicePresentRectanglesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_present_rectangles_khr
@@ -14733,9 +14206,7 @@ pub mod khr {
                                 stringify!(get_device_group_peer_memory_features_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupPeerMemoryFeaturesKHR\0",
-                        );
+                        let cname = c"vkGetDeviceGroupPeerMemoryFeaturesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_peer_memory_features_khr
@@ -14753,7 +14224,7 @@ pub mod khr {
                                 stringify!(cmd_set_device_mask_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetDeviceMaskKHR\0");
+                        let cname = c"vkCmdSetDeviceMaskKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_device_mask_khr
@@ -14776,7 +14247,7 @@ pub mod khr {
                                 stringify!(cmd_dispatch_base_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDispatchBaseKHR\0");
+                        let cname = c"vkCmdDispatchBaseKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_base_khr
@@ -14794,9 +14265,7 @@ pub mod khr {
                                 stringify!(get_device_group_present_capabilities_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupPresentCapabilitiesKHR\0",
-                        );
+                        let cname = c"vkGetDeviceGroupPresentCapabilitiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_present_capabilities_khr
@@ -14815,9 +14284,7 @@ pub mod khr {
                                 stringify!(get_device_group_surface_present_modes_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceGroupSurfacePresentModesKHR\0",
-                        );
+                        let cname = c"vkGetDeviceGroupSurfacePresentModesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_group_surface_present_modes_khr
@@ -14836,8 +14303,7 @@ pub mod khr {
                                 stringify!(acquire_next_image2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireNextImage2KHR\0");
+                        let cname = c"vkAcquireNextImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_next_image2_khr
@@ -14911,7 +14377,7 @@ pub mod khr {
                                 stringify!(trim_command_pool_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkTrimCommandPoolKHR\0");
+                        let cname = c"vkTrimCommandPoolKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             trim_command_pool_khr
@@ -14980,9 +14446,7 @@ pub mod khr {
                                 stringify!(enumerate_physical_device_groups_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkEnumeratePhysicalDeviceGroupsKHR\0",
-                        );
+                        let cname = c"vkEnumeratePhysicalDeviceGroupsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             enumerate_physical_device_groups_khr
@@ -15050,9 +14514,7 @@ pub mod khr {
                                 stringify!(get_physical_device_external_buffer_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceExternalBufferPropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceExternalBufferPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_external_buffer_properties_khr
@@ -15127,8 +14589,7 @@ pub mod khr {
                                 stringify!(get_memory_win32_handle_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryWin32HandleKHR\0");
+                        let cname = c"vkGetMemoryWin32HandleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_win32_handle_khr
@@ -15150,9 +14611,7 @@ pub mod khr {
                                 stringify!(get_memory_win32_handle_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetMemoryWin32HandlePropertiesKHR\0",
-                        );
+                        let cname = c"vkGetMemoryWin32HandlePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_win32_handle_properties_khr
@@ -15217,7 +14676,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_memory_fd_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryFdKHR\0");
+                        let cname = c"vkGetMemoryFdKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_fd_khr
@@ -15237,8 +14696,7 @@ pub mod khr {
                                 stringify!(get_memory_fd_properties_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryFdPropertiesKHR\0");
+                        let cname = c"vkGetMemoryFdPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_fd_properties_khr
@@ -15315,9 +14773,7 @@ pub mod khr {
                                 stringify!(get_physical_device_external_semaphore_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceExternalSemaphorePropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceExternalSemaphorePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_external_semaphore_properties_khr
@@ -15391,9 +14847,7 @@ pub mod khr {
                                 stringify!(import_semaphore_win32_handle_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkImportSemaphoreWin32HandleKHR\0",
-                        );
+                        let cname = c"vkImportSemaphoreWin32HandleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             import_semaphore_win32_handle_khr
@@ -15412,8 +14866,7 @@ pub mod khr {
                                 stringify!(get_semaphore_win32_handle_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSemaphoreWin32HandleKHR\0");
+                        let cname = c"vkGetSemaphoreWin32HandleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_semaphore_win32_handle_khr
@@ -15480,8 +14933,7 @@ pub mod khr {
                                 stringify!(import_semaphore_fd_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkImportSemaphoreFdKHR\0");
+                        let cname = c"vkImportSemaphoreFdKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             import_semaphore_fd_khr
@@ -15497,7 +14949,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_semaphore_fd_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetSemaphoreFdKHR\0");
+                        let cname = c"vkGetSemaphoreFdKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_semaphore_fd_khr
@@ -15568,8 +15020,7 @@ pub mod khr {
                                 stringify!(cmd_push_descriptor_set_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdPushDescriptorSetKHR\0");
+                        let cname = c"vkCmdPushDescriptorSetKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_descriptor_set_khr
@@ -15590,9 +15041,7 @@ pub mod khr {
                                 stringify!(cmd_push_descriptor_set_with_template_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdPushDescriptorSetWithTemplateKHR\0",
-                        );
+                        let cname = c"vkCmdPushDescriptorSetWithTemplateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_descriptor_set_with_template_khr
@@ -15684,9 +15133,7 @@ pub mod khr {
                                 stringify!(create_descriptor_update_template_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateDescriptorUpdateTemplateKHR\0",
-                        );
+                        let cname = c"vkCreateDescriptorUpdateTemplateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_descriptor_update_template_khr
@@ -15705,9 +15152,7 @@ pub mod khr {
                                 stringify!(destroy_descriptor_update_template_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyDescriptorUpdateTemplateKHR\0",
-                        );
+                        let cname = c"vkDestroyDescriptorUpdateTemplateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_descriptor_update_template_khr
@@ -15727,9 +15172,7 @@ pub mod khr {
                                 stringify!(update_descriptor_set_with_template_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkUpdateDescriptorSetWithTemplateKHR\0",
-                        );
+                        let cname = c"vkUpdateDescriptorSetWithTemplateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             update_descriptor_set_with_template_khr
@@ -15750,9 +15193,7 @@ pub mod khr {
                                 stringify!(cmd_push_descriptor_set_with_template_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdPushDescriptorSetWithTemplateKHR\0",
-                        );
+                        let cname = c"vkCmdPushDescriptorSetWithTemplateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_descriptor_set_with_template_khr
@@ -15834,8 +15275,7 @@ pub mod khr {
                                 stringify!(create_render_pass2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateRenderPass2KHR\0");
+                        let cname = c"vkCreateRenderPass2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_render_pass2_khr
@@ -15854,8 +15294,7 @@ pub mod khr {
                                 stringify!(cmd_begin_render_pass2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBeginRenderPass2KHR\0");
+                        let cname = c"vkCmdBeginRenderPass2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_render_pass2_khr
@@ -15874,7 +15313,7 @@ pub mod khr {
                                 stringify!(cmd_next_subpass2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdNextSubpass2KHR\0");
+                        let cname = c"vkCmdNextSubpass2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_next_subpass2_khr
@@ -15892,8 +15331,7 @@ pub mod khr {
                                 stringify!(cmd_end_render_pass2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndRenderPass2KHR\0");
+                        let cname = c"vkCmdEndRenderPass2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_render_pass2_khr
@@ -15959,8 +15397,7 @@ pub mod khr {
                                 stringify!(get_swapchain_status_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSwapchainStatusKHR\0");
+                        let cname = c"vkGetSwapchainStatusKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_swapchain_status_khr
@@ -16028,9 +15465,7 @@ pub mod khr {
                                 stringify!(get_physical_device_external_fence_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceExternalFencePropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceExternalFencePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_external_fence_properties_khr
@@ -16106,8 +15541,7 @@ pub mod khr {
                                 stringify!(import_fence_win32_handle_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkImportFenceWin32HandleKHR\0");
+                        let cname = c"vkImportFenceWin32HandleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             import_fence_win32_handle_khr
@@ -16126,8 +15560,7 @@ pub mod khr {
                                 stringify!(get_fence_win32_handle_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetFenceWin32HandleKHR\0");
+                        let cname = c"vkGetFenceWin32HandleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_fence_win32_handle_khr
@@ -16191,7 +15624,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(import_fence_fd_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkImportFenceFdKHR\0");
+                        let cname = c"vkImportFenceFdKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             import_fence_fd_khr
@@ -16207,7 +15640,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_fence_fd_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetFenceFdKHR\0");
+                        let cname = c"vkGetFenceFdKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_fence_fd_khr
@@ -16276,9 +15709,8 @@ pub mod khr {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (enumerate_physical_device_queue_family_performance_query_counters_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR\0",
-                        );
+                        let cname =
+                            c"vkEnumeratePhysicalDeviceQueueFamilyPerformanceQueryCountersKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             enumerate_physical_device_queue_family_performance_query_counters_khr
@@ -16299,9 +15731,7 @@ pub mod khr {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceQueueFamilyPerformanceQueryPassesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_queue_family_performance_query_passes_khr
@@ -16359,8 +15789,7 @@ pub mod khr {
                                 stringify!(acquire_profiling_lock_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireProfilingLockKHR\0");
+                        let cname = c"vkAcquireProfilingLockKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_profiling_lock_khr
@@ -16377,8 +15806,7 @@ pub mod khr {
                                 stringify!(release_profiling_lock_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkReleaseProfilingLockKHR\0");
+                        let cname = c"vkReleaseProfilingLockKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             release_profiling_lock_khr
@@ -16454,9 +15882,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_capabilities2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceCapabilities2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceCapabilities2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_capabilities2_khr
@@ -16476,9 +15902,7 @@ pub mod khr {
                                 stringify!(get_physical_device_surface_formats2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSurfaceFormats2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceSurfaceFormats2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_surface_formats2_khr
@@ -16557,9 +15981,7 @@ pub mod khr {
                                 stringify!(get_physical_device_display_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDisplayProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDisplayProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_display_properties2_khr
@@ -16578,9 +16000,7 @@ pub mod khr {
                                 stringify!(get_physical_device_display_plane_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceDisplayPlaneProperties2KHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceDisplayPlaneProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_display_plane_properties2_khr
@@ -16600,9 +16020,7 @@ pub mod khr {
                                 stringify!(get_display_mode_properties2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDisplayModeProperties2KHR\0",
-                        );
+                        let cname = c"vkGetDisplayModeProperties2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_display_mode_properties2_khr
@@ -16621,9 +16039,7 @@ pub mod khr {
                                 stringify!(get_display_plane_capabilities2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDisplayPlaneCapabilities2KHR\0",
-                        );
+                        let cname = c"vkGetDisplayPlaneCapabilities2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_display_plane_capabilities2_khr
@@ -16720,9 +16136,7 @@ pub mod khr {
                                 stringify!(get_image_memory_requirements2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageMemoryRequirements2KHR\0",
-                        );
+                        let cname = c"vkGetImageMemoryRequirements2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_memory_requirements2_khr
@@ -16741,9 +16155,7 @@ pub mod khr {
                                 stringify!(get_buffer_memory_requirements2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetBufferMemoryRequirements2KHR\0",
-                        );
+                        let cname = c"vkGetBufferMemoryRequirements2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_memory_requirements2_khr
@@ -16763,9 +16175,7 @@ pub mod khr {
                                 stringify!(get_image_sparse_memory_requirements2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageSparseMemoryRequirements2KHR\0",
-                        );
+                        let cname = c"vkGetImageSparseMemoryRequirements2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_sparse_memory_requirements2_khr
@@ -16871,9 +16281,7 @@ pub mod khr {
                                 stringify!(create_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkCreateAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_acceleration_structure_khr
@@ -16892,9 +16300,7 @@ pub mod khr {
                                 stringify!(destroy_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkDestroyAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_acceleration_structure_khr
@@ -16914,9 +16320,7 @@ pub mod khr {
                                 stringify!(cmd_build_acceleration_structures_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBuildAccelerationStructuresKHR\0",
-                        );
+                        let cname = c"vkCmdBuildAccelerationStructuresKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_acceleration_structures_khr
@@ -16938,9 +16342,7 @@ pub mod khr {
                                 stringify!(cmd_build_acceleration_structures_indirect_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBuildAccelerationStructuresIndirectKHR\0",
-                        );
+                        let cname = c"vkCmdBuildAccelerationStructuresIndirectKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_acceleration_structures_indirect_khr
@@ -16961,9 +16363,7 @@ pub mod khr {
                                 stringify!(build_acceleration_structures_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkBuildAccelerationStructuresKHR\0",
-                        );
+                        let cname = c"vkBuildAccelerationStructuresKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             build_acceleration_structures_khr
@@ -16982,9 +16382,7 @@ pub mod khr {
                                 stringify!(copy_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCopyAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkCopyAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_acceleration_structure_khr
@@ -17003,9 +16401,7 @@ pub mod khr {
                                 stringify!(copy_acceleration_structure_to_memory_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCopyAccelerationStructureToMemoryKHR\0",
-                        );
+                        let cname = c"vkCopyAccelerationStructureToMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_acceleration_structure_to_memory_khr
@@ -17024,9 +16420,7 @@ pub mod khr {
                                 stringify!(copy_memory_to_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCopyMemoryToAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkCopyMemoryToAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             copy_memory_to_acceleration_structure_khr
@@ -17049,9 +16443,7 @@ pub mod khr {
                                 stringify!(write_acceleration_structures_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkWriteAccelerationStructuresPropertiesKHR\0",
-                        );
+                        let cname = c"vkWriteAccelerationStructuresPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             write_acceleration_structures_properties_khr
@@ -17069,9 +16461,7 @@ pub mod khr {
                                 stringify!(cmd_copy_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkCmdCopyAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_acceleration_structure_khr
@@ -17089,9 +16479,7 @@ pub mod khr {
                                 stringify!(cmd_copy_acceleration_structure_to_memory_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyAccelerationStructureToMemoryKHR\0",
-                        );
+                        let cname = c"vkCmdCopyAccelerationStructureToMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_acceleration_structure_to_memory_khr
@@ -17109,9 +16497,7 @@ pub mod khr {
                                 stringify!(cmd_copy_memory_to_acceleration_structure_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyMemoryToAccelerationStructureKHR\0",
-                        );
+                        let cname = c"vkCmdCopyMemoryToAccelerationStructureKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_to_acceleration_structure_khr
@@ -17129,9 +16515,7 @@ pub mod khr {
                                 stringify!(get_acceleration_structure_device_address_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAccelerationStructureDeviceAddressKHR\0",
-                        );
+                        let cname = c"vkGetAccelerationStructureDeviceAddressKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_acceleration_structure_device_address_khr
@@ -17153,9 +16537,7 @@ pub mod khr {
                                 stringify!(cmd_write_acceleration_structures_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdWriteAccelerationStructuresPropertiesKHR\0",
-                        );
+                        let cname = c"vkCmdWriteAccelerationStructuresPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_acceleration_structures_properties_khr
@@ -17174,9 +16556,7 @@ pub mod khr {
                                 stringify!(get_device_acceleration_structure_compatibility_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceAccelerationStructureCompatibilityKHR\0",
-                        );
+                        let cname = c"vkGetDeviceAccelerationStructureCompatibilityKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_acceleration_structure_compatibility_khr
@@ -17197,9 +16577,7 @@ pub mod khr {
                                 stringify!(get_acceleration_structure_build_sizes_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAccelerationStructureBuildSizesKHR\0",
-                        );
+                        let cname = c"vkGetAccelerationStructureBuildSizesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_acceleration_structure_build_sizes_khr
@@ -17277,7 +16655,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_trace_rays_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdTraceRaysKHR\0");
+                        let cname = c"vkCmdTraceRaysKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_trace_rays_khr
@@ -17300,9 +16678,7 @@ pub mod khr {
                                 stringify!(create_ray_tracing_pipelines_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateRayTracingPipelinesKHR\0",
-                        );
+                        let cname = c"vkCreateRayTracingPipelinesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_ray_tracing_pipelines_khr
@@ -17324,9 +16700,7 @@ pub mod khr {
                                 stringify!(get_ray_tracing_shader_group_handles_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRayTracingShaderGroupHandlesKHR\0",
-                        );
+                        let cname = c"vkGetRayTracingShaderGroupHandlesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_ray_tracing_shader_group_handles_khr
@@ -17348,9 +16722,7 @@ pub mod khr {
                                 stringify!(get_ray_tracing_capture_replay_shader_group_handles_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRayTracingCaptureReplayShaderGroupHandlesKHR\0",
-                        );
+                        let cname = c"vkGetRayTracingCaptureReplayShaderGroupHandlesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_ray_tracing_capture_replay_shader_group_handles_khr
@@ -17372,8 +16744,7 @@ pub mod khr {
                                 stringify!(cmd_trace_rays_indirect_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdTraceRaysIndirectKHR\0");
+                        let cname = c"vkCmdTraceRaysIndirectKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_trace_rays_indirect_khr
@@ -17393,9 +16764,7 @@ pub mod khr {
                                 stringify!(get_ray_tracing_shader_group_stack_size_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRayTracingShaderGroupStackSizeKHR\0",
-                        );
+                        let cname = c"vkGetRayTracingShaderGroupStackSizeKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_ray_tracing_shader_group_stack_size_khr
@@ -17413,9 +16782,7 @@ pub mod khr {
                                 stringify!(cmd_set_ray_tracing_pipeline_stack_size_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRayTracingPipelineStackSizeKHR\0",
-                        );
+                        let cname = c"vkCmdSetRayTracingPipelineStackSizeKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_ray_tracing_pipeline_stack_size_khr
@@ -17491,9 +16858,7 @@ pub mod khr {
                                 stringify!(create_sampler_ycbcr_conversion_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateSamplerYcbcrConversionKHR\0",
-                        );
+                        let cname = c"vkCreateSamplerYcbcrConversionKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_sampler_ycbcr_conversion_khr
@@ -17512,9 +16877,7 @@ pub mod khr {
                                 stringify!(destroy_sampler_ycbcr_conversion_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroySamplerYcbcrConversionKHR\0",
-                        );
+                        let cname = c"vkDestroySamplerYcbcrConversionKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_sampler_ycbcr_conversion_khr
@@ -17582,8 +16945,7 @@ pub mod khr {
                                 stringify!(bind_buffer_memory2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkBindBufferMemory2KHR\0");
+                        let cname = c"vkBindBufferMemory2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_buffer_memory2_khr
@@ -17602,7 +16964,7 @@ pub mod khr {
                                 stringify!(bind_image_memory2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkBindImageMemory2KHR\0");
+                        let cname = c"vkBindImageMemory2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_image_memory2_khr
@@ -17669,9 +17031,7 @@ pub mod khr {
                                 stringify!(get_descriptor_set_layout_support_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDescriptorSetLayoutSupportKHR\0",
-                        );
+                        let cname = c"vkGetDescriptorSetLayoutSupportKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_set_layout_support_khr
@@ -17745,8 +17105,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indirect_count_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndirectCountKHR\0");
+                        let cname = c"vkCmdDrawIndirectCountKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect_count_khr
@@ -17769,9 +17128,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indexed_indirect_count_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawIndexedIndirectCountKHR\0",
-                        );
+                        let cname = c"vkCmdDrawIndexedIndirectCountKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indexed_indirect_count_khr
@@ -17910,8 +17267,7 @@ pub mod khr {
                                 stringify!(get_semaphore_counter_value_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSemaphoreCounterValueKHR\0");
+                        let cname = c"vkGetSemaphoreCounterValueKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_semaphore_counter_value_khr
@@ -17927,7 +17283,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(wait_semaphores_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkWaitSemaphoresKHR\0");
+                        let cname = c"vkWaitSemaphoresKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             wait_semaphores_khr
@@ -17942,7 +17298,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(signal_semaphore_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkSignalSemaphoreKHR\0");
+                        let cname = c"vkSignalSemaphoreKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             signal_semaphore_khr
@@ -18026,9 +17382,7 @@ pub mod khr {
                                 stringify!(get_physical_device_fragment_shading_rates_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceFragmentShadingRatesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceFragmentShadingRatesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_fragment_shading_rates_khr
@@ -18086,9 +17440,7 @@ pub mod khr {
                                 stringify!(cmd_set_fragment_shading_rate_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetFragmentShadingRateKHR\0",
-                        );
+                        let cname = c"vkCmdSetFragmentShadingRateKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_fragment_shading_rate_khr
@@ -18164,9 +17516,7 @@ pub mod khr {
                                 stringify!(cmd_set_rendering_attachment_locations_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRenderingAttachmentLocationsKHR\0",
-                        );
+                        let cname = c"vkCmdSetRenderingAttachmentLocationsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rendering_attachment_locations_khr
@@ -18184,9 +17534,7 @@ pub mod khr {
                                 stringify!(cmd_set_rendering_input_attachment_indices_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetRenderingInputAttachmentIndicesKHR\0",
-                        );
+                        let cname = c"vkCmdSetRenderingInputAttachmentIndicesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_rendering_input_attachment_indices_khr
@@ -18286,7 +17634,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(wait_for_present_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkWaitForPresentKHR\0");
+                        let cname = c"vkWaitForPresentKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             wait_for_present_khr
@@ -18362,8 +17710,7 @@ pub mod khr {
                                 stringify!(get_buffer_device_address_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetBufferDeviceAddressKHR\0");
+                        let cname = c"vkGetBufferDeviceAddressKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_device_address_khr
@@ -18381,9 +17728,7 @@ pub mod khr {
                                 stringify!(get_buffer_opaque_capture_address_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetBufferOpaqueCaptureAddressKHR\0",
-                        );
+                        let cname = c"vkGetBufferOpaqueCaptureAddressKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_buffer_opaque_capture_address_khr
@@ -18401,9 +17746,7 @@ pub mod khr {
                                 stringify!(get_device_memory_opaque_capture_address_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceMemoryOpaqueCaptureAddressKHR\0",
-                        );
+                        let cname = c"vkGetDeviceMemoryOpaqueCaptureAddressKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_memory_opaque_capture_address_khr
@@ -18475,8 +17818,7 @@ pub mod khr {
                                 stringify!(create_deferred_operation_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateDeferredOperationKHR\0");
+                        let cname = c"vkCreateDeferredOperationKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_deferred_operation_khr
@@ -18495,8 +17837,7 @@ pub mod khr {
                                 stringify!(destroy_deferred_operation_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyDeferredOperationKHR\0");
+                        let cname = c"vkDestroyDeferredOperationKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_deferred_operation_khr
@@ -18514,9 +17855,7 @@ pub mod khr {
                                 stringify!(get_deferred_operation_max_concurrency_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeferredOperationMaxConcurrencyKHR\0",
-                        );
+                        let cname = c"vkGetDeferredOperationMaxConcurrencyKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_deferred_operation_max_concurrency_khr
@@ -18534,9 +17873,7 @@ pub mod khr {
                                 stringify!(get_deferred_operation_result_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeferredOperationResultKHR\0",
-                        );
+                        let cname = c"vkGetDeferredOperationResultKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_deferred_operation_result_khr
@@ -18554,8 +17891,7 @@ pub mod khr {
                                 stringify!(deferred_operation_join_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDeferredOperationJoinKHR\0");
+                        let cname = c"vkDeferredOperationJoinKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             deferred_operation_join_khr
@@ -18626,9 +17962,7 @@ pub mod khr {
                                 stringify!(get_pipeline_executable_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPipelineExecutablePropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPipelineExecutablePropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_executable_properties_khr
@@ -18648,9 +17982,7 @@ pub mod khr {
                                 stringify!(get_pipeline_executable_statistics_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPipelineExecutableStatisticsKHR\0",
-                        );
+                        let cname = c"vkGetPipelineExecutableStatisticsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_executable_statistics_khr
@@ -18670,9 +18002,7 @@ pub mod khr {
                                 stringify!(get_pipeline_executable_internal_representations_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPipelineExecutableInternalRepresentationsKHR\0",
-                        );
+                        let cname = c"vkGetPipelineExecutableInternalRepresentationsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_executable_internal_representations_khr
@@ -18737,7 +18067,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(map_memory2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkMapMemory2KHR\0");
+                        let cname = c"vkMapMemory2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             map_memory2_khr
@@ -18752,7 +18082,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(unmap_memory2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkUnmapMemory2KHR\0");
+                        let cname = c"vkUnmapMemory2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             unmap_memory2_khr
@@ -18852,9 +18182,7 @@ pub mod khr {
                                 )
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceVideoEncodeQualityLevelPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_video_encode_quality_level_properties_khr
@@ -18915,9 +18243,7 @@ pub mod khr {
                                 stringify!(get_encoded_video_session_parameters_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetEncodedVideoSessionParametersKHR\0",
-                        );
+                        let cname = c"vkGetEncodedVideoSessionParametersKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_encoded_video_session_parameters_khr
@@ -18932,7 +18258,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_encode_video_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEncodeVideoKHR\0");
+                        let cname = c"vkCmdEncodeVideoKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_encode_video_khr
@@ -19001,7 +18327,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_set_event2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetEvent2KHR\0");
+                        let cname = c"vkCmdSetEvent2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_event2_khr
@@ -19017,7 +18343,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_reset_event2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdResetEvent2KHR\0");
+                        let cname = c"vkCmdResetEvent2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_reset_event2_khr
@@ -19034,7 +18360,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_wait_events2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdWaitEvents2KHR\0");
+                        let cname = c"vkCmdWaitEvents2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_wait_events2_khr
@@ -19052,8 +18378,7 @@ pub mod khr {
                                 stringify!(cmd_pipeline_barrier2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdPipelineBarrier2KHR\0");
+                        let cname = c"vkCmdPipelineBarrier2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_pipeline_barrier2_khr
@@ -19073,8 +18398,7 @@ pub mod khr {
                                 stringify!(cmd_write_timestamp2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdWriteTimestamp2KHR\0");
+                        let cname = c"vkCmdWriteTimestamp2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_timestamp2_khr
@@ -19091,7 +18415,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(queue_submit2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkQueueSubmit2KHR\0");
+                        let cname = c"vkQueueSubmit2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_submit2_khr
@@ -19178,8 +18502,7 @@ pub mod khr {
                                 stringify!(cmd_bind_index_buffer3_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindIndexBuffer3KHR\0");
+                        let cname = c"vkCmdBindIndexBuffer3KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_index_buffer3_khr
@@ -19199,8 +18522,7 @@ pub mod khr {
                                 stringify!(cmd_bind_vertex_buffers3_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindVertexBuffers3KHR\0");
+                        let cname = c"vkCmdBindVertexBuffers3KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_vertex_buffers3_khr
@@ -19218,7 +18540,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indirect2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndirect2KHR\0");
+                        let cname = c"vkCmdDrawIndirect2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect2_khr
@@ -19236,8 +18558,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indexed_indirect2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndexedIndirect2KHR\0");
+                        let cname = c"vkCmdDrawIndexedIndirect2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indexed_indirect2_khr
@@ -19255,8 +18576,7 @@ pub mod khr {
                                 stringify!(cmd_dispatch_indirect2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDispatchIndirect2KHR\0");
+                        let cname = c"vkCmdDispatchIndirect2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_indirect2_khr
@@ -19271,7 +18591,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_copy_memory_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMemoryKHR\0");
+                        let cname = c"vkCmdCopyMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_khr
@@ -19289,8 +18609,7 @@ pub mod khr {
                                 stringify!(cmd_copy_memory_to_image_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMemoryToImageKHR\0");
+                        let cname = c"vkCmdCopyMemoryToImageKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_to_image_khr
@@ -19308,8 +18627,7 @@ pub mod khr {
                                 stringify!(cmd_copy_image_to_memory_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyImageToMemoryKHR\0");
+                        let cname = c"vkCmdCopyImageToMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_image_to_memory_khr
@@ -19330,7 +18648,7 @@ pub mod khr {
                                 stringify!(cmd_update_memory_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdUpdateMemoryKHR\0");
+                        let cname = c"vkCmdUpdateMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_update_memory_khr
@@ -19347,7 +18665,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_fill_memory_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdFillMemoryKHR\0");
+                        let cname = c"vkCmdFillMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_fill_memory_khr
@@ -19370,9 +18688,7 @@ pub mod khr {
                                 stringify!(cmd_copy_query_pool_results_to_memory_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyQueryPoolResultsToMemoryKHR\0",
-                        );
+                        let cname = c"vkCmdCopyQueryPoolResultsToMemoryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_query_pool_results_to_memory_khr
@@ -19390,8 +18706,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indirect_count2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawIndirectCount2KHR\0");
+                        let cname = c"vkCmdDrawIndirectCount2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect_count2_khr
@@ -19409,9 +18724,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indexed_indirect_count2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawIndexedIndirectCount2KHR\0",
-                        );
+                        let cname = c"vkCmdDrawIndexedIndirectCount2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indexed_indirect_count2_khr
@@ -19429,9 +18742,7 @@ pub mod khr {
                                 stringify!(cmd_begin_conditional_rendering2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginConditionalRendering2EXT\0",
-                        );
+                        let cname = c"vkCmdBeginConditionalRendering2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_conditional_rendering2_ext
@@ -19451,9 +18762,7 @@ pub mod khr {
                                 stringify!(cmd_bind_transform_feedback_buffers2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBindTransformFeedbackBuffers2EXT\0",
-                        );
+                        let cname = c"vkCmdBindTransformFeedbackBuffers2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_transform_feedback_buffers2_ext
@@ -19473,9 +18782,7 @@ pub mod khr {
                                 stringify!(cmd_begin_transform_feedback2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginTransformFeedback2EXT\0",
-                        );
+                        let cname = c"vkCmdBeginTransformFeedback2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_transform_feedback2_ext
@@ -19495,8 +18802,7 @@ pub mod khr {
                                 stringify!(cmd_end_transform_feedback2_ext)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndTransformFeedback2EXT\0");
+                        let cname = c"vkCmdEndTransformFeedback2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_transform_feedback2_ext
@@ -19518,9 +18824,7 @@ pub mod khr {
                                 stringify!(cmd_draw_indirect_byte_count2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawIndirectByteCount2EXT\0",
-                        );
+                        let cname = c"vkCmdDrawIndirectByteCount2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_indirect_byte_count2_ext
@@ -19538,9 +18842,7 @@ pub mod khr {
                                 stringify!(cmd_draw_mesh_tasks_indirect2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawMeshTasksIndirect2EXT\0",
-                        );
+                        let cname = c"vkCmdDrawMeshTasksIndirect2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect2_ext
@@ -19558,9 +18860,7 @@ pub mod khr {
                                 stringify!(cmd_draw_mesh_tasks_indirect_count2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawMeshTasksIndirectCount2EXT\0",
-                        );
+                        let cname = c"vkCmdDrawMeshTasksIndirectCount2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect_count2_ext
@@ -19578,8 +18878,7 @@ pub mod khr {
                                 stringify!(cmd_write_marker_to_memory_amd)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdWriteMarkerToMemoryAMD\0");
+                        let cname = c"vkCmdWriteMarkerToMemoryAMD";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_marker_to_memory_amd
@@ -19599,9 +18898,7 @@ pub mod khr {
                                 stringify!(create_acceleration_structure2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateAccelerationStructure2KHR\0",
-                        );
+                        let cname = c"vkCreateAccelerationStructure2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_acceleration_structure2_khr
@@ -19700,7 +18997,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_copy_buffer2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyBuffer2KHR\0");
+                        let cname = c"vkCmdCopyBuffer2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_buffer2_khr
@@ -19715,7 +19012,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_copy_image2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyImage2KHR\0");
+                        let cname = c"vkCmdCopyImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_image2_khr
@@ -19733,8 +19030,7 @@ pub mod khr {
                                 stringify!(cmd_copy_buffer_to_image2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyBufferToImage2KHR\0");
+                        let cname = c"vkCmdCopyBufferToImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_buffer_to_image2_khr
@@ -19752,8 +19048,7 @@ pub mod khr {
                                 stringify!(cmd_copy_image_to_buffer2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyImageToBuffer2KHR\0");
+                        let cname = c"vkCmdCopyImageToBuffer2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_image_to_buffer2_khr
@@ -19768,7 +19063,7 @@ pub mod khr {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_blit_image2_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdBlitImage2KHR\0");
+                        let cname = c"vkCmdBlitImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_blit_image2_khr
@@ -19786,7 +19081,7 @@ pub mod khr {
                                 stringify!(cmd_resolve_image2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdResolveImage2KHR\0");
+                        let cname = c"vkCmdResolveImage2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_resolve_image2_khr
@@ -19859,8 +19154,7 @@ pub mod khr {
                                 stringify!(cmd_trace_rays_indirect2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdTraceRaysIndirect2KHR\0");
+                        let cname = c"vkCmdTraceRaysIndirect2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_trace_rays_indirect2_khr
@@ -19944,9 +19238,7 @@ pub mod khr {
                                 stringify!(get_device_buffer_memory_requirements_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceBufferMemoryRequirementsKHR\0",
-                        );
+                        let cname = c"vkGetDeviceBufferMemoryRequirementsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_buffer_memory_requirements_khr
@@ -19965,9 +19257,7 @@ pub mod khr {
                                 stringify!(get_device_image_memory_requirements_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceImageMemoryRequirementsKHR\0",
-                        );
+                        let cname = c"vkGetDeviceImageMemoryRequirementsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_image_memory_requirements_khr
@@ -19987,9 +19277,7 @@ pub mod khr {
                                 stringify!(get_device_image_sparse_memory_requirements_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceImageSparseMemoryRequirementsKHR\0",
-                        );
+                        let cname = c"vkGetDeviceImageSparseMemoryRequirementsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_image_sparse_memory_requirements_khr
@@ -20076,8 +19364,7 @@ pub mod khr {
                                 stringify!(cmd_bind_index_buffer2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindIndexBuffer2KHR\0");
+                        let cname = c"vkCmdBindIndexBuffer2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_index_buffer2_khr
@@ -20096,9 +19383,7 @@ pub mod khr {
                                 stringify!(get_rendering_area_granularity_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRenderingAreaGranularityKHR\0",
-                        );
+                        let cname = c"vkGetRenderingAreaGranularityKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_rendering_area_granularity_khr
@@ -20117,9 +19402,7 @@ pub mod khr {
                                 stringify!(get_device_image_subresource_layout_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceImageSubresourceLayoutKHR\0",
-                        );
+                        let cname = c"vkGetDeviceImageSubresourceLayoutKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_image_subresource_layout_khr
@@ -20139,9 +19422,7 @@ pub mod khr {
                                 stringify!(get_image_subresource_layout2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetImageSubresourceLayout2KHR\0",
-                        );
+                        let cname = c"vkGetImageSubresourceLayout2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_subresource_layout2_khr
@@ -20215,7 +19496,7 @@ pub mod khr {
                                 stringify!(wait_for_present2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkWaitForPresent2KHR\0");
+                        let cname = c"vkWaitForPresent2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             wait_for_present2_khr
@@ -20294,8 +19575,7 @@ pub mod khr {
                                 stringify!(create_pipeline_binaries_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreatePipelineBinariesKHR\0");
+                        let cname = c"vkCreatePipelineBinariesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             create_pipeline_binaries_khr
@@ -20314,8 +19594,7 @@ pub mod khr {
                                 stringify!(destroy_pipeline_binary_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyPipelineBinaryKHR\0");
+                        let cname = c"vkDestroyPipelineBinaryKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_pipeline_binary_khr
@@ -20331,7 +19610,7 @@ pub mod khr {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_pipeline_key_khr)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetPipelineKeyKHR\0");
+                        let cname = c"vkGetPipelineKeyKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_key_khr
@@ -20352,8 +19631,7 @@ pub mod khr {
                                 stringify!(get_pipeline_binary_data_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetPipelineBinaryDataKHR\0");
+                        let cname = c"vkGetPipelineBinaryDataKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_binary_data_khr
@@ -20372,9 +19650,7 @@ pub mod khr {
                                 stringify!(release_captured_pipeline_data_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkReleaseCapturedPipelineDataKHR\0",
-                        );
+                        let cname = c"vkReleaseCapturedPipelineDataKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             release_captured_pipeline_data_khr
@@ -20447,8 +19723,7 @@ pub mod khr {
                                 stringify!(release_swapchain_images_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkReleaseSwapchainImagesKHR\0");
+                        let cname = c"vkReleaseSwapchainImagesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             release_swapchain_images_khr
@@ -20523,9 +19798,7 @@ pub mod khr {
                                 stringify!(get_physical_device_cooperative_matrix_properties_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCooperativeMatrixPropertiesKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_matrix_properties_khr
@@ -20662,8 +19935,7 @@ pub mod khr {
                                 stringify!(cmd_set_line_stipple_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetLineStippleKHR\0");
+                        let cname = c"vkCmdSetLineStippleKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_line_stipple_khr
@@ -20731,9 +20003,7 @@ pub mod khr {
                                 stringify!(get_physical_device_calibrateable_time_domains_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCalibrateableTimeDomainsKHR\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCalibrateableTimeDomainsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_calibrateable_time_domains_khr
@@ -20793,8 +20063,7 @@ pub mod khr {
                                 stringify!(get_calibrated_timestamps_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetCalibratedTimestampsKHR\0");
+                        let cname = c"vkGetCalibratedTimestampsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_calibrated_timestamps_khr
@@ -20877,8 +20146,7 @@ pub mod khr {
                                 stringify!(cmd_bind_descriptor_sets2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindDescriptorSets2KHR\0");
+                        let cname = c"vkCmdBindDescriptorSets2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_descriptor_sets2_khr
@@ -20896,8 +20164,7 @@ pub mod khr {
                                 stringify!(cmd_push_constants2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdPushConstants2KHR\0");
+                        let cname = c"vkCmdPushConstants2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_constants2_khr
@@ -20915,8 +20182,7 @@ pub mod khr {
                                 stringify!(cmd_push_descriptor_set2_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdPushDescriptorSet2KHR\0");
+                        let cname = c"vkCmdPushDescriptorSet2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_descriptor_set2_khr
@@ -20934,9 +20200,7 @@ pub mod khr {
                                 stringify!(cmd_push_descriptor_set_with_template2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdPushDescriptorSetWithTemplate2KHR\0",
-                        );
+                        let cname = c"vkCmdPushDescriptorSetWithTemplate2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_push_descriptor_set_with_template2_khr
@@ -20954,9 +20218,7 @@ pub mod khr {
                                 stringify!(cmd_set_descriptor_buffer_offsets2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetDescriptorBufferOffsets2EXT\0",
-                        );
+                        let cname = c"vkCmdSetDescriptorBufferOffsets2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_descriptor_buffer_offsets2_ext
@@ -20974,9 +20236,7 @@ pub mod khr {
                                 stringify!(cmd_bind_descriptor_buffer_embedded_samplers2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBindDescriptorBufferEmbeddedSamplers2EXT\0",
-                        );
+                        let cname = c"vkCmdBindDescriptorBufferEmbeddedSamplers2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_descriptor_buffer_embedded_samplers2_ext
@@ -21043,8 +20303,7 @@ pub mod khr {
                                 stringify!(cmd_copy_memory_indirect_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMemoryIndirectKHR\0");
+                        let cname = c"vkCmdCopyMemoryIndirectKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_indirect_khr
@@ -21062,9 +20321,7 @@ pub mod khr {
                                 stringify!(cmd_copy_memory_to_image_indirect_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyMemoryToImageIndirectKHR\0",
-                        );
+                        let cname = c"vkCmdCopyMemoryToImageIndirectKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_to_image_indirect_khr
@@ -21161,8 +20418,7 @@ pub mod khr {
                                 stringify!(get_device_fault_reports_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetDeviceFaultReportsKHR\0");
+                        let cname = c"vkGetDeviceFaultReportsKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_fault_reports_khr
@@ -21180,8 +20436,7 @@ pub mod khr {
                                 stringify!(get_device_fault_debug_info_khr)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetDeviceFaultDebugInfoKHR\0");
+                        let cname = c"vkGetDeviceFaultDebugInfoKHR";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_fault_debug_info_khr
@@ -21310,7 +20565,7 @@ pub mod khr {
                                 stringify!(cmd_end_rendering2_khr)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdEndRendering2KHR\0");
+                        let cname = c"vkCmdEndRendering2KHR";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_rendering2_khr
@@ -21440,7 +20695,7 @@ pub mod mvk {
                                 stringify!(create_ios_surface_mvk)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateIOSSurfaceMVK\0");
+                        let cname = c"vkCreateIOSSurfaceMVK";
                         let val = _f(cname);
                         if val.is_null() {
                             create_ios_surface_mvk
@@ -21509,8 +20764,7 @@ pub mod mvk {
                                 stringify!(create_mac_os_surface_mvk)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateMacOSSurfaceMVK\0");
+                        let cname = c"vkCreateMacOSSurfaceMVK";
                         let val = _f(cname);
                         if val.is_null() {
                             create_mac_os_surface_mvk
@@ -21578,7 +20832,7 @@ pub mod nn {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_vi_surface_nn)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateViSurfaceNN\0");
+                        let cname = c"vkCreateViSurfaceNN";
                         let val = _f(cname);
                         if val.is_null() {
                             create_vi_surface_nn
@@ -21678,9 +20932,7 @@ pub mod nv {
                                 stringify!(get_physical_device_external_image_format_properties_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceExternalImageFormatPropertiesNV\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceExternalImageFormatPropertiesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_external_image_format_properties_nv
@@ -21757,8 +21009,7 @@ pub mod nv {
                                 stringify!(get_memory_win32_handle_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryWin32HandleNV\0");
+                        let cname = c"vkGetMemoryWin32HandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_win32_handle_nv
@@ -21833,8 +21084,7 @@ pub mod nv {
                                 stringify!(cmd_set_viewport_w_scaling_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetViewportWScalingNV\0");
+                        let cname = c"vkCmdSetViewportWScalingNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_w_scaling_nv
@@ -21959,8 +21209,7 @@ pub mod nv {
                                 stringify!(cmd_bind_shading_rate_image_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindShadingRateImageNV\0");
+                        let cname = c"vkCmdBindShadingRateImageNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_shading_rate_image_nv
@@ -21980,9 +21229,7 @@ pub mod nv {
                                 stringify!(cmd_set_viewport_shading_rate_palette_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetViewportShadingRatePaletteNV\0",
-                        );
+                        let cname = c"vkCmdSetViewportShadingRatePaletteNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_viewport_shading_rate_palette_nv
@@ -22002,8 +21249,7 @@ pub mod nv {
                                 stringify!(cmd_set_coarse_sample_order_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetCoarseSampleOrderNV\0");
+                        let cname = c"vkCmdSetCoarseSampleOrderNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_coarse_sample_order_nv
@@ -22085,9 +21331,7 @@ pub mod nv {
                                 stringify!(create_acceleration_structure_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateAccelerationStructureNV\0",
-                        );
+                        let cname = c"vkCreateAccelerationStructureNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_acceleration_structure_nv
@@ -22106,9 +21350,7 @@ pub mod nv {
                                 stringify!(destroy_acceleration_structure_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyAccelerationStructureNV\0",
-                        );
+                        let cname = c"vkDestroyAccelerationStructureNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_acceleration_structure_nv
@@ -22127,9 +21369,7 @@ pub mod nv {
                                 stringify!(get_acceleration_structure_memory_requirements_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAccelerationStructureMemoryRequirementsNV\0",
-                        );
+                        let cname = c"vkGetAccelerationStructureMemoryRequirementsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_acceleration_structure_memory_requirements_nv
@@ -22148,9 +21388,7 @@ pub mod nv {
                                 stringify!(bind_acceleration_structure_memory_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkBindAccelerationStructureMemoryNV\0",
-                        );
+                        let cname = c"vkBindAccelerationStructureMemoryNV";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_acceleration_structure_memory_nv
@@ -22175,9 +21413,7 @@ pub mod nv {
                                 stringify!(cmd_build_acceleration_structure_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBuildAccelerationStructureNV\0",
-                        );
+                        let cname = c"vkCmdBuildAccelerationStructureNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_acceleration_structure_nv
@@ -22197,9 +21433,7 @@ pub mod nv {
                                 stringify!(cmd_copy_acceleration_structure_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyAccelerationStructureNV\0",
-                        );
+                        let cname = c"vkCmdCopyAccelerationStructureNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_acceleration_structure_nv
@@ -22227,7 +21461,7 @@ pub mod nv {
                         ) {
                             panic!(concat!("Unable to load ", stringify!(cmd_trace_rays_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdTraceRaysNV\0");
+                        let cname = c"vkCmdTraceRaysNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_trace_rays_nv
@@ -22249,8 +21483,7 @@ pub mod nv {
                                 stringify!(create_ray_tracing_pipelines_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateRayTracingPipelinesNV\0");
+                        let cname = c"vkCreateRayTracingPipelinesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_ray_tracing_pipelines_nv
@@ -22272,9 +21505,7 @@ pub mod nv {
                                 stringify!(get_ray_tracing_shader_group_handles_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetRayTracingShaderGroupHandlesNV\0",
-                        );
+                        let cname = c"vkGetRayTracingShaderGroupHandlesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_ray_tracing_shader_group_handles_nv
@@ -22294,9 +21525,7 @@ pub mod nv {
                                 stringify!(get_acceleration_structure_handle_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetAccelerationStructureHandleNV\0",
-                        );
+                        let cname = c"vkGetAccelerationStructureHandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_acceleration_structure_handle_nv
@@ -22318,9 +21547,7 @@ pub mod nv {
                                 stringify!(cmd_write_acceleration_structures_properties_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdWriteAccelerationStructuresPropertiesNV\0",
-                        );
+                        let cname = c"vkCmdWriteAccelerationStructuresPropertiesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_write_acceleration_structures_properties_nv
@@ -22336,7 +21563,7 @@ pub mod nv {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(compile_deferred_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCompileDeferredNV\0");
+                        let cname = c"vkCompileDeferredNV";
                         let val = _f(cname);
                         if val.is_null() {
                             compile_deferred_nv
@@ -22426,7 +21653,7 @@ pub mod nv {
                                 stringify!(cmd_draw_mesh_tasks_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMeshTasksNV\0");
+                        let cname = c"vkCmdDrawMeshTasksNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_nv
@@ -22447,8 +21674,7 @@ pub mod nv {
                                 stringify!(cmd_draw_mesh_tasks_indirect_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDrawMeshTasksIndirectNV\0");
+                        let cname = c"vkCmdDrawMeshTasksIndirectNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect_nv
@@ -22471,9 +21697,7 @@ pub mod nv {
                                 stringify!(cmd_draw_mesh_tasks_indirect_count_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDrawMeshTasksIndirectCountNV\0",
-                        );
+                        let cname = c"vkCmdDrawMeshTasksIndirectCountNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_draw_mesh_tasks_indirect_count_nv
@@ -22556,9 +21780,7 @@ pub mod nv {
                                 stringify!(cmd_set_exclusive_scissor_enable_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetExclusiveScissorEnableNV\0",
-                        );
+                        let cname = c"vkCmdSetExclusiveScissorEnableNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_exclusive_scissor_enable_nv
@@ -22578,8 +21800,7 @@ pub mod nv {
                                 stringify!(cmd_set_exclusive_scissor_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdSetExclusiveScissorNV\0");
+                        let cname = c"vkCmdSetExclusiveScissorNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_exclusive_scissor_nv
@@ -22647,7 +21868,7 @@ pub mod nv {
                                 stringify!(cmd_set_checkpoint_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdSetCheckpointNV\0");
+                        let cname = c"vkCmdSetCheckpointNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_checkpoint_nv
@@ -22666,8 +21887,7 @@ pub mod nv {
                                 stringify!(get_queue_checkpoint_data_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetQueueCheckpointDataNV\0");
+                        let cname = c"vkGetQueueCheckpointDataNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_queue_checkpoint_data_nv
@@ -22686,8 +21906,7 @@ pub mod nv {
                                 stringify!(get_queue_checkpoint_data2_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetQueueCheckpointData2NV\0");
+                        let cname = c"vkGetQueueCheckpointData2NV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_queue_checkpoint_data2_nv
@@ -22762,9 +21981,7 @@ pub mod nv {
                                 stringify!(get_physical_device_cooperative_matrix_properties_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeMatrixPropertiesNV\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCooperativeMatrixPropertiesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_matrix_properties_nv
@@ -22829,9 +22046,8 @@ pub mod nv {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_supported_framebuffer_mixed_samples_combinations_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV\0",
-                        );
+                        let cname =
+                            c"vkGetPhysicalDeviceSupportedFramebufferMixedSamplesCombinationsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_supported_framebuffer_mixed_samples_combinations_nv
@@ -22904,9 +22120,7 @@ pub mod nv {
                                 stringify!(get_generated_commands_memory_requirements_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetGeneratedCommandsMemoryRequirementsNV\0",
-                        );
+                        let cname = c"vkGetGeneratedCommandsMemoryRequirementsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_generated_commands_memory_requirements_nv
@@ -22924,9 +22138,7 @@ pub mod nv {
                                 stringify!(cmd_preprocess_generated_commands_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdPreprocessGeneratedCommandsNV\0",
-                        );
+                        let cname = c"vkCmdPreprocessGeneratedCommandsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_preprocess_generated_commands_nv
@@ -22945,9 +22157,7 @@ pub mod nv {
                                 stringify!(cmd_execute_generated_commands_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdExecuteGeneratedCommandsNV\0",
-                        );
+                        let cname = c"vkCmdExecuteGeneratedCommandsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_execute_generated_commands_nv
@@ -22967,9 +22177,7 @@ pub mod nv {
                                 stringify!(cmd_bind_pipeline_shader_group_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBindPipelineShaderGroupNV\0",
-                        );
+                        let cname = c"vkCmdBindPipelineShaderGroupNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_pipeline_shader_group_nv
@@ -22989,9 +22197,7 @@ pub mod nv {
                                 stringify!(create_indirect_commands_layout_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateIndirectCommandsLayoutNV\0",
-                        );
+                        let cname = c"vkCreateIndirectCommandsLayoutNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_indirect_commands_layout_nv
@@ -23010,9 +22216,7 @@ pub mod nv {
                                 stringify!(destroy_indirect_commands_layout_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyIndirectCommandsLayoutNV\0",
-                        );
+                        let cname = c"vkDestroyIndirectCommandsLayoutNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_indirect_commands_layout_nv
@@ -23107,7 +22311,7 @@ pub mod nv {
                                 stringify!(create_cuda_module_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateCudaModuleNV\0");
+                        let cname = c"vkCreateCudaModuleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_cuda_module_nv
@@ -23127,8 +22331,7 @@ pub mod nv {
                                 stringify!(get_cuda_module_cache_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetCudaModuleCacheNV\0");
+                        let cname = c"vkGetCudaModuleCacheNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_cuda_module_cache_nv
@@ -23148,8 +22351,7 @@ pub mod nv {
                                 stringify!(create_cuda_function_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateCudaFunctionNV\0");
+                        let cname = c"vkCreateCudaFunctionNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_cuda_function_nv
@@ -23168,7 +22370,7 @@ pub mod nv {
                                 stringify!(destroy_cuda_module_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroyCudaModuleNV\0");
+                        let cname = c"vkDestroyCudaModuleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_cuda_module_nv
@@ -23187,8 +22389,7 @@ pub mod nv {
                                 stringify!(destroy_cuda_function_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyCudaFunctionNV\0");
+                        let cname = c"vkDestroyCudaFunctionNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_cuda_function_nv
@@ -23206,8 +22407,7 @@ pub mod nv {
                                 stringify!(cmd_cuda_launch_kernel_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCudaLaunchKernelNV\0");
+                        let cname = c"vkCmdCudaLaunchKernelNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_cuda_launch_kernel_nv
@@ -23466,9 +22666,7 @@ pub mod nv {
                                 stringify!(cmd_set_fragment_shading_rate_enum_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetFragmentShadingRateEnumNV\0",
-                        );
+                        let cname = c"vkCmdSetFragmentShadingRateEnumNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_fragment_shading_rate_enum_nv
@@ -23542,8 +22740,7 @@ pub mod nv {
                                 stringify!(acquire_winrt_display_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkAcquireWinrtDisplayNV\0");
+                        let cname = c"vkAcquireWinrtDisplayNV";
                         let val = _f(cname);
                         if val.is_null() {
                             acquire_winrt_display_nv
@@ -23559,7 +22756,7 @@ pub mod nv {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(get_winrt_display_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetWinrtDisplayNV\0");
+                        let cname = c"vkGetWinrtDisplayNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_winrt_display_nv
@@ -23628,8 +22825,7 @@ pub mod nv {
                                 stringify!(get_memory_remote_address_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryRemoteAddressNV\0");
+                        let cname = c"vkGetMemoryRemoteAddressNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_remote_address_nv
@@ -23707,8 +22903,7 @@ pub mod nv {
                                 stringify!(cmd_copy_memory_indirect_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCopyMemoryIndirectNV\0");
+                        let cname = c"vkCmdCopyMemoryIndirectNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_indirect_nv
@@ -23731,9 +22926,7 @@ pub mod nv {
                                 stringify!(cmd_copy_memory_to_image_indirect_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdCopyMemoryToImageIndirectNV\0",
-                        );
+                        let cname = c"vkCmdCopyMemoryToImageIndirectNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_copy_memory_to_image_indirect_nv
@@ -23801,8 +22994,7 @@ pub mod nv {
                                 stringify!(cmd_decompress_memory_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdDecompressMemoryNV\0");
+                        let cname = c"vkCmdDecompressMemoryNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_decompress_memory_nv
@@ -23822,9 +23014,7 @@ pub mod nv {
                                 stringify!(cmd_decompress_memory_indirect_count_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdDecompressMemoryIndirectCountNV\0",
-                        );
+                        let cname = c"vkCmdDecompressMemoryIndirectCountNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_decompress_memory_indirect_count_nv
@@ -23894,9 +23084,7 @@ pub mod nv {
                                 stringify!(get_pipeline_indirect_memory_requirements_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPipelineIndirectMemoryRequirementsNV\0",
-                        );
+                        let cname = c"vkGetPipelineIndirectMemoryRequirementsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_indirect_memory_requirements_nv
@@ -23915,9 +23103,7 @@ pub mod nv {
                                 stringify!(cmd_update_pipeline_indirect_buffer_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdUpdatePipelineIndirectBufferNV\0",
-                        );
+                        let cname = c"vkCmdUpdatePipelineIndirectBufferNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_update_pipeline_indirect_buffer_nv
@@ -23935,9 +23121,7 @@ pub mod nv {
                                 stringify!(get_pipeline_indirect_device_address_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPipelineIndirectDeviceAddressNV\0",
-                        );
+                        let cname = c"vkGetPipelineIndirectDeviceAddressNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_pipeline_indirect_device_address_nv
@@ -24112,9 +23296,7 @@ pub mod nv {
                                 stringify!(get_physical_device_optical_flow_image_formats_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceOpticalFlowImageFormatsNV\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceOpticalFlowImageFormatsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_optical_flow_image_formats_nv
@@ -24176,8 +23358,7 @@ pub mod nv {
                                 stringify!(create_optical_flow_session_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateOpticalFlowSessionNV\0");
+                        let cname = c"vkCreateOpticalFlowSessionNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_optical_flow_session_nv
@@ -24196,8 +23377,7 @@ pub mod nv {
                                 stringify!(destroy_optical_flow_session_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyOpticalFlowSessionNV\0");
+                        let cname = c"vkDestroyOpticalFlowSessionNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_optical_flow_session_nv
@@ -24218,9 +23398,7 @@ pub mod nv {
                                 stringify!(bind_optical_flow_session_image_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkBindOpticalFlowSessionImageNV\0",
-                        );
+                        let cname = c"vkBindOpticalFlowSessionImageNV";
                         let val = _f(cname);
                         if val.is_null() {
                             bind_optical_flow_session_image_nv
@@ -24239,8 +23417,7 @@ pub mod nv {
                                 stringify!(cmd_optical_flow_execute_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdOpticalFlowExecuteNV\0");
+                        let cname = c"vkCmdOpticalFlowExecuteNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_optical_flow_execute_nv
@@ -24315,9 +23492,7 @@ pub mod nv {
                                 stringify!(get_physical_device_cooperative_vector_properties_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeVectorPropertiesNV\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCooperativeVectorPropertiesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_vector_properties_nv
@@ -24376,9 +23551,7 @@ pub mod nv {
                                 stringify!(convert_cooperative_vector_matrix_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkConvertCooperativeVectorMatrixNV\0",
-                        );
+                        let cname = c"vkConvertCooperativeVectorMatrixNV";
                         let val = _f(cname);
                         if val.is_null() {
                             convert_cooperative_vector_matrix_nv
@@ -24397,9 +23570,7 @@ pub mod nv {
                                 stringify!(cmd_convert_cooperative_vector_matrix_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdConvertCooperativeVectorMatrixNV\0",
-                        );
+                        let cname = c"vkCmdConvertCooperativeVectorMatrixNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_convert_cooperative_vector_matrix_nv
@@ -24477,8 +23648,7 @@ pub mod nv {
                                 stringify!(set_latency_sleep_mode_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetLatencySleepModeNV\0");
+                        let cname = c"vkSetLatencySleepModeNV";
                         let val = _f(cname);
                         if val.is_null() {
                             set_latency_sleep_mode_nv
@@ -24494,7 +23664,7 @@ pub mod nv {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(latency_sleep_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkLatencySleepNV\0");
+                        let cname = c"vkLatencySleepNV";
                         let val = _f(cname);
                         if val.is_null() {
                             latency_sleep_nv
@@ -24513,7 +23683,7 @@ pub mod nv {
                                 stringify!(set_latency_marker_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkSetLatencyMarkerNV\0");
+                        let cname = c"vkSetLatencyMarkerNV";
                         let val = _f(cname);
                         if val.is_null() {
                             set_latency_marker_nv
@@ -24532,7 +23702,7 @@ pub mod nv {
                                 stringify!(get_latency_timings_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkGetLatencyTimingsNV\0");
+                        let cname = c"vkGetLatencyTimingsNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_latency_timings_nv
@@ -24550,8 +23720,7 @@ pub mod nv {
                                 stringify!(queue_notify_out_of_band_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkQueueNotifyOutOfBandNV\0");
+                        let cname = c"vkQueueNotifyOutOfBandNV";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_notify_out_of_band_nv
@@ -24647,9 +23816,7 @@ pub mod nv {
                                 stringify!(get_external_compute_queue_data_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetExternalComputeQueueDataNV\0",
-                        );
+                        let cname = c"vkGetExternalComputeQueueDataNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_external_compute_queue_data_nv
@@ -24709,9 +23876,7 @@ pub mod nv {
                                 stringify!(create_external_compute_queue_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCreateExternalComputeQueueNV\0",
-                        );
+                        let cname = c"vkCreateExternalComputeQueueNV";
                         let val = _f(cname);
                         if val.is_null() {
                             create_external_compute_queue_nv
@@ -24730,9 +23895,7 @@ pub mod nv {
                                 stringify!(destroy_external_compute_queue_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkDestroyExternalComputeQueueNV\0",
-                        );
+                        let cname = c"vkDestroyExternalComputeQueueNV";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_external_compute_queue_nv
@@ -24823,9 +23986,7 @@ pub mod nv {
                                 stringify!(get_cluster_acceleration_structure_build_sizes_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetClusterAccelerationStructureBuildSizesNV\0",
-                        );
+                        let cname = c"vkGetClusterAccelerationStructureBuildSizesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_cluster_acceleration_structure_build_sizes_nv
@@ -24843,9 +24004,7 @@ pub mod nv {
                                 stringify!(cmd_build_cluster_acceleration_structure_indirect_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBuildClusterAccelerationStructureIndirectNV\0",
-                        );
+                        let cname = c"vkCmdBuildClusterAccelerationStructureIndirectNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_cluster_acceleration_structure_indirect_nv
@@ -24915,9 +24074,7 @@ pub mod nv {
                                 stringify!(get_partitioned_acceleration_structures_build_sizes_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPartitionedAccelerationStructuresBuildSizesNV\0",
-                        );
+                        let cname = c"vkGetPartitionedAccelerationStructuresBuildSizesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_partitioned_acceleration_structures_build_sizes_nv
@@ -24935,9 +24092,7 @@ pub mod nv {
                                 stringify!(cmd_build_partitioned_acceleration_structures_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBuildPartitionedAccelerationStructuresNV\0",
-                        );
+                        let cname = c"vkCmdBuildPartitionedAccelerationStructuresNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_build_partitioned_acceleration_structures_nv
@@ -25009,9 +24164,8 @@ pub mod nv {
                         ) -> Result {
                             panic ! (concat ! ("Unable to load " , stringify ! (get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV\0",
-                        );
+                        let cname =
+                            c"vkGetPhysicalDeviceCooperativeMatrixFlexibleDimensionsPropertiesNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_matrix_flexible_dimensions_properties_nv
@@ -25084,9 +24238,7 @@ pub mod nv {
                                 stringify!(cmd_set_compute_occupancy_priority_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdSetComputeOccupancyPriorityNV\0",
-                        );
+                        let cname = c"vkCmdSetComputeOccupancyPriorityNV";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_set_compute_occupancy_priority_nv
@@ -25360,7 +24512,7 @@ pub mod nvx {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_cu_module_nvx)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateCuModuleNVX\0");
+                        let cname = c"vkCreateCuModuleNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             create_cu_module_nvx
@@ -25380,7 +24532,7 @@ pub mod nvx {
                                 stringify!(create_cu_function_nvx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateCuFunctionNVX\0");
+                        let cname = c"vkCreateCuFunctionNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             create_cu_function_nvx
@@ -25399,7 +24551,7 @@ pub mod nvx {
                                 stringify!(destroy_cu_module_nvx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkDestroyCuModuleNVX\0");
+                        let cname = c"vkDestroyCuModuleNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_cu_module_nvx
@@ -25418,8 +24570,7 @@ pub mod nvx {
                                 stringify!(destroy_cu_function_nvx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkDestroyCuFunctionNVX\0");
+                        let cname = c"vkDestroyCuFunctionNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             destroy_cu_function_nvx
@@ -25437,8 +24588,7 @@ pub mod nvx {
                                 stringify!(cmd_cu_launch_kernel_nvx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdCuLaunchKernelNVX\0");
+                        let cname = c"vkCmdCuLaunchKernelNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_cu_launch_kernel_nvx
@@ -25508,8 +24658,7 @@ pub mod nvx {
                                 stringify!(get_image_view_handle_nvx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetImageViewHandleNVX\0");
+                        let cname = c"vkGetImageViewHandleNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_view_handle_nvx
@@ -25527,8 +24676,7 @@ pub mod nvx {
                                 stringify!(get_image_view_handle64_nvx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetImageViewHandle64NVX\0");
+                        let cname = c"vkGetImageViewHandle64NVX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_view_handle64_nvx
@@ -25547,8 +24695,7 @@ pub mod nvx {
                                 stringify!(get_image_view_address_nvx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetImageViewAddressNVX\0");
+                        let cname = c"vkGetImageViewAddressNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_image_view_address_nvx
@@ -25567,9 +24714,7 @@ pub mod nvx {
                                 stringify!(get_device_combined_image_sampler_index_nvx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDeviceCombinedImageSamplerIndexNVX\0",
-                        );
+                        let cname = c"vkGetDeviceCombinedImageSamplerIndexNVX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_combined_image_sampler_index_nvx
@@ -25647,9 +24792,7 @@ pub mod ohos {
                                 stringify!(get_native_buffer_properties_ohos)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetNativeBufferPropertiesOHOS\0",
-                        );
+                        let cname = c"vkGetNativeBufferPropertiesOHOS";
                         let val = _f(cname);
                         if val.is_null() {
                             get_native_buffer_properties_ohos
@@ -25668,8 +24811,7 @@ pub mod ohos {
                                 stringify!(get_memory_native_buffer_ohos)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetMemoryNativeBufferOHOS\0");
+                        let cname = c"vkGetMemoryNativeBufferOHOS";
                         let val = _f(cname);
                         if val.is_null() {
                             get_memory_native_buffer_ohos
@@ -25734,7 +24876,7 @@ pub mod ohos {
                         ) -> Result {
                             panic!(concat!("Unable to load ", stringify!(create_surface_ohos)))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateSurfaceOHOS\0");
+                        let cname = c"vkCreateSurfaceOHOS";
                         let val = _f(cname);
                         if val.is_null() {
                             create_surface_ohos
@@ -25838,8 +24980,7 @@ pub mod qcom {
                                 stringify!(queue_set_perf_hint_qcom)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkQueueSetPerfHintQCOM\0");
+                        let cname = c"vkQueueSetPerfHintQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_set_perf_hint_qcom
@@ -25921,7 +25062,7 @@ pub mod qcom {
                                 stringify!(cmd_dispatch_tile_qcom)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCmdDispatchTileQCOM\0");
+                        let cname = c"vkCmdDispatchTileQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_dispatch_tile_qcom
@@ -25939,9 +25080,7 @@ pub mod qcom {
                                 stringify!(cmd_begin_per_tile_execution_qcom)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdBeginPerTileExecutionQCOM\0",
-                        );
+                        let cname = c"vkCmdBeginPerTileExecutionQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_begin_per_tile_execution_qcom
@@ -25959,8 +25098,7 @@ pub mod qcom {
                                 stringify!(cmd_end_per_tile_execution_qcom)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdEndPerTileExecutionQCOM\0");
+                        let cname = c"vkCmdEndPerTileExecutionQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_end_per_tile_execution_qcom
@@ -26051,9 +25189,7 @@ pub mod qcom {
                                 stringify!(get_framebuffer_tile_properties_qcom)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetFramebufferTilePropertiesQCOM\0",
-                        );
+                        let cname = c"vkGetFramebufferTilePropertiesQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_framebuffer_tile_properties_qcom
@@ -26072,9 +25208,7 @@ pub mod qcom {
                                 stringify!(get_dynamic_rendering_tile_properties_qcom)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDynamicRenderingTilePropertiesQCOM\0",
-                        );
+                        let cname = c"vkGetDynamicRenderingTilePropertiesQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             get_dynamic_rendering_tile_properties_qcom
@@ -26182,8 +25316,7 @@ pub mod qcom {
                                 stringify!(cmd_bind_tile_memory_qcom)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCmdBindTileMemoryQCOM\0");
+                        let cname = c"vkCmdBindTileMemoryQCOM";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_bind_tile_memory_qcom
@@ -26263,8 +25396,7 @@ pub mod qnx {
                                 stringify!(create_screen_surface_qnx)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkCreateScreenSurfaceQNX\0");
+                        let cname = c"vkCreateScreenSurfaceQNX";
                         let val = _f(cname);
                         if val.is_null() {
                             create_screen_surface_qnx
@@ -26283,9 +25415,7 @@ pub mod qnx {
                                 stringify!(get_physical_device_screen_presentation_support_qnx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceScreenPresentationSupportQNX\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceScreenPresentationSupportQNX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_screen_presentation_support_qnx
@@ -26352,9 +25482,7 @@ pub mod qnx {
                                 stringify!(get_screen_buffer_properties_qnx)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetScreenBufferPropertiesQNX\0",
-                        );
+                        let cname = c"vkGetScreenBufferPropertiesQNX";
                         let val = _f(cname);
                         if val.is_null() {
                             get_screen_buffer_properties_qnx
@@ -26441,7 +25569,7 @@ pub mod sec {
                                 stringify!(create_ubm_surface_sec)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(b"vkCreateUbmSurfaceSEC\0");
+                        let cname = c"vkCreateUbmSurfaceSEC";
                         let val = _f(cname);
                         if val.is_null() {
                             create_ubm_surface_sec
@@ -26460,9 +25588,7 @@ pub mod sec {
                                 stringify!(get_physical_device_ubm_presentation_support_sec)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceUbmPresentationSupportSEC\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceUbmPresentationSupportSEC";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_ubm_presentation_support_sec
@@ -26555,9 +25681,7 @@ pub mod valve {
                                 stringify!(get_descriptor_set_layout_host_mapping_info_valve)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDescriptorSetLayoutHostMappingInfoVALVE\0",
-                        );
+                        let cname = c"vkGetDescriptorSetLayoutHostMappingInfoVALVE";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_set_layout_host_mapping_info_valve
@@ -26576,9 +25700,7 @@ pub mod valve {
                                 stringify!(get_descriptor_set_host_mapping_valve)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetDescriptorSetHostMappingVALVE\0",
-                        );
+                        let cname = c"vkGetDescriptorSetHostMappingVALVE";
                         let val = _f(cname);
                         if val.is_null() {
                             get_descriptor_set_host_mapping_valve

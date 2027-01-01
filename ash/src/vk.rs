@@ -137,6 +137,20 @@ pub unsafe trait TaggedStructure<'a>: Sized {
     }
 }
 
+/// `const`-initializes a tagged structure with all-zeroes, filling only its own
+/// [`BaseOutStructure::s_type`] field. The `s_type` of nested structures is not initialized.
+///
+/// Only to be used on generated Vulkan structures, all of whose fields are valid when zeroed.
+pub(crate) const fn init_tagged_structure<'a, T: TaggedStructure<'a>>() -> T {
+    // SAFETY: Only called on generated Vulkan structures, all of whose fields are valid when
+    // zeroed
+    let mut slf = unsafe { core::mem::zeroed() };
+    // SAFETY: All implementers of `TaggedStructure` are required to have the `BaseOutStructure` layout
+    let slf_base = unsafe { &mut *<*mut _>::cast::<BaseOutStructure<'_>>(&mut slf) };
+    slf_base.s_type = T::STRUCTURE_TYPE;
+    slf
+}
+
 /// Implemented for every structure that extends base structure `B`. Concretely that means struct
 /// `B` is listed in its array of [`structextends` in the Vulkan registry][1].
 ///
@@ -289,7 +303,7 @@ impl From<Extent2D> for Rect2D {
 }
 
 #[inline]
-pub(crate) fn wrap_c_str_slice_until_nul(
+pub(crate) const fn wrap_c_str_slice_until_nul(
     str: &[core::ffi::c_char],
 ) -> core::result::Result<&core::ffi::CStr, core::ffi::FromBytesUntilNulError> {
     // SAFETY: The cast from c_char to u8 is ok because a c_char is always one byte.
@@ -302,8 +316,7 @@ pub struct CStrTooLargeForStaticArray {
     pub static_array_size: usize,
     pub c_str_size: usize,
 }
-#[cfg(feature = "std")]
-impl std::error::Error for CStrTooLargeForStaticArray {}
+impl core::error::Error for CStrTooLargeForStaticArray {}
 impl core::fmt::Display for CStrTooLargeForStaticArray {
     fn fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result {
         write!(
