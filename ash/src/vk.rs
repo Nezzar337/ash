@@ -158,6 +158,11 @@ pub(crate) const fn init_tagged_structure<'a, T: TaggedStructure<'a>>() -> T {
 /// their structure is layout-compatible [`BaseInStructure`] and [`BaseOutStructure`].
 ///
 /// [1]: https://registry.khronos.org/vulkan/specs/latest/styleguide.html#extensions-interactions
+#[diagnostic::on_unimplemented(
+    message = "`{Self}` does not extend `{B}`",
+    label = "`{Self}` cannot be pushed onto the `p_next` chain of `{B}`",
+    note = "verify that `{B}` is listed in `structextends` for `{Self}` in the Vulkan registry"
+)]
 pub unsafe trait Extends<B> {}
 
 /// Implemented for the type of the values of each [`LayerSettingTypeEXT`], so that
