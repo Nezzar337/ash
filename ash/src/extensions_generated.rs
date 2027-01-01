@@ -2,40 +2,30 @@
 pub mod amd {
     #[doc = "VK_AMD_rasterization_order"]
     pub mod rasterization_order {
-        pub use {
-            crate::vk::AMD_RASTERIZATION_ORDER_NAME as NAME,
-            crate::vk::AMD_RASTERIZATION_ORDER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_rasterization_order";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_trinary_minmax"]
     pub mod shader_trinary_minmax {
-        pub use {
-            crate::vk::AMD_SHADER_TRINARY_MINMAX_NAME as NAME,
-            crate::vk::AMD_SHADER_TRINARY_MINMAX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_trinary_minmax";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_explicit_vertex_parameter"]
     pub mod shader_explicit_vertex_parameter {
-        pub use {
-            crate::vk::AMD_SHADER_EXPLICIT_VERTEX_PARAMETER_NAME as NAME,
-            crate::vk::AMD_SHADER_EXPLICIT_VERTEX_PARAMETER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_explicit_vertex_parameter";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_gcn_shader"]
     pub mod gcn_shader {
-        pub use {
-            crate::vk::AMD_GCN_SHADER_NAME as NAME,
-            crate::vk::AMD_GCN_SHADER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_gcn_shader";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_draw_indirect_count"]
     pub mod draw_indirect_count {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_DRAW_INDIRECT_COUNT_NAME as NAME,
-            crate::vk::AMD_DRAW_INDIRECT_COUNT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_draw_indirect_count";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_AMD_draw_indirect_count device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -57,6 +47,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -126,43 +123,39 @@ pub mod amd {
         }
     }
     #[doc = "VK_AMD_negative_viewport_height"]
-    #[deprecated = "Obsoleted by VK_KHR_maintenance1"]
+    #[doc = ""]
+    #[doc = "Obsoleted by VK_KHR_maintenance1"]
     pub mod negative_viewport_height {
-        pub use {
-            crate::vk::AMD_NEGATIVE_VIEWPORT_HEIGHT_NAME as NAME,
-            crate::vk::AMD_NEGATIVE_VIEWPORT_HEIGHT_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Obsoleted by VK_KHR_maintenance1"]
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_negative_viewport_height";
+        #[deprecated = "Obsoleted by VK_KHR_maintenance1"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_gpu_shader_half_float"]
-    #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_shader_float16_int8"]
     pub mod gpu_shader_half_float {
-        pub use {
-            crate::vk::AMD_GPU_SHADER_HALF_FLOAT_NAME as NAME,
-            crate::vk::AMD_GPU_SHADER_HALF_FLOAT_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_gpu_shader_half_float";
+        #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_AMD_shader_ballot"]
     pub mod shader_ballot {
-        pub use {
-            crate::vk::AMD_SHADER_BALLOT_NAME as NAME,
-            crate::vk::AMD_SHADER_BALLOT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_ballot";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_texture_gather_bias_lod"]
     pub mod texture_gather_bias_lod {
-        pub use {
-            crate::vk::AMD_TEXTURE_GATHER_BIAS_LOD_NAME as NAME,
-            crate::vk::AMD_TEXTURE_GATHER_BIAS_LOD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_texture_gather_bias_lod";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_info"]
     pub mod shader_info {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_SHADER_INFO_NAME as NAME,
-            crate::vk::AMD_SHADER_INFO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_info";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_AMD_shader_info device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -184,6 +177,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -224,27 +224,24 @@ pub mod amd {
     }
     #[doc = "VK_AMD_shader_image_load_store_lod"]
     pub mod shader_image_load_store_lod {
-        pub use {
-            crate::vk::AMD_SHADER_IMAGE_LOAD_STORE_LOD_NAME as NAME,
-            crate::vk::AMD_SHADER_IMAGE_LOAD_STORE_LOD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_image_load_store_lod";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_gpu_shader_int16"]
-    #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_shader_float16_int8"]
     pub mod gpu_shader_int16 {
-        pub use {
-            crate::vk::AMD_GPU_SHADER_INT16_NAME as NAME,
-            crate::vk::AMD_GPU_SHADER_INT16_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_gpu_shader_int16";
+        #[deprecated = "Deprecated by VK_KHR_shader_float16_int8"]
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_AMD_gpa_interface"]
     pub mod gpa_interface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_GPA_INTERFACE_NAME as NAME,
-            crate::vk::AMD_GPA_INTERFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_gpa_interface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_AMD_gpa_interface device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -266,6 +263,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -523,26 +527,20 @@ pub mod amd {
     }
     #[doc = "VK_AMD_mixed_attachment_samples"]
     pub mod mixed_attachment_samples {
-        pub use {
-            crate::vk::AMD_MIXED_ATTACHMENT_SAMPLES_NAME as NAME,
-            crate::vk::AMD_MIXED_ATTACHMENT_SAMPLES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_mixed_attachment_samples";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_fragment_mask"]
     pub mod shader_fragment_mask {
-        pub use {
-            crate::vk::AMD_SHADER_FRAGMENT_MASK_NAME as NAME,
-            crate::vk::AMD_SHADER_FRAGMENT_MASK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_fragment_mask";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_buffer_marker"]
     pub mod buffer_marker {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_BUFFER_MARKER_NAME as NAME,
-            crate::vk::AMD_BUFFER_MARKER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_buffer_marker";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_AMD_buffer_marker device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -564,6 +562,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -629,33 +634,25 @@ pub mod amd {
     }
     #[doc = "VK_AMD_pipeline_compiler_control"]
     pub mod pipeline_compiler_control {
-        pub use {
-            crate::vk::AMD_PIPELINE_COMPILER_CONTROL_NAME as NAME,
-            crate::vk::AMD_PIPELINE_COMPILER_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_pipeline_compiler_control";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_core_properties"]
     pub mod shader_core_properties {
-        pub use {
-            crate::vk::AMD_SHADER_CORE_PROPERTIES_NAME as NAME,
-            crate::vk::AMD_SHADER_CORE_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_core_properties";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_AMD_memory_overallocation_behavior"]
     pub mod memory_overallocation_behavior {
-        pub use {
-            crate::vk::AMD_MEMORY_OVERALLOCATION_BEHAVIOR_NAME as NAME,
-            crate::vk::AMD_MEMORY_OVERALLOCATION_BEHAVIOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_memory_overallocation_behavior";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_display_native_hdr"]
     pub mod display_native_hdr {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_DISPLAY_NATIVE_HDR_NAME as NAME,
-            crate::vk::AMD_DISPLAY_NATIVE_HDR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_display_native_hdr";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_AMD_display_native_hdr device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -677,6 +674,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -717,33 +721,25 @@ pub mod amd {
     }
     #[doc = "VK_AMD_shader_core_properties2"]
     pub mod shader_core_properties2 {
-        pub use {
-            crate::vk::AMD_SHADER_CORE_PROPERTIES2_NAME as NAME,
-            crate::vk::AMD_SHADER_CORE_PROPERTIES2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_core_properties2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_device_coherent_memory"]
     pub mod device_coherent_memory {
-        pub use {
-            crate::vk::AMD_DEVICE_COHERENT_MEMORY_NAME as NAME,
-            crate::vk::AMD_DEVICE_COHERENT_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_device_coherent_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_shader_early_and_late_fragment_tests"]
     pub mod shader_early_and_late_fragment_tests {
-        pub use {
-            crate::vk::AMD_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_NAME as NAME,
-            crate::vk::AMD_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_shader_early_and_late_fragment_tests";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMD_anti_lag"]
     pub mod anti_lag {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMD_ANTI_LAG_NAME as NAME,
-            crate::vk::AMD_ANTI_LAG_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMD_anti_lag";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_AMD_anti_lag device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -765,6 +761,13 @@ pub mod amd {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -807,10 +810,8 @@ pub mod amdx {
     pub mod shader_enqueue {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::AMDX_SHADER_ENQUEUE_NAME as NAME,
-            crate::vk::AMDX_SHADER_ENQUEUE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMDX_shader_enqueue";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_AMDX_shader_enqueue device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -832,6 +833,13 @@ pub mod amdx {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1003,18 +1011,14 @@ pub mod amdx {
     #[doc = "VK_AMDX_dense_geometry_format"]
     #[cfg(feature = "provisional")]
     pub mod dense_geometry_format {
-        pub use {
-            crate::vk::AMDX_DENSE_GEOMETRY_FORMAT_NAME as NAME,
-            crate::vk::AMDX_DENSE_GEOMETRY_FORMAT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMDX_dense_geometry_format";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_AMDX_multi_level_acceleration_structure"]
     #[cfg(feature = "provisional")]
     pub mod multi_level_acceleration_structure {
-        pub use {
-            crate::vk::AMDX_MULTI_LEVEL_ACCELERATION_STRUCTURE_NAME as NAME,
-            crate::vk::AMDX_MULTI_LEVEL_ACCELERATION_STRUCTURE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_AMDX_multi_level_acceleration_structure";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged ANDROID"]
@@ -1023,10 +1027,8 @@ pub mod android {
     pub mod native_buffer {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ANDROID_NATIVE_BUFFER_NAME as NAME,
-            crate::vk::ANDROID_NATIVE_BUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ANDROID_native_buffer";
+        pub const SPEC_VERSION: u32 = 8u32;
         #[doc = "VK_ANDROID_native_buffer device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -1048,6 +1050,13 @@ pub mod android {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1158,10 +1167,8 @@ pub mod android {
     pub mod external_memory_android_hardware_buffer {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ANDROID_EXTERNAL_MEMORY_ANDROID_HARDWARE_BUFFER_NAME as NAME,
-            crate::vk::ANDROID_EXTERNAL_MEMORY_ANDROID_HARDWARE_BUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ANDROID_external_memory_android_hardware_buffer";
+        pub const SPEC_VERSION: u32 = 5u32;
         #[doc = "VK_ANDROID_external_memory_android_hardware_buffer device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -1183,6 +1190,13 @@ pub mod android {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1245,36 +1259,28 @@ pub mod android {
     }
     #[doc = "VK_ANDROID_external_format_resolve"]
     pub mod external_format_resolve {
-        pub use {
-            crate::vk::ANDROID_EXTERNAL_FORMAT_RESOLVE_NAME as NAME,
-            crate::vk::ANDROID_EXTERNAL_FORMAT_RESOLVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ANDROID_external_format_resolve";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged ARM"]
 pub mod arm {
     #[doc = "VK_ARM_rasterization_order_attachment_access"]
     pub mod rasterization_order_attachment_access {
-        pub use {
-            crate::vk::ARM_RASTERIZATION_ORDER_ATTACHMENT_ACCESS_NAME as NAME,
-            crate::vk::ARM_RASTERIZATION_ORDER_ATTACHMENT_ACCESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_rasterization_order_attachment_access";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_shader_core_properties"]
     pub mod shader_core_properties {
-        pub use {
-            crate::vk::ARM_SHADER_CORE_PROPERTIES_NAME as NAME,
-            crate::vk::ARM_SHADER_CORE_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_shader_core_properties";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_scheduling_controls"]
     pub mod scheduling_controls {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_SCHEDULING_CONTROLS_NAME as NAME,
-            crate::vk::ARM_SCHEDULING_CONTROLS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_scheduling_controls";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_ARM_scheduling_controls device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -1296,6 +1302,13 @@ pub mod arm {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1335,19 +1348,15 @@ pub mod arm {
     }
     #[doc = "VK_ARM_render_pass_striped"]
     pub mod render_pass_striped {
-        pub use {
-            crate::vk::ARM_RENDER_PASS_STRIPED_NAME as NAME,
-            crate::vk::ARM_RENDER_PASS_STRIPED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_render_pass_striped";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_tensors"]
     pub mod tensors {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_TENSORS_NAME as NAME,
-            crate::vk::ARM_TENSORS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_tensors";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_ARM_tensors instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -1428,6 +1437,13 @@ pub mod arm {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1643,19 +1659,15 @@ pub mod arm {
     }
     #[doc = "VK_ARM_shader_core_builtins"]
     pub mod shader_core_builtins {
-        pub use {
-            crate::vk::ARM_SHADER_CORE_BUILTINS_NAME as NAME,
-            crate::vk::ARM_SHADER_CORE_BUILTINS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_shader_core_builtins";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_ARM_data_graph"]
     pub mod data_graph {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_DATA_GRAPH_NAME as NAME,
-            crate::vk::ARM_DATA_GRAPH_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_data_graph";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_ARM_data_graph instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -1758,6 +1770,13 @@ pub mod arm {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -1976,10 +1995,8 @@ pub mod arm {
     pub mod data_graph_instruction_set_tosa {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_DATA_GRAPH_INSTRUCTION_SET_TOSA_NAME as NAME,
-            crate::vk::ARM_DATA_GRAPH_INSTRUCTION_SET_TOSA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_data_graph_instruction_set_tosa";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_ARM_data_graph_instruction_set_tosa instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -2054,26 +2071,20 @@ pub mod arm {
     }
     #[doc = "VK_ARM_tensor_controls"]
     pub mod tensor_controls {
-        pub use {
-            crate::vk::ARM_TENSOR_CONTROLS_NAME as NAME,
-            crate::vk::ARM_TENSOR_CONTROLS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_tensor_controls";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_pipeline_opacity_micromap"]
     pub mod pipeline_opacity_micromap {
-        pub use {
-            crate::vk::ARM_PIPELINE_OPACITY_MICROMAP_NAME as NAME,
-            crate::vk::ARM_PIPELINE_OPACITY_MICROMAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_pipeline_opacity_micromap";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_performance_counters_by_region"]
     pub mod performance_counters_by_region {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_PERFORMANCE_COUNTERS_BY_REGION_NAME as NAME,
-            crate::vk::ARM_PERFORMANCE_COUNTERS_BY_REGION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_performance_counters_by_region";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_ARM_performance_counters_by_region instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -2138,10 +2149,8 @@ pub mod arm {
     pub mod shader_instrumentation {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_SHADER_INSTRUMENTATION_NAME as NAME,
-            crate::vk::ARM_SHADER_INSTRUMENTATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_shader_instrumentation";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_ARM_shader_instrumentation instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -2224,6 +2233,13 @@ pub mod arm {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -2364,19 +2380,15 @@ pub mod arm {
     }
     #[doc = "VK_ARM_format_pack"]
     pub mod format_pack {
-        pub use {
-            crate::vk::ARM_FORMAT_PACK_NAME as NAME,
-            crate::vk::ARM_FORMAT_PACK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_format_pack";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_data_graph_optical_flow"]
     pub mod data_graph_optical_flow {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::ARM_DATA_GRAPH_OPTICAL_FLOW_NAME as NAME,
-            crate::vk::ARM_DATA_GRAPH_OPTICAL_FLOW_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_data_graph_optical_flow";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_ARM_data_graph_optical_flow instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -2473,37 +2485,37 @@ pub mod arm {
     }
     #[doc = "VK_ARM_cooperative_matrix_layouts"]
     pub mod cooperative_matrix_layouts {
-        pub use {
-            crate::vk::ARM_COOPERATIVE_MATRIX_LAYOUTS_NAME as NAME,
-            crate::vk::ARM_COOPERATIVE_MATRIX_LAYOUTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_cooperative_matrix_layouts";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_ARM_data_graph_neural_accelerator_statistics"]
     pub mod data_graph_neural_accelerator_statistics {
-        pub use {
-            crate::vk::ARM_DATA_GRAPH_NEURAL_ACCELERATOR_STATISTICS_NAME as NAME,
-            crate::vk::ARM_DATA_GRAPH_NEURAL_ACCELERATOR_STATISTICS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_ARM_data_graph_neural_accelerator_statistics";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged EXT"]
 pub mod ext {
     #[doc = "VK_EXT_debug_report"]
-    #[deprecated = "Deprecated by VK_EXT_debug_utils"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_debug_utils"]
     pub mod debug_report {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEBUG_REPORT_NAME as NAME,
-            crate::vk::EXT_DEBUG_REPORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_debug_utils"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_debug_report";
+        #[deprecated = "Deprecated by VK_EXT_debug_utils"]
+        pub const SPEC_VERSION: u32 = 10u32;
         #[doc = "VK_EXT_debug_report instance-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_EXT_debug_utils"]
         #[derive(Clone)]
         pub struct Instance {
             pub(crate) fp: InstanceFn,
             pub(crate) handle: crate::vk::Instance,
         }
         impl Instance {
+            #[deprecated = "Deprecated by VK_EXT_debug_utils"]
             pub fn load(entry: &crate::Entry, instance: &crate::Instance) -> Self {
                 let handle = instance.handle;
                 let fp = InstanceFn::load(|name| unsafe {
@@ -2604,19 +2616,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_depth_range_unrestricted"]
     pub mod depth_range_unrestricted {
-        pub use {
-            crate::vk::EXT_DEPTH_RANGE_UNRESTRICTED_NAME as NAME,
-            crate::vk::EXT_DEPTH_RANGE_UNRESTRICTED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_range_unrestricted";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_debug_marker"]
     pub mod debug_marker {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEBUG_MARKER_NAME as NAME,
-            crate::vk::EXT_DEBUG_MARKER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_debug_marker";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_EXT_debug_marker device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -2638,6 +2646,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -2754,10 +2769,8 @@ pub mod ext {
     pub mod transform_feedback {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_TRANSFORM_FEEDBACK_NAME as NAME,
-            crate::vk::EXT_TRANSFORM_FEEDBACK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_transform_feedback";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_transform_feedback device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -2779,6 +2792,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -2936,58 +2956,53 @@ pub mod ext {
         }
     }
     #[doc = "VK_EXT_validation_flags"]
-    #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_layer_settings"]
     pub mod validation_flags {
-        pub use {
-            crate::vk::EXT_VALIDATION_FLAGS_NAME as NAME,
-            crate::vk::EXT_VALIDATION_FLAGS_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_validation_flags";
+        #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_EXT_shader_subgroup_ballot"]
-    #[deprecated = "Deprecated by VK_VERSION_1_2"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_VERSION_1_2"]
     pub mod shader_subgroup_ballot {
-        pub use {
-            crate::vk::EXT_SHADER_SUBGROUP_BALLOT_NAME as NAME,
-            crate::vk::EXT_SHADER_SUBGROUP_BALLOT_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_VERSION_1_2"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_subgroup_ballot";
+        #[deprecated = "Deprecated by VK_VERSION_1_2"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_subgroup_vote"]
-    #[deprecated = "Deprecated by VK_VERSION_1_1"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_VERSION_1_1"]
     pub mod shader_subgroup_vote {
-        pub use {
-            crate::vk::EXT_SHADER_SUBGROUP_VOTE_NAME as NAME,
-            crate::vk::EXT_SHADER_SUBGROUP_VOTE_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_VERSION_1_1"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_subgroup_vote";
+        #[deprecated = "Deprecated by VK_VERSION_1_1"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_texture_compression_astc_hdr"]
     pub mod texture_compression_astc_hdr {
-        pub use {
-            crate::vk::EXT_TEXTURE_COMPRESSION_ASTC_HDR_NAME as NAME,
-            crate::vk::EXT_TEXTURE_COMPRESSION_ASTC_HDR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_texture_compression_astc_hdr";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_astc_decode_mode"]
     pub mod astc_decode_mode {
-        pub use {
-            crate::vk::EXT_ASTC_DECODE_MODE_NAME as NAME,
-            crate::vk::EXT_ASTC_DECODE_MODE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_astc_decode_mode";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_pipeline_robustness"]
     pub mod pipeline_robustness {
-        pub use {
-            crate::vk::EXT_PIPELINE_ROBUSTNESS_NAME as NAME,
-            crate::vk::EXT_PIPELINE_ROBUSTNESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_robustness";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_conditional_rendering"]
     pub mod conditional_rendering {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_CONDITIONAL_RENDERING_NAME as NAME,
-            crate::vk::EXT_CONDITIONAL_RENDERING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_conditional_rendering";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_conditional_rendering device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -3009,6 +3024,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -3071,10 +3093,8 @@ pub mod ext {
     pub mod direct_mode_display {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DIRECT_MODE_DISPLAY_NAME as NAME,
-            crate::vk::EXT_DIRECT_MODE_DISPLAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_direct_mode_display";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_direct_mode_display instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -3134,10 +3154,8 @@ pub mod ext {
     pub mod acquire_xlib_display {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_ACQUIRE_XLIB_DISPLAY_NAME as NAME,
-            crate::vk::EXT_ACQUIRE_XLIB_DISPLAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_acquire_xlib_display";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_acquire_xlib_display instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -3222,10 +3240,8 @@ pub mod ext {
     pub mod display_surface_counter {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DISPLAY_SURFACE_COUNTER_NAME as NAME,
-            crate::vk::EXT_DISPLAY_SURFACE_COUNTER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_display_surface_counter";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_display_surface_counter instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -3290,10 +3306,8 @@ pub mod ext {
     pub mod display_control {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DISPLAY_CONTROL_NAME as NAME,
-            crate::vk::EXT_DISPLAY_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_display_control";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_display_control device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -3315,6 +3329,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -3421,10 +3442,8 @@ pub mod ext {
     pub mod discard_rectangles {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DISCARD_RECTANGLES_NAME as NAME,
-            crate::vk::EXT_DISCARD_RECTANGLES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_discard_rectangles";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_discard_rectangles device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -3446,6 +3465,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -3525,33 +3551,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_conservative_rasterization"]
     pub mod conservative_rasterization {
-        pub use {
-            crate::vk::EXT_CONSERVATIVE_RASTERIZATION_NAME as NAME,
-            crate::vk::EXT_CONSERVATIVE_RASTERIZATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_conservative_rasterization";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_depth_clip_enable"]
     pub mod depth_clip_enable {
-        pub use {
-            crate::vk::EXT_DEPTH_CLIP_ENABLE_NAME as NAME,
-            crate::vk::EXT_DEPTH_CLIP_ENABLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_clip_enable";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_swapchain_colorspace"]
     pub mod swapchain_colorspace {
-        pub use {
-            crate::vk::EXT_SWAPCHAIN_COLORSPACE_NAME as NAME,
-            crate::vk::EXT_SWAPCHAIN_COLORSPACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_swapchain_colorspace";
+        pub const SPEC_VERSION: u32 = 5u32;
     }
     #[doc = "VK_EXT_hdr_metadata"]
     pub mod hdr_metadata {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_HDR_METADATA_NAME as NAME,
-            crate::vk::EXT_HDR_METADATA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_hdr_metadata";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_EXT_hdr_metadata device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -3573,6 +3591,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -3611,26 +3636,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_external_memory_dma_buf"]
     pub mod external_memory_dma_buf {
-        pub use {
-            crate::vk::EXT_EXTERNAL_MEMORY_DMA_BUF_NAME as NAME,
-            crate::vk::EXT_EXTERNAL_MEMORY_DMA_BUF_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_external_memory_dma_buf";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_queue_family_foreign"]
     pub mod queue_family_foreign {
-        pub use {
-            crate::vk::EXT_QUEUE_FAMILY_FOREIGN_NAME as NAME,
-            crate::vk::EXT_QUEUE_FAMILY_FOREIGN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_queue_family_foreign";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_debug_utils"]
     pub mod debug_utils {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEBUG_UTILS_NAME as NAME,
-            crate::vk::EXT_DEBUG_UTILS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_debug_utils";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_debug_utils instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -3752,6 +3771,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -3920,19 +3946,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_sampler_filter_minmax"]
     pub mod sampler_filter_minmax {
-        pub use {
-            crate::vk::EXT_SAMPLER_FILTER_MINMAX_NAME as NAME,
-            crate::vk::EXT_SAMPLER_FILTER_MINMAX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_sampler_filter_minmax";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_descriptor_heap"]
     pub mod descriptor_heap {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DESCRIPTOR_HEAP_NAME as NAME,
-            crate::vk::EXT_DESCRIPTOR_HEAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_descriptor_heap";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_descriptor_heap instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -4011,6 +4033,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -4209,26 +4238,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_inline_uniform_block"]
     pub mod inline_uniform_block {
-        pub use {
-            crate::vk::EXT_INLINE_UNIFORM_BLOCK_NAME as NAME,
-            crate::vk::EXT_INLINE_UNIFORM_BLOCK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_inline_uniform_block";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_stencil_export"]
     pub mod shader_stencil_export {
-        pub use {
-            crate::vk::EXT_SHADER_STENCIL_EXPORT_NAME as NAME,
-            crate::vk::EXT_SHADER_STENCIL_EXPORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_stencil_export";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_sample_locations"]
     pub mod sample_locations {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_SAMPLE_LOCATIONS_NAME as NAME,
-            crate::vk::EXT_SAMPLE_LOCATIONS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_sample_locations";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_sample_locations instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -4311,6 +4334,13 @@ pub mod ext {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_EXT_sample_locations device-level function pointers"]
         pub struct DeviceFn {
@@ -4348,26 +4378,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_blend_operation_advanced"]
     pub mod blend_operation_advanced {
-        pub use {
-            crate::vk::EXT_BLEND_OPERATION_ADVANCED_NAME as NAME,
-            crate::vk::EXT_BLEND_OPERATION_ADVANCED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_blend_operation_advanced";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_post_depth_coverage"]
     pub mod post_depth_coverage {
-        pub use {
-            crate::vk::EXT_POST_DEPTH_COVERAGE_NAME as NAME,
-            crate::vk::EXT_POST_DEPTH_COVERAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_post_depth_coverage";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_drm_format_modifier"]
     pub mod image_drm_format_modifier {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_IMAGE_DRM_FORMAT_MODIFIER_NAME as NAME,
-            crate::vk::EXT_IMAGE_DRM_FORMAT_MODIFIER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_drm_format_modifier";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_image_drm_format_modifier device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -4389,6 +4413,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -4432,10 +4463,8 @@ pub mod ext {
     pub mod validation_cache {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_VALIDATION_CACHE_NAME as NAME,
-            crate::vk::EXT_VALIDATION_CACHE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_validation_cache";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_validation_cache device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -4457,6 +4486,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -4560,40 +4596,30 @@ pub mod ext {
     }
     #[doc = "VK_EXT_descriptor_indexing"]
     pub mod descriptor_indexing {
-        pub use {
-            crate::vk::EXT_DESCRIPTOR_INDEXING_NAME as NAME,
-            crate::vk::EXT_DESCRIPTOR_INDEXING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_descriptor_indexing";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_shader_viewport_index_layer"]
     pub mod shader_viewport_index_layer {
-        pub use {
-            crate::vk::EXT_SHADER_VIEWPORT_INDEX_LAYER_NAME as NAME,
-            crate::vk::EXT_SHADER_VIEWPORT_INDEX_LAYER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_viewport_index_layer";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_filter_cubic"]
     pub mod filter_cubic {
-        pub use {
-            crate::vk::EXT_FILTER_CUBIC_NAME as NAME,
-            crate::vk::EXT_FILTER_CUBIC_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_filter_cubic";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_EXT_global_priority"]
     pub mod global_priority {
-        pub use {
-            crate::vk::EXT_GLOBAL_PRIORITY_NAME as NAME,
-            crate::vk::EXT_GLOBAL_PRIORITY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_global_priority";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_external_memory_host"]
     pub mod external_memory_host {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_EXTERNAL_MEMORY_HOST_NAME as NAME,
-            crate::vk::EXT_EXTERNAL_MEMORY_HOST_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_external_memory_host";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_external_memory_host device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -4615,6 +4641,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -4660,10 +4693,8 @@ pub mod ext {
     pub mod calibrated_timestamps {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_CALIBRATED_TIMESTAMPS_NAME as NAME,
-            crate::vk::EXT_CALIBRATED_TIMESTAMPS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_calibrated_timestamps";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_calibrated_timestamps instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -4746,6 +4777,13 @@ pub mod ext {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_EXT_calibrated_timestamps device-level function pointers"]
         pub struct DeviceFn {
@@ -4786,26 +4824,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_vertex_attribute_divisor"]
     pub mod vertex_attribute_divisor {
-        pub use {
-            crate::vk::EXT_VERTEX_ATTRIBUTE_DIVISOR_NAME as NAME,
-            crate::vk::EXT_VERTEX_ATTRIBUTE_DIVISOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_vertex_attribute_divisor";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_EXT_pipeline_creation_feedback"]
     pub mod pipeline_creation_feedback {
-        pub use {
-            crate::vk::EXT_PIPELINE_CREATION_FEEDBACK_NAME as NAME,
-            crate::vk::EXT_PIPELINE_CREATION_FEEDBACK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_creation_feedback";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_present_timing"]
     pub mod present_timing {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_PRESENT_TIMING_NAME as NAME,
-            crate::vk::EXT_PRESENT_TIMING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_present_timing";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_EXT_present_timing device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -4827,6 +4859,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -4932,19 +4971,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_pci_bus_info"]
     pub mod pci_bus_info {
-        pub use {
-            crate::vk::EXT_PCI_BUS_INFO_NAME as NAME,
-            crate::vk::EXT_PCI_BUS_INFO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pci_bus_info";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_metal_surface"]
     pub mod metal_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_METAL_SURFACE_NAME as NAME,
-            crate::vk::EXT_METAL_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_metal_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_metal_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -5007,62 +5042,54 @@ pub mod ext {
     }
     #[doc = "VK_EXT_fragment_density_map"]
     pub mod fragment_density_map {
-        pub use {
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP_NAME as NAME,
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_fragment_density_map";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_EXT_scalar_block_layout"]
     pub mod scalar_block_layout {
-        pub use {
-            crate::vk::EXT_SCALAR_BLOCK_LAYOUT_NAME as NAME,
-            crate::vk::EXT_SCALAR_BLOCK_LAYOUT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_scalar_block_layout";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_subgroup_size_control"]
     pub mod subgroup_size_control {
-        pub use {
-            crate::vk::EXT_SUBGROUP_SIZE_CONTROL_NAME as NAME,
-            crate::vk::EXT_SUBGROUP_SIZE_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_subgroup_size_control";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_shader_image_atomic_int64"]
     pub mod shader_image_atomic_int64 {
-        pub use {
-            crate::vk::EXT_SHADER_IMAGE_ATOMIC_INT64_NAME as NAME,
-            crate::vk::EXT_SHADER_IMAGE_ATOMIC_INT64_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_image_atomic_int64";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_memory_budget"]
     pub mod memory_budget {
-        pub use {
-            crate::vk::EXT_MEMORY_BUDGET_NAME as NAME,
-            crate::vk::EXT_MEMORY_BUDGET_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_memory_budget";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_memory_priority"]
     pub mod memory_priority {
-        pub use {
-            crate::vk::EXT_MEMORY_PRIORITY_NAME as NAME,
-            crate::vk::EXT_MEMORY_PRIORITY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_memory_priority";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_buffer_device_address"]
-    #[deprecated = "Deprecated by VK_KHR_buffer_device_address"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_buffer_device_address"]
     pub mod buffer_device_address {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_BUFFER_DEVICE_ADDRESS_NAME as NAME,
-            crate::vk::EXT_BUFFER_DEVICE_ADDRESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_buffer_device_address"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_buffer_device_address";
+        #[deprecated = "Deprecated by VK_KHR_buffer_device_address"]
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_buffer_device_address device-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_KHR_buffer_device_address"]
         #[derive(Clone)]
         pub struct Device {
             pub(crate) fp: DeviceFn,
             pub(crate) handle: crate::vk::Device,
         }
         impl Device {
+            #[deprecated = "Deprecated by VK_KHR_buffer_device_address"]
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
@@ -5077,6 +5104,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -5118,10 +5152,8 @@ pub mod ext {
     pub mod tooling_info {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_TOOLING_INFO_NAME as NAME,
-            crate::vk::EXT_TOOLING_INFO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_tooling_info";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_tooling_info instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -5183,48 +5215,39 @@ pub mod ext {
     }
     #[doc = "VK_EXT_separate_stencil_usage"]
     pub mod separate_stencil_usage {
-        pub use {
-            crate::vk::EXT_SEPARATE_STENCIL_USAGE_NAME as NAME,
-            crate::vk::EXT_SEPARATE_STENCIL_USAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_separate_stencil_usage";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_validation_features"]
-    #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_layer_settings"]
     pub mod validation_features {
-        pub use {
-            crate::vk::EXT_VALIDATION_FEATURES_NAME as NAME,
-            crate::vk::EXT_VALIDATION_FEATURES_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_validation_features";
+        #[deprecated = "Deprecated by VK_EXT_layer_settings"]
+        pub const SPEC_VERSION: u32 = 6u32;
     }
     #[doc = "VK_EXT_fragment_shader_interlock"]
     pub mod fragment_shader_interlock {
-        pub use {
-            crate::vk::EXT_FRAGMENT_SHADER_INTERLOCK_NAME as NAME,
-            crate::vk::EXT_FRAGMENT_SHADER_INTERLOCK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_fragment_shader_interlock";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_ycbcr_image_arrays"]
     pub mod ycbcr_image_arrays {
-        pub use {
-            crate::vk::EXT_YCBCR_IMAGE_ARRAYS_NAME as NAME,
-            crate::vk::EXT_YCBCR_IMAGE_ARRAYS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_ycbcr_image_arrays";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_provoking_vertex"]
     pub mod provoking_vertex {
-        pub use {
-            crate::vk::EXT_PROVOKING_VERTEX_NAME as NAME,
-            crate::vk::EXT_PROVOKING_VERTEX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_provoking_vertex";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_full_screen_exclusive"]
     pub mod full_screen_exclusive {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_FULL_SCREEN_EXCLUSIVE_NAME as NAME,
-            crate::vk::EXT_FULL_SCREEN_EXCLUSIVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_full_screen_exclusive";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_EXT_full_screen_exclusive instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -5308,6 +5331,13 @@ pub mod ext {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_EXT_full_screen_exclusive device-level function pointers"]
         pub struct DeviceFn {
@@ -5387,10 +5417,8 @@ pub mod ext {
     pub mod headless_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_HEADLESS_SURFACE_NAME as NAME,
-            crate::vk::EXT_HEADLESS_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_headless_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_headless_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -5455,10 +5483,8 @@ pub mod ext {
     pub mod line_rasterization {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_LINE_RASTERIZATION_NAME as NAME,
-            crate::vk::EXT_LINE_RASTERIZATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_line_rasterization";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_line_rasterization device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -5480,6 +5506,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -5520,19 +5553,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_atomic_float"]
     pub mod shader_atomic_float {
-        pub use {
-            crate::vk::EXT_SHADER_ATOMIC_FLOAT_NAME as NAME,
-            crate::vk::EXT_SHADER_ATOMIC_FLOAT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_atomic_float";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_host_query_reset"]
     pub mod host_query_reset {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_HOST_QUERY_RESET_NAME as NAME,
-            crate::vk::EXT_HOST_QUERY_RESET_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_host_query_reset";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_host_query_reset device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -5554,6 +5583,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -5592,19 +5628,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_index_type_uint8"]
     pub mod index_type_uint8 {
-        pub use {
-            crate::vk::EXT_INDEX_TYPE_UINT8_NAME as NAME,
-            crate::vk::EXT_INDEX_TYPE_UINT8_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_index_type_uint8";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_extended_dynamic_state"]
     pub mod extended_dynamic_state {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE_NAME as NAME,
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_extended_dynamic_state";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_extended_dynamic_state device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -5626,6 +5658,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -5887,10 +5926,8 @@ pub mod ext {
     pub mod host_image_copy {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_HOST_IMAGE_COPY_NAME as NAME,
-            crate::vk::EXT_HOST_IMAGE_COPY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_host_image_copy";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_host_image_copy device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -5912,6 +5949,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6030,33 +6074,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_map_memory_placed"]
     pub mod map_memory_placed {
-        pub use {
-            crate::vk::EXT_MAP_MEMORY_PLACED_NAME as NAME,
-            crate::vk::EXT_MAP_MEMORY_PLACED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_map_memory_placed";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_atomic_float2"]
     pub mod shader_atomic_float2 {
-        pub use {
-            crate::vk::EXT_SHADER_ATOMIC_FLOAT2_NAME as NAME,
-            crate::vk::EXT_SHADER_ATOMIC_FLOAT2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_atomic_float2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_surface_maintenance1"]
     pub mod surface_maintenance1 {
-        pub use {
-            crate::vk::EXT_SURFACE_MAINTENANCE1_NAME as NAME,
-            crate::vk::EXT_SURFACE_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_surface_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_swapchain_maintenance1"]
     pub mod swapchain_maintenance1 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_SWAPCHAIN_MAINTENANCE1_NAME as NAME,
-            crate::vk::EXT_SWAPCHAIN_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_swapchain_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_swapchain_maintenance1 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6078,6 +6114,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6117,26 +6160,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_demote_to_helper_invocation"]
     pub mod shader_demote_to_helper_invocation {
-        pub use {
-            crate::vk::EXT_SHADER_DEMOTE_TO_HELPER_INVOCATION_NAME as NAME,
-            crate::vk::EXT_SHADER_DEMOTE_TO_HELPER_INVOCATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_demote_to_helper_invocation";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_texel_buffer_alignment"]
     pub mod texel_buffer_alignment {
-        pub use {
-            crate::vk::EXT_TEXEL_BUFFER_ALIGNMENT_NAME as NAME,
-            crate::vk::EXT_TEXEL_BUFFER_ALIGNMENT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_texel_buffer_alignment";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_depth_bias_control"]
     pub mod depth_bias_control {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEPTH_BIAS_CONTROL_NAME as NAME,
-            crate::vk::EXT_DEPTH_BIAS_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_bias_control";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_depth_bias_control device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6158,6 +6195,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6197,19 +6241,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_device_memory_report"]
     pub mod device_memory_report {
-        pub use {
-            crate::vk::EXT_DEVICE_MEMORY_REPORT_NAME as NAME,
-            crate::vk::EXT_DEVICE_MEMORY_REPORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_device_memory_report";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_acquire_drm_display"]
     pub mod acquire_drm_display {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_ACQUIRE_DRM_DISPLAY_NAME as NAME,
-            crate::vk::EXT_ACQUIRE_DRM_DISPLAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_acquire_drm_display";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_acquire_drm_display instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -6289,33 +6329,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_robustness2"]
     pub mod robustness2 {
-        pub use {
-            crate::vk::EXT_ROBUSTNESS2_NAME as NAME,
-            crate::vk::EXT_ROBUSTNESS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_robustness2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_custom_border_color"]
     pub mod custom_border_color {
-        pub use {
-            crate::vk::EXT_CUSTOM_BORDER_COLOR_NAME as NAME,
-            crate::vk::EXT_CUSTOM_BORDER_COLOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_custom_border_color";
+        pub const SPEC_VERSION: u32 = 12u32;
     }
     #[doc = "VK_EXT_texture_compression_astc_3d"]
     pub mod texture_compression_astc_3d {
-        pub use {
-            crate::vk::EXT_TEXTURE_COMPRESSION_ASTC_3D_NAME as NAME,
-            crate::vk::EXT_TEXTURE_COMPRESSION_ASTC_3D_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_texture_compression_astc_3d";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_private_data"]
     pub mod private_data {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_PRIVATE_DATA_NAME as NAME,
-            crate::vk::EXT_PRIVATE_DATA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_private_data";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_private_data device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6337,6 +6369,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6436,26 +6475,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_pipeline_creation_cache_control"]
     pub mod pipeline_creation_cache_control {
-        pub use {
-            crate::vk::EXT_PIPELINE_CREATION_CACHE_CONTROL_NAME as NAME,
-            crate::vk::EXT_PIPELINE_CREATION_CACHE_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_creation_cache_control";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_EXT_shader_split_barrier"]
     pub mod shader_split_barrier {
-        pub use {
-            crate::vk::EXT_SHADER_SPLIT_BARRIER_NAME as NAME,
-            crate::vk::EXT_SHADER_SPLIT_BARRIER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_split_barrier";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_metal_objects"]
     pub mod metal_objects {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_METAL_OBJECTS_NAME as NAME,
-            crate::vk::EXT_METAL_OBJECTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_metal_objects";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_metal_objects device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6477,6 +6510,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6515,21 +6555,25 @@ pub mod ext {
         }
     }
     #[doc = "VK_EXT_descriptor_buffer"]
-    #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_descriptor_heap"]
     pub mod descriptor_buffer {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DESCRIPTOR_BUFFER_NAME as NAME,
-            crate::vk::EXT_DESCRIPTOR_BUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_descriptor_buffer";
+        #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_descriptor_buffer device-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_EXT_descriptor_heap"]
         #[derive(Clone)]
         pub struct Device {
             pub(crate) fp: DeviceFn,
             pub(crate) handle: crate::vk::Device,
         }
         impl Device {
+            #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
@@ -6544,6 +6588,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6808,19 +6859,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_graphics_pipeline_library"]
     pub mod graphics_pipeline_library {
-        pub use {
-            crate::vk::EXT_GRAPHICS_PIPELINE_LIBRARY_NAME as NAME,
-            crate::vk::EXT_GRAPHICS_PIPELINE_LIBRARY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_graphics_pipeline_library";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_mesh_shader"]
     pub mod mesh_shader {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_MESH_SHADER_NAME as NAME,
-            crate::vk::EXT_MESH_SHADER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_mesh_shader";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_mesh_shader device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6842,6 +6889,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -6931,33 +6985,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_ycbcr_2plane_444_formats"]
     pub mod ycbcr_2plane_444_formats {
-        pub use {
-            crate::vk::EXT_YCBCR_2PLANE_444_FORMATS_NAME as NAME,
-            crate::vk::EXT_YCBCR_2PLANE_444_FORMATS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_ycbcr_2plane_444_formats";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_fragment_density_map2"]
     pub mod fragment_density_map2 {
-        pub use {
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP2_NAME as NAME,
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_fragment_density_map2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_robustness"]
     pub mod image_robustness {
-        pub use {
-            crate::vk::EXT_IMAGE_ROBUSTNESS_NAME as NAME,
-            crate::vk::EXT_IMAGE_ROBUSTNESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_robustness";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_compression_control"]
     pub mod image_compression_control {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_IMAGE_COMPRESSION_CONTROL_NAME as NAME,
-            crate::vk::EXT_IMAGE_COMPRESSION_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_compression_control";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_image_compression_control device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -6979,6 +7025,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7020,26 +7073,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_attachment_feedback_loop_layout"]
     pub mod attachment_feedback_loop_layout {
-        pub use {
-            crate::vk::EXT_ATTACHMENT_FEEDBACK_LOOP_LAYOUT_NAME as NAME,
-            crate::vk::EXT_ATTACHMENT_FEEDBACK_LOOP_LAYOUT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_attachment_feedback_loop_layout";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_4444_formats"]
     pub mod _4444_formats {
-        pub use {
-            crate::vk::EXT_4444_FORMATS_NAME as NAME,
-            crate::vk::EXT_4444_FORMATS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_4444_formats";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_device_fault"]
     pub mod device_fault {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEVICE_FAULT_NAME as NAME,
-            crate::vk::EXT_DEVICE_FAULT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_device_fault";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_device_fault device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7061,6 +7108,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7101,19 +7155,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_rgba10x6_formats"]
     pub mod rgba10x6_formats {
-        pub use {
-            crate::vk::EXT_RGBA10X6_FORMATS_NAME as NAME,
-            crate::vk::EXT_RGBA10X6_FORMATS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_rgba10x6_formats";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_directfb_surface"]
     pub mod directfb_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DIRECTFB_SURFACE_NAME as NAME,
-            crate::vk::EXT_DIRECTFB_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_directfb_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_directfb_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -7199,10 +7249,8 @@ pub mod ext {
     pub mod vertex_input_dynamic_state {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_VERTEX_INPUT_DYNAMIC_STATE_NAME as NAME,
-            crate::vk::EXT_VERTEX_INPUT_DYNAMIC_STATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_vertex_input_dynamic_state";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_vertex_input_dynamic_state device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7224,6 +7272,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7266,47 +7321,35 @@ pub mod ext {
     }
     #[doc = "VK_EXT_physical_device_drm"]
     pub mod physical_device_drm {
-        pub use {
-            crate::vk::EXT_PHYSICAL_DEVICE_DRM_NAME as NAME,
-            crate::vk::EXT_PHYSICAL_DEVICE_DRM_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_physical_device_drm";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_device_address_binding_report"]
     pub mod device_address_binding_report {
-        pub use {
-            crate::vk::EXT_DEVICE_ADDRESS_BINDING_REPORT_NAME as NAME,
-            crate::vk::EXT_DEVICE_ADDRESS_BINDING_REPORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_device_address_binding_report";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_depth_clip_control"]
     pub mod depth_clip_control {
-        pub use {
-            crate::vk::EXT_DEPTH_CLIP_CONTROL_NAME as NAME,
-            crate::vk::EXT_DEPTH_CLIP_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_clip_control";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_primitive_topology_list_restart"]
     pub mod primitive_topology_list_restart {
-        pub use {
-            crate::vk::EXT_PRIMITIVE_TOPOLOGY_LIST_RESTART_NAME as NAME,
-            crate::vk::EXT_PRIMITIVE_TOPOLOGY_LIST_RESTART_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_primitive_topology_list_restart";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_present_mode_fifo_latest_ready"]
     pub mod present_mode_fifo_latest_ready {
-        pub use {
-            crate::vk::EXT_PRESENT_MODE_FIFO_LATEST_READY_NAME as NAME,
-            crate::vk::EXT_PRESENT_MODE_FIFO_LATEST_READY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_present_mode_fifo_latest_ready";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_pipeline_properties"]
     pub mod pipeline_properties {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_PIPELINE_PROPERTIES_NAME as NAME,
-            crate::vk::EXT_PIPELINE_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_properties";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_pipeline_properties device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7328,6 +7371,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[allow(non_camel_case_types)]
@@ -7375,26 +7425,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_frame_boundary"]
     pub mod frame_boundary {
-        pub use {
-            crate::vk::EXT_FRAME_BOUNDARY_NAME as NAME,
-            crate::vk::EXT_FRAME_BOUNDARY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_frame_boundary";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_multisampled_render_to_single_sampled"]
     pub mod multisampled_render_to_single_sampled {
-        pub use {
-            crate::vk::EXT_MULTISAMPLED_RENDER_TO_SINGLE_SAMPLED_NAME as NAME,
-            crate::vk::EXT_MULTISAMPLED_RENDER_TO_SINGLE_SAMPLED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_multisampled_render_to_single_sampled";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_extended_dynamic_state2"]
     pub mod extended_dynamic_state2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE2_NAME as NAME,
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_extended_dynamic_state2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_extended_dynamic_state2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7416,6 +7460,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7530,10 +7581,8 @@ pub mod ext {
     pub mod color_write_enable {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_COLOR_WRITE_ENABLE_NAME as NAME,
-            crate::vk::EXT_COLOR_WRITE_ENABLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_color_write_enable";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_color_write_enable device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7555,6 +7604,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7595,33 +7651,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_primitives_generated_query"]
     pub mod primitives_generated_query {
-        pub use {
-            crate::vk::EXT_PRIMITIVES_GENERATED_QUERY_NAME as NAME,
-            crate::vk::EXT_PRIMITIVES_GENERATED_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_primitives_generated_query";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_global_priority_query"]
     pub mod global_priority_query {
-        pub use {
-            crate::vk::EXT_GLOBAL_PRIORITY_QUERY_NAME as NAME,
-            crate::vk::EXT_GLOBAL_PRIORITY_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_global_priority_query";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_view_min_lod"]
     pub mod image_view_min_lod {
-        pub use {
-            crate::vk::EXT_IMAGE_VIEW_MIN_LOD_NAME as NAME,
-            crate::vk::EXT_IMAGE_VIEW_MIN_LOD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_view_min_lod";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_multi_draw"]
     pub mod multi_draw {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_MULTI_DRAW_NAME as NAME,
-            crate::vk::EXT_MULTI_DRAW_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_multi_draw";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_multi_draw device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7643,6 +7691,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -7707,26 +7762,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_image_2d_view_of_3d"]
     pub mod image_2d_view_of_3d {
-        pub use {
-            crate::vk::EXT_IMAGE_2D_VIEW_OF_3D_NAME as NAME,
-            crate::vk::EXT_IMAGE_2D_VIEW_OF_3D_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_2d_view_of_3d";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_tile_image"]
     pub mod shader_tile_image {
-        pub use {
-            crate::vk::EXT_SHADER_TILE_IMAGE_NAME as NAME,
-            crate::vk::EXT_SHADER_TILE_IMAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_tile_image";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_opacity_micromap"]
     pub mod opacity_micromap {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_OPACITY_MICROMAP_NAME as NAME,
-            crate::vk::EXT_OPACITY_MICROMAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_opacity_micromap";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_opacity_micromap device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -7748,6 +7797,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -8048,26 +8104,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_load_store_op_none"]
     pub mod load_store_op_none {
-        pub use {
-            crate::vk::EXT_LOAD_STORE_OP_NONE_NAME as NAME,
-            crate::vk::EXT_LOAD_STORE_OP_NONE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_load_store_op_none";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_border_color_swizzle"]
     pub mod border_color_swizzle {
-        pub use {
-            crate::vk::EXT_BORDER_COLOR_SWIZZLE_NAME as NAME,
-            crate::vk::EXT_BORDER_COLOR_SWIZZLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_border_color_swizzle";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_pageable_device_local_memory"]
     pub mod pageable_device_local_memory {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_PAGEABLE_DEVICE_LOCAL_MEMORY_NAME as NAME,
-            crate::vk::EXT_PAGEABLE_DEVICE_LOCAL_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pageable_device_local_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_pageable_device_local_memory device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -8089,6 +8139,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -8129,54 +8186,40 @@ pub mod ext {
     }
     #[doc = "VK_EXT_image_sliced_view_of_3d"]
     pub mod image_sliced_view_of_3d {
-        pub use {
-            crate::vk::EXT_IMAGE_SLICED_VIEW_OF_3D_NAME as NAME,
-            crate::vk::EXT_IMAGE_SLICED_VIEW_OF_3D_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_sliced_view_of_3d";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_depth_clamp_zero_one"]
     pub mod depth_clamp_zero_one {
-        pub use {
-            crate::vk::EXT_DEPTH_CLAMP_ZERO_ONE_NAME as NAME,
-            crate::vk::EXT_DEPTH_CLAMP_ZERO_ONE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_clamp_zero_one";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_non_seamless_cube_map"]
     pub mod non_seamless_cube_map {
-        pub use {
-            crate::vk::EXT_NON_SEAMLESS_CUBE_MAP_NAME as NAME,
-            crate::vk::EXT_NON_SEAMLESS_CUBE_MAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_non_seamless_cube_map";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_compression_control_swapchain"]
     pub mod image_compression_control_swapchain {
-        pub use {
-            crate::vk::EXT_IMAGE_COMPRESSION_CONTROL_SWAPCHAIN_NAME as NAME,
-            crate::vk::EXT_IMAGE_COMPRESSION_CONTROL_SWAPCHAIN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_compression_control_swapchain";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_nested_command_buffer"]
     pub mod nested_command_buffer {
-        pub use {
-            crate::vk::EXT_NESTED_COMMAND_BUFFER_NAME as NAME,
-            crate::vk::EXT_NESTED_COMMAND_BUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_nested_command_buffer";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_external_memory_acquire_unmodified"]
     pub mod external_memory_acquire_unmodified {
-        pub use {
-            crate::vk::EXT_EXTERNAL_MEMORY_ACQUIRE_UNMODIFIED_NAME as NAME,
-            crate::vk::EXT_EXTERNAL_MEMORY_ACQUIRE_UNMODIFIED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_external_memory_acquire_unmodified";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_extended_dynamic_state3"]
     pub mod extended_dynamic_state3 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE3_NAME as NAME,
-            crate::vk::EXT_EXTENDED_DYNAMIC_STATE3_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_extended_dynamic_state3";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_EXT_extended_dynamic_state3 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -8198,6 +8241,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -8824,19 +8874,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_subpass_merge_feedback"]
     pub mod subpass_merge_feedback {
-        pub use {
-            crate::vk::EXT_SUBPASS_MERGE_FEEDBACK_NAME as NAME,
-            crate::vk::EXT_SUBPASS_MERGE_FEEDBACK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_subpass_merge_feedback";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_shader_module_identifier"]
     pub mod shader_module_identifier {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_SHADER_MODULE_IDENTIFIER_NAME as NAME,
-            crate::vk::EXT_SHADER_MODULE_IDENTIFIER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_module_identifier";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_shader_module_identifier device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -8858,6 +8904,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -8919,33 +8972,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_rasterization_order_attachment_access"]
     pub mod rasterization_order_attachment_access {
-        pub use {
-            crate::vk::EXT_RASTERIZATION_ORDER_ATTACHMENT_ACCESS_NAME as NAME,
-            crate::vk::EXT_RASTERIZATION_ORDER_ATTACHMENT_ACCESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_rasterization_order_attachment_access";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_legacy_dithering"]
     pub mod legacy_dithering {
-        pub use {
-            crate::vk::EXT_LEGACY_DITHERING_NAME as NAME,
-            crate::vk::EXT_LEGACY_DITHERING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_legacy_dithering";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_pipeline_protected_access"]
     pub mod pipeline_protected_access {
-        pub use {
-            crate::vk::EXT_PIPELINE_PROTECTED_ACCESS_NAME as NAME,
-            crate::vk::EXT_PIPELINE_PROTECTED_ACCESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_protected_access";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_object"]
     pub mod shader_object {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_SHADER_OBJECT_NAME as NAME,
-            crate::vk::EXT_SHADER_OBJECT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_object";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_shader_object device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -8967,6 +9012,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10041,47 +10093,35 @@ pub mod ext {
     }
     #[doc = "VK_EXT_mutable_descriptor_type"]
     pub mod mutable_descriptor_type {
-        pub use {
-            crate::vk::EXT_MUTABLE_DESCRIPTOR_TYPE_NAME as NAME,
-            crate::vk::EXT_MUTABLE_DESCRIPTOR_TYPE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_mutable_descriptor_type";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_legacy_vertex_attributes"]
     pub mod legacy_vertex_attributes {
-        pub use {
-            crate::vk::EXT_LEGACY_VERTEX_ATTRIBUTES_NAME as NAME,
-            crate::vk::EXT_LEGACY_VERTEX_ATTRIBUTES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_legacy_vertex_attributes";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_layer_settings"]
     pub mod layer_settings {
-        pub use {
-            crate::vk::EXT_LAYER_SETTINGS_NAME as NAME,
-            crate::vk::EXT_LAYER_SETTINGS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_layer_settings";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_pipeline_library_group_handles"]
     pub mod pipeline_library_group_handles {
-        pub use {
-            crate::vk::EXT_PIPELINE_LIBRARY_GROUP_HANDLES_NAME as NAME,
-            crate::vk::EXT_PIPELINE_LIBRARY_GROUP_HANDLES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_pipeline_library_group_handles";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_dynamic_rendering_unused_attachments"]
     pub mod dynamic_rendering_unused_attachments {
-        pub use {
-            crate::vk::EXT_DYNAMIC_RENDERING_UNUSED_ATTACHMENTS_NAME as NAME,
-            crate::vk::EXT_DYNAMIC_RENDERING_UNUSED_ATTACHMENTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_dynamic_rendering_unused_attachments";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_attachment_feedback_loop_dynamic_state"]
     pub mod attachment_feedback_loop_dynamic_state {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_ATTACHMENT_FEEDBACK_LOOP_DYNAMIC_STATE_NAME as NAME,
-            crate::vk::EXT_ATTACHMENT_FEEDBACK_LOOP_DYNAMIC_STATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_attachment_feedback_loop_dynamic_state";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_attachment_feedback_loop_dynamic_state device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10103,6 +10143,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10145,10 +10192,8 @@ pub mod ext {
     pub mod memory_decompression {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_MEMORY_DECOMPRESSION_NAME as NAME,
-            crate::vk::EXT_MEMORY_DECOMPRESSION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_memory_decompression";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_memory_decompression device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10170,6 +10215,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10232,26 +10284,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_replicated_composites"]
     pub mod shader_replicated_composites {
-        pub use {
-            crate::vk::EXT_SHADER_REPLICATED_COMPOSITES_NAME as NAME,
-            crate::vk::EXT_SHADER_REPLICATED_COMPOSITES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_replicated_composites";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_float8"]
     pub mod shader_float8 {
-        pub use {
-            crate::vk::EXT_SHADER_FLOAT8_NAME as NAME,
-            crate::vk::EXT_SHADER_FLOAT8_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_float8";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_device_generated_commands"]
     pub mod device_generated_commands {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEVICE_GENERATED_COMMANDS_NAME as NAME,
-            crate::vk::EXT_DEVICE_GENERATED_COMMANDS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_device_generated_commands";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_device_generated_commands device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10273,6 +10319,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10481,19 +10534,15 @@ pub mod ext {
     }
     #[doc = "VK_EXT_ray_tracing_invocation_reorder"]
     pub mod ray_tracing_invocation_reorder {
-        pub use {
-            crate::vk::EXT_RAY_TRACING_INVOCATION_REORDER_NAME as NAME,
-            crate::vk::EXT_RAY_TRACING_INVOCATION_REORDER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_ray_tracing_invocation_reorder";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_EXT_depth_clamp_control"]
     pub mod depth_clamp_control {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_DEPTH_CLAMP_CONTROL_NAME as NAME,
-            crate::vk::EXT_DEPTH_CLAMP_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_depth_clamp_control";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_depth_clamp_control device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10515,6 +10564,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10557,10 +10613,8 @@ pub mod ext {
     pub mod external_memory_metal {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_EXTERNAL_MEMORY_METAL_NAME as NAME,
-            crate::vk::EXT_EXTERNAL_MEMORY_METAL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_external_memory_metal";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_external_memory_metal device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10582,6 +10636,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10645,26 +10706,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_vertex_attribute_robustness"]
     pub mod vertex_attribute_robustness {
-        pub use {
-            crate::vk::EXT_VERTEX_ATTRIBUTE_ROBUSTNESS_NAME as NAME,
-            crate::vk::EXT_VERTEX_ATTRIBUTE_ROBUSTNESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_vertex_attribute_robustness";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_multisampled_render_to_swapchain"]
     pub mod multisampled_render_to_swapchain {
-        pub use {
-            crate::vk::EXT_MULTISAMPLED_RENDER_TO_SWAPCHAIN_NAME as NAME,
-            crate::vk::EXT_MULTISAMPLED_RENDER_TO_SWAPCHAIN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_multisampled_render_to_swapchain";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_fragment_density_map_offset"]
     pub mod fragment_density_map_offset {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP_OFFSET_NAME as NAME,
-            crate::vk::EXT_FRAGMENT_DENSITY_MAP_OFFSET_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_fragment_density_map_offset";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_fragment_density_map_offset device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10686,6 +10741,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10725,26 +10787,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_zero_initialize_device_memory"]
     pub mod zero_initialize_device_memory {
-        pub use {
-            crate::vk::EXT_ZERO_INITIALIZE_DEVICE_MEMORY_NAME as NAME,
-            crate::vk::EXT_ZERO_INITIALIZE_DEVICE_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_zero_initialize_device_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_64bit_indexing"]
     pub mod shader_64bit_indexing {
-        pub use {
-            crate::vk::EXT_SHADER_64BIT_INDEXING_NAME as NAME,
-            crate::vk::EXT_SHADER_64BIT_INDEXING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_64bit_indexing";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_custom_resolve"]
     pub mod custom_resolve {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_CUSTOM_RESOLVE_NAME as NAME,
-            crate::vk::EXT_CUSTOM_RESOLVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_custom_resolve";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_custom_resolve device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10766,6 +10822,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10805,26 +10868,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_long_vector"]
     pub mod shader_long_vector {
-        pub use {
-            crate::vk::EXT_SHADER_LONG_VECTOR_NAME as NAME,
-            crate::vk::EXT_SHADER_LONG_VECTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_long_vector";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_uniform_buffer_unsized_array"]
     pub mod shader_uniform_buffer_unsized_array {
-        pub use {
-            crate::vk::EXT_SHADER_UNIFORM_BUFFER_UNSIZED_ARRAY_NAME as NAME,
-            crate::vk::EXT_SHADER_UNIFORM_BUFFER_UNSIZED_ARRAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_uniform_buffer_unsized_array";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_cooperative_matrix_maintenance1"]
     pub mod cooperative_matrix_maintenance1 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_COOPERATIVE_MATRIX_MAINTENANCE1_NAME as NAME,
-            crate::vk::EXT_COOPERATIVE_MATRIX_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_cooperative_matrix_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_cooperative_matrix_maintenance1 instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -10874,9 +10931,7 @@ pub mod ext {
                                 stringify!(get_physical_device_cooperative_matrix_properties2_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeMatrixProperties2EXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCooperativeMatrixProperties2EXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_matrix_properties2_ext
@@ -10890,33 +10945,25 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_subgroup_partitioned"]
     pub mod shader_subgroup_partitioned {
-        pub use {
-            crate::vk::EXT_SHADER_SUBGROUP_PARTITIONED_NAME as NAME,
-            crate::vk::EXT_SHADER_SUBGROUP_PARTITIONED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_subgroup_partitioned";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_shader_ocp_microscaling_types"]
     pub mod shader_ocp_microscaling_types {
-        pub use {
-            crate::vk::EXT_SHADER_OCP_MICROSCALING_TYPES_NAME as NAME,
-            crate::vk::EXT_SHADER_OCP_MICROSCALING_TYPES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_ocp_microscaling_types";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_external_semaphore_drm_syncobj"]
     pub mod external_semaphore_drm_syncobj {
-        pub use {
-            crate::vk::EXT_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_NAME as NAME,
-            crate::vk::EXT_EXTERNAL_SEMAPHORE_DRM_SYNCOBJ_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_external_semaphore_drm_syncobj";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_primitive_restart_index"]
     pub mod primitive_restart_index {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_PRIMITIVE_RESTART_INDEX_NAME as NAME,
-            crate::vk::EXT_PRIMITIVE_RESTART_INDEX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_primitive_restart_index";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_primitive_restart_index device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -10938,6 +10985,13 @@ pub mod ext {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -10977,26 +11031,20 @@ pub mod ext {
     }
     #[doc = "VK_EXT_vertex_address_binding_unrestricted"]
     pub mod vertex_address_binding_unrestricted {
-        pub use {
-            crate::vk::EXT_VERTEX_ADDRESS_BINDING_UNRESTRICTED_NAME as NAME,
-            crate::vk::EXT_VERTEX_ADDRESS_BINDING_UNRESTRICTED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_vertex_address_binding_unrestricted";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_image_tiling_control"]
     pub mod image_tiling_control {
-        pub use {
-            crate::vk::EXT_IMAGE_TILING_CONTROL_NAME as NAME,
-            crate::vk::EXT_IMAGE_TILING_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_image_tiling_control";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_EXT_cooperative_vector"]
     pub mod cooperative_vector {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::EXT_COOPERATIVE_VECTOR_NAME as NAME,
-            crate::vk::EXT_COOPERATIVE_VECTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_cooperative_vector";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_EXT_cooperative_vector instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -11045,9 +11093,7 @@ pub mod ext {
                                 stringify!(get_physical_device_cooperative_vector_properties_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceCooperativeVectorPropertiesEXT\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceCooperativeVectorPropertiesEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_cooperative_vector_properties_ext
@@ -11081,6 +11127,13 @@ pub mod ext {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_EXT_cooperative_vector device-level function pointers"]
         pub struct DeviceFn {
@@ -11106,9 +11159,7 @@ pub mod ext {
                                 stringify!(convert_cooperative_vector_matrix_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkConvertCooperativeVectorMatrixEXT\0",
-                        );
+                        let cname = c"vkConvertCooperativeVectorMatrixEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             convert_cooperative_vector_matrix_ext
@@ -11127,9 +11178,7 @@ pub mod ext {
                                 stringify!(cmd_convert_cooperative_vector_matrix_ext)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkCmdConvertCooperativeVectorMatrixEXT\0",
-                        );
+                        let cname = c"vkCmdConvertCooperativeVectorMatrixEXT";
                         let val = _f(cname);
                         if val.is_null() {
                             cmd_convert_cooperative_vector_matrix_ext
@@ -11143,10 +11192,8 @@ pub mod ext {
     }
     #[doc = "VK_EXT_shader_early_and_late_fragment_tests"]
     pub mod shader_early_and_late_fragment_tests {
-        pub use {
-            crate::vk::EXT_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_NAME as NAME,
-            crate::vk::EXT_SHADER_EARLY_AND_LATE_FRAGMENT_TESTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_EXT_shader_early_and_late_fragment_tests";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged FUCHSIA"]
@@ -11155,10 +11202,8 @@ pub mod fuchsia {
     pub mod imagepipe_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::FUCHSIA_IMAGEPIPE_SURFACE_NAME as NAME,
-            crate::vk::FUCHSIA_IMAGEPIPE_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_FUCHSIA_imagepipe_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_FUCHSIA_imagepipe_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -11223,10 +11268,8 @@ pub mod fuchsia {
     pub mod external_memory {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::FUCHSIA_EXTERNAL_MEMORY_NAME as NAME,
-            crate::vk::FUCHSIA_EXTERNAL_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_FUCHSIA_external_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_FUCHSIA_external_memory device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11248,6 +11291,13 @@ pub mod fuchsia {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11312,10 +11362,8 @@ pub mod fuchsia {
     pub mod external_semaphore {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::FUCHSIA_EXTERNAL_SEMAPHORE_NAME as NAME,
-            crate::vk::FUCHSIA_EXTERNAL_SEMAPHORE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_FUCHSIA_external_semaphore";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_FUCHSIA_external_semaphore device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11337,6 +11385,13 @@ pub mod fuchsia {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11400,10 +11455,8 @@ pub mod fuchsia {
     pub mod buffer_collection {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::FUCHSIA_BUFFER_COLLECTION_NAME as NAME,
-            crate::vk::FUCHSIA_BUFFER_COLLECTION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_FUCHSIA_buffer_collection";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_FUCHSIA_buffer_collection device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11425,6 +11478,13 @@ pub mod fuchsia {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11554,10 +11614,8 @@ pub mod ggp {
     pub mod stream_descriptor_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::GGP_STREAM_DESCRIPTOR_SURFACE_NAME as NAME,
-            crate::vk::GGP_STREAM_DESCRIPTOR_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GGP_stream_descriptor_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_GGP_stream_descriptor_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -11620,10 +11678,8 @@ pub mod ggp {
     }
     #[doc = "VK_GGP_frame_token"]
     pub mod frame_token {
-        pub use {
-            crate::vk::GGP_FRAME_TOKEN_NAME as NAME,
-            crate::vk::GGP_FRAME_TOKEN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GGP_frame_token";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged GOOGLE"]
@@ -11632,10 +11688,8 @@ pub mod google {
     pub mod display_timing {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::GOOGLE_DISPLAY_TIMING_NAME as NAME,
-            crate::vk::GOOGLE_DISPLAY_TIMING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_display_timing";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_GOOGLE_display_timing device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11657,6 +11711,13 @@ pub mod google {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11718,38 +11779,28 @@ pub mod google {
     }
     #[doc = "VK_GOOGLE_hlsl_functionality1"]
     pub mod hlsl_functionality1 {
-        pub use {
-            crate::vk::GOOGLE_HLSL_FUNCTIONALITY1_NAME as NAME,
-            crate::vk::GOOGLE_HLSL_FUNCTIONALITY1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_hlsl_functionality1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_GOOGLE_decorate_string"]
     pub mod decorate_string {
-        pub use {
-            crate::vk::GOOGLE_DECORATE_STRING_NAME as NAME,
-            crate::vk::GOOGLE_DECORATE_STRING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_decorate_string";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_GOOGLE_user_type"]
     pub mod user_type {
-        pub use {
-            crate::vk::GOOGLE_USER_TYPE_NAME as NAME,
-            crate::vk::GOOGLE_USER_TYPE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_user_type";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_GOOGLE_surfaceless_query"]
     pub mod surfaceless_query {
-        pub use {
-            crate::vk::GOOGLE_SURFACELESS_QUERY_NAME as NAME,
-            crate::vk::GOOGLE_SURFACELESS_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_surfaceless_query";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_GOOGLE_hdr_smpte_st_209450_metadata"]
     pub mod hdr_smpte_st_209450_metadata {
-        pub use {
-            crate::vk::GOOGLE_HDR_SMPTE_ST_209450_METADATA_NAME as NAME,
-            crate::vk::GOOGLE_HDR_SMPTE_ST_209450_METADATA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_GOOGLE_hdr_smpte_st_209450_metadata";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged HUAWEI"]
@@ -11758,10 +11809,8 @@ pub mod huawei {
     pub mod subpass_shading {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::HUAWEI_SUBPASS_SHADING_NAME as NAME,
-            crate::vk::HUAWEI_SUBPASS_SHADING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_HUAWEI_subpass_shading";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_HUAWEI_subpass_shading device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11783,6 +11832,13 @@ pub mod huawei {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11844,10 +11900,8 @@ pub mod huawei {
     pub mod invocation_mask {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::HUAWEI_INVOCATION_MASK_NAME as NAME,
-            crate::vk::HUAWEI_INVOCATION_MASK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_HUAWEI_invocation_mask";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_HUAWEI_invocation_mask device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11869,6 +11923,13 @@ pub mod huawei {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11911,10 +11972,8 @@ pub mod huawei {
     pub mod cluster_culling_shader {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::HUAWEI_CLUSTER_CULLING_SHADER_NAME as NAME,
-            crate::vk::HUAWEI_CLUSTER_CULLING_SHADER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_HUAWEI_cluster_culling_shader";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_HUAWEI_cluster_culling_shader device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -11936,6 +11995,13 @@ pub mod huawei {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -11997,61 +12063,50 @@ pub mod huawei {
     }
     #[doc = "VK_HUAWEI_hdr_vivid"]
     pub mod hdr_vivid {
-        pub use {
-            crate::vk::HUAWEI_HDR_VIVID_NAME as NAME,
-            crate::vk::HUAWEI_HDR_VIVID_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_HUAWEI_hdr_vivid";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged IMG"]
 pub mod img {
     #[doc = "VK_IMG_filter_cubic"]
     pub mod filter_cubic {
-        pub use {
-            crate::vk::IMG_FILTER_CUBIC_NAME as NAME,
-            crate::vk::IMG_FILTER_CUBIC_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_IMG_filter_cubic";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_IMG_format_pvrtc"]
-    #[deprecated = "Deprecated by "]
+    #[doc = ""]
+    #[doc = "Deprecated by "]
     pub mod format_pvrtc {
-        pub use {
-            crate::vk::IMG_FORMAT_PVRTC_NAME as NAME,
-            crate::vk::IMG_FORMAT_PVRTC_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by "]
+        pub const NAME: &::core::ffi::CStr = c"VK_IMG_format_pvrtc";
+        #[deprecated = "Deprecated by "]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_IMG_relaxed_line_rasterization"]
     pub mod relaxed_line_rasterization {
-        pub use {
-            crate::vk::IMG_RELAXED_LINE_RASTERIZATION_NAME as NAME,
-            crate::vk::IMG_RELAXED_LINE_RASTERIZATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_IMG_relaxed_line_rasterization";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_IMG_filter_linear_2d"]
     pub mod filter_linear_2d {
-        pub use {
-            crate::vk::IMG_FILTER_LINEAR_2D_NAME as NAME,
-            crate::vk::IMG_FILTER_LINEAR_2D_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_IMG_filter_linear_2d";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged INTEL"]
 pub mod intel {
     #[doc = "VK_INTEL_shader_integer_functions2"]
     pub mod shader_integer_functions2 {
-        pub use {
-            crate::vk::INTEL_SHADER_INTEGER_FUNCTIONS2_NAME as NAME,
-            crate::vk::INTEL_SHADER_INTEGER_FUNCTIONS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_INTEL_shader_integer_functions2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_INTEL_performance_query"]
     pub mod performance_query {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::INTEL_PERFORMANCE_QUERY_NAME as NAME,
-            crate::vk::INTEL_PERFORMANCE_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_INTEL_performance_query";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_INTEL_performance_query device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -12073,6 +12128,13 @@ pub mod intel {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -12266,10 +12328,8 @@ pub mod intel {
     }
     #[doc = "VK_INTEL_device_info"]
     pub mod device_info {
-        pub use {
-            crate::vk::INTEL_DEVICE_INFO_NAME as NAME,
-            crate::vk::INTEL_DEVICE_INFO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_INTEL_device_info";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged KHR"]
@@ -12278,10 +12338,8 @@ pub mod khr {
     pub mod surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SURFACE_NAME as NAME,
-            crate::vk::KHR_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_surface";
+        pub const SPEC_VERSION: u32 = 25u32;
         #[doc = "VK_KHR_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -12429,10 +12487,8 @@ pub mod khr {
     pub mod swapchain {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SWAPCHAIN_NAME as NAME,
-            crate::vk::KHR_SWAPCHAIN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_swapchain";
+        pub const SPEC_VERSION: u32 = 70u32;
         #[doc = "VK_KHR_swapchain instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -12514,6 +12570,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -12695,10 +12758,8 @@ pub mod khr {
     pub mod display {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DISPLAY_NAME as NAME,
-            crate::vk::KHR_DISPLAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_display";
+        pub const SPEC_VERSION: u32 = 23u32;
         #[doc = "VK_KHR_display instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -12890,10 +12951,8 @@ pub mod khr {
     pub mod display_swapchain {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DISPLAY_SWAPCHAIN_NAME as NAME,
-            crate::vk::KHR_DISPLAY_SWAPCHAIN_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_display_swapchain";
+        pub const SPEC_VERSION: u32 = 10u32;
         #[doc = "VK_KHR_display_swapchain device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -12915,6 +12974,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -12959,10 +13025,8 @@ pub mod khr {
     pub mod xlib_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_XLIB_SURFACE_NAME as NAME,
-            crate::vk::KHR_XLIB_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_xlib_surface";
+        pub const SPEC_VERSION: u32 = 6u32;
         #[doc = "VK_KHR_xlib_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13049,10 +13113,8 @@ pub mod khr {
     pub mod xcb_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_XCB_SURFACE_NAME as NAME,
-            crate::vk::KHR_XCB_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_xcb_surface";
+        pub const SPEC_VERSION: u32 = 6u32;
         #[doc = "VK_KHR_xcb_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13139,10 +13201,8 @@ pub mod khr {
     pub mod wayland_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_WAYLAND_SURFACE_NAME as NAME,
-            crate::vk::KHR_WAYLAND_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_wayland_surface";
+        pub const SPEC_VERSION: u32 = 6u32;
         #[doc = "VK_KHR_wayland_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13228,10 +13288,8 @@ pub mod khr {
     pub mod android_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_ANDROID_SURFACE_NAME as NAME,
-            crate::vk::KHR_ANDROID_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_android_surface";
+        pub const SPEC_VERSION: u32 = 6u32;
         #[doc = "VK_KHR_android_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13296,10 +13354,8 @@ pub mod khr {
     pub mod win32_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_WIN32_SURFACE_NAME as NAME,
-            crate::vk::KHR_WIN32_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_win32_surface";
+        pub const SPEC_VERSION: u32 = 6u32;
         #[doc = "VK_KHR_win32_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13382,19 +13438,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_sampler_mirror_clamp_to_edge"]
     pub mod sampler_mirror_clamp_to_edge {
-        pub use {
-            crate::vk::KHR_SAMPLER_MIRROR_CLAMP_TO_EDGE_NAME as NAME,
-            crate::vk::KHR_SAMPLER_MIRROR_CLAMP_TO_EDGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_sampler_mirror_clamp_to_edge";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_KHR_video_queue"]
     pub mod video_queue {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_VIDEO_QUEUE_NAME as NAME,
-            crate::vk::KHR_VIDEO_QUEUE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_queue";
+        pub const SPEC_VERSION: u32 = 8u32;
         #[doc = "VK_KHR_video_queue instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -13497,6 +13549,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -13721,10 +13780,8 @@ pub mod khr {
     pub mod video_decode_queue {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_VIDEO_DECODE_QUEUE_NAME as NAME,
-            crate::vk::KHR_VIDEO_DECODE_QUEUE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_decode_queue";
+        pub const SPEC_VERSION: u32 = 8u32;
         #[doc = "VK_KHR_video_decode_queue device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -13746,6 +13803,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -13782,33 +13846,25 @@ pub mod khr {
     }
     #[doc = "VK_KHR_video_encode_h264"]
     pub mod video_encode_h264 {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_H264_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_H264_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_h264";
+        pub const SPEC_VERSION: u32 = 14u32;
     }
     #[doc = "VK_KHR_video_encode_h265"]
     pub mod video_encode_h265 {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_H265_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_H265_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_h265";
+        pub const SPEC_VERSION: u32 = 14u32;
     }
     #[doc = "VK_KHR_video_decode_h264"]
     pub mod video_decode_h264 {
-        pub use {
-            crate::vk::KHR_VIDEO_DECODE_H264_NAME as NAME,
-            crate::vk::KHR_VIDEO_DECODE_H264_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_decode_h264";
+        pub const SPEC_VERSION: u32 = 9u32;
     }
     #[doc = "VK_KHR_dynamic_rendering"]
     pub mod dynamic_rendering {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DYNAMIC_RENDERING_NAME as NAME,
-            crate::vk::KHR_DYNAMIC_RENDERING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_dynamic_rendering";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_dynamic_rendering device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -13830,6 +13886,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -13887,19 +13950,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_multiview"]
     pub mod multiview {
-        pub use {
-            crate::vk::KHR_MULTIVIEW_NAME as NAME,
-            crate::vk::KHR_MULTIVIEW_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_multiview";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_get_physical_device_properties2"]
     pub mod get_physical_device_properties2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_GET_PHYSICAL_DEVICE_PROPERTIES2_NAME as NAME,
-            crate::vk::KHR_GET_PHYSICAL_DEVICE_PROPERTIES2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_get_physical_device_properties2";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_get_physical_device_properties2 instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -14086,10 +14145,8 @@ pub mod khr {
     pub mod device_group {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DEVICE_GROUP_NAME as NAME,
-            crate::vk::KHR_DEVICE_GROUP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_device_group";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_KHR_device_group instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -14171,6 +14228,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14317,19 +14381,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_draw_parameters"]
     pub mod shader_draw_parameters {
-        pub use {
-            crate::vk::KHR_SHADER_DRAW_PARAMETERS_NAME as NAME,
-            crate::vk::KHR_SHADER_DRAW_PARAMETERS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_draw_parameters";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance1"]
     pub mod maintenance1 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE1_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance1";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_maintenance1 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14351,6 +14411,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14393,10 +14460,8 @@ pub mod khr {
     pub mod device_group_creation {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DEVICE_GROUP_CREATION_NAME as NAME,
-            crate::vk::KHR_DEVICE_GROUP_CREATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_device_group_creation";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_device_group_creation instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -14462,10 +14527,8 @@ pub mod khr {
     pub mod external_memory_capabilities {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_MEMORY_CAPABILITIES_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_MEMORY_CAPABILITIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_memory_capabilities";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_memory_capabilities instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -14528,19 +14591,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_external_memory"]
     pub mod external_memory {
-        pub use {
-            crate::vk::KHR_EXTERNAL_MEMORY_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_external_memory_win32"]
     pub mod external_memory_win32 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_MEMORY_WIN32_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_MEMORY_WIN32_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_memory_win32";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_memory_win32 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14562,6 +14621,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14627,10 +14693,8 @@ pub mod khr {
     pub mod external_memory_fd {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_MEMORY_FD_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_MEMORY_FD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_memory_fd";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_memory_fd device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14652,6 +14716,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14710,19 +14781,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_win32_keyed_mutex"]
     pub mod win32_keyed_mutex {
-        pub use {
-            crate::vk::KHR_WIN32_KEYED_MUTEX_NAME as NAME,
-            crate::vk::KHR_WIN32_KEYED_MUTEX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_win32_keyed_mutex";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_external_semaphore_capabilities"]
     pub mod external_semaphore_capabilities {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_CAPABILITIES_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_CAPABILITIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_semaphore_capabilities";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_semaphore_capabilities instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -14787,19 +14854,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_external_semaphore"]
     pub mod external_semaphore {
-        pub use {
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_semaphore";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_external_semaphore_win32"]
     pub mod external_semaphore_win32 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_WIN32_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_WIN32_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_semaphore_win32";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_semaphore_win32 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14821,6 +14884,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14882,10 +14952,8 @@ pub mod khr {
     pub mod external_semaphore_fd {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_FD_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_SEMAPHORE_FD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_semaphore_fd";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_semaphore_fd device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14907,6 +14975,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -14965,10 +15040,8 @@ pub mod khr {
     pub mod push_descriptor {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PUSH_DESCRIPTOR_NAME as NAME,
-            crate::vk::KHR_PUSH_DESCRIPTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_push_descriptor";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_push_descriptor device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -14990,6 +15063,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15055,33 +15135,25 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_float16_int8"]
     pub mod shader_float16_int8 {
-        pub use {
-            crate::vk::KHR_SHADER_FLOAT16_INT8_NAME as NAME,
-            crate::vk::KHR_SHADER_FLOAT16_INT8_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_float16_int8";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_16bit_storage"]
     pub mod _16bit_storage {
-        pub use {
-            crate::vk::KHR_16BIT_STORAGE_NAME as NAME,
-            crate::vk::KHR_16BIT_STORAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_16bit_storage";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_incremental_present"]
     pub mod incremental_present {
-        pub use {
-            crate::vk::KHR_INCREMENTAL_PRESENT_NAME as NAME,
-            crate::vk::KHR_INCREMENTAL_PRESENT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_incremental_present";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_KHR_descriptor_update_template"]
     pub mod descriptor_update_template {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DESCRIPTOR_UPDATE_TEMPLATE_NAME as NAME,
-            crate::vk::KHR_DESCRIPTOR_UPDATE_TEMPLATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_descriptor_update_template";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_descriptor_update_template device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -15103,6 +15175,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15207,19 +15286,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_imageless_framebuffer"]
     pub mod imageless_framebuffer {
-        pub use {
-            crate::vk::KHR_IMAGELESS_FRAMEBUFFER_NAME as NAME,
-            crate::vk::KHR_IMAGELESS_FRAMEBUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_imageless_framebuffer";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_create_renderpass2"]
     pub mod create_renderpass2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_CREATE_RENDERPASS2_NAME as NAME,
-            crate::vk::KHR_CREATE_RENDERPASS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_create_renderpass2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_create_renderpass2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -15241,6 +15316,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15347,10 +15429,8 @@ pub mod khr {
     pub mod shared_presentable_image {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SHARED_PRESENTABLE_IMAGE_NAME as NAME,
-            crate::vk::KHR_SHARED_PRESENTABLE_IMAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shared_presentable_image";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_shared_presentable_image device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -15372,6 +15452,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15413,10 +15500,8 @@ pub mod khr {
     pub mod external_fence_capabilities {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_FENCE_CAPABILITIES_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_FENCE_CAPABILITIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_fence_capabilities";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_fence_capabilities instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -15479,19 +15564,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_external_fence"]
     pub mod external_fence {
-        pub use {
-            crate::vk::KHR_EXTERNAL_FENCE_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_FENCE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_fence";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_external_fence_win32"]
     pub mod external_fence_win32 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_FENCE_WIN32_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_FENCE_WIN32_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_fence_win32";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_fence_win32 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -15513,6 +15594,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15576,10 +15664,8 @@ pub mod khr {
     pub mod external_fence_fd {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_EXTERNAL_FENCE_FD_NAME as NAME,
-            crate::vk::KHR_EXTERNAL_FENCE_FD_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_external_fence_fd";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_external_fence_fd device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -15601,6 +15687,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -15656,10 +15749,8 @@ pub mod khr {
     pub mod performance_query {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PERFORMANCE_QUERY_NAME as NAME,
-            crate::vk::KHR_PERFORMANCE_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_performance_query";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_performance_query instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -15765,6 +15856,13 @@ pub mod khr {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_KHR_performance_query device-level function pointers"]
         pub struct DeviceFn {
@@ -15820,19 +15918,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_maintenance2"]
     pub mod maintenance2 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE2_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_get_surface_capabilities2"]
     pub mod get_surface_capabilities2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_GET_SURFACE_CAPABILITIES2_NAME as NAME,
-            crate::vk::KHR_GET_SURFACE_CAPABILITIES2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_get_surface_capabilities2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_get_surface_capabilities2 instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -15916,19 +16010,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_variable_pointers"]
     pub mod variable_pointers {
-        pub use {
-            crate::vk::KHR_VARIABLE_POINTERS_NAME as NAME,
-            crate::vk::KHR_VARIABLE_POINTERS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_variable_pointers";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_get_display_properties2"]
     pub mod get_display_properties2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_GET_DISPLAY_PROPERTIES2_NAME as NAME,
-            crate::vk::KHR_GET_DISPLAY_PROPERTIES2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_get_display_properties2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_get_display_properties2 instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -16053,40 +16143,30 @@ pub mod khr {
     }
     #[doc = "VK_KHR_dedicated_allocation"]
     pub mod dedicated_allocation {
-        pub use {
-            crate::vk::KHR_DEDICATED_ALLOCATION_NAME as NAME,
-            crate::vk::KHR_DEDICATED_ALLOCATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_dedicated_allocation";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_KHR_storage_buffer_storage_class"]
     pub mod storage_buffer_storage_class {
-        pub use {
-            crate::vk::KHR_STORAGE_BUFFER_STORAGE_CLASS_NAME as NAME,
-            crate::vk::KHR_STORAGE_BUFFER_STORAGE_CLASS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_storage_buffer_storage_class";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_bfloat16"]
     pub mod shader_bfloat16 {
-        pub use {
-            crate::vk::KHR_SHADER_BFLOAT16_NAME as NAME,
-            crate::vk::KHR_SHADER_BFLOAT16_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_bfloat16";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_relaxed_block_layout"]
     pub mod relaxed_block_layout {
-        pub use {
-            crate::vk::KHR_RELAXED_BLOCK_LAYOUT_NAME as NAME,
-            crate::vk::KHR_RELAXED_BLOCK_LAYOUT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_relaxed_block_layout";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_get_memory_requirements2"]
     pub mod get_memory_requirements2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_GET_MEMORY_REQUIREMENTS2_NAME as NAME,
-            crate::vk::KHR_GET_MEMORY_REQUIREMENTS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_get_memory_requirements2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_get_memory_requirements2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -16108,6 +16188,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -16189,19 +16276,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_image_format_list"]
     pub mod image_format_list {
-        pub use {
-            crate::vk::KHR_IMAGE_FORMAT_LIST_NAME as NAME,
-            crate::vk::KHR_IMAGE_FORMAT_LIST_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_image_format_list";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_acceleration_structure"]
     pub mod acceleration_structure {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_ACCELERATION_STRUCTURE_NAME as NAME,
-            crate::vk::KHR_ACCELERATION_STRUCTURE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_acceleration_structure";
+        pub const SPEC_VERSION: u32 = 13u32;
         #[doc = "VK_KHR_acceleration_structure device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -16223,6 +16306,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -16593,10 +16683,8 @@ pub mod khr {
     pub mod ray_tracing_pipeline {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_RAY_TRACING_PIPELINE_NAME as NAME,
-            crate::vk::KHR_RAY_TRACING_PIPELINE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_ray_tracing_pipeline";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_ray_tracing_pipeline device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -16618,6 +16706,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -16796,19 +16891,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_ray_query"]
     pub mod ray_query {
-        pub use {
-            crate::vk::KHR_RAY_QUERY_NAME as NAME,
-            crate::vk::KHR_RAY_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_ray_query";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_sampler_ycbcr_conversion"]
     pub mod sampler_ycbcr_conversion {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SAMPLER_YCBCR_CONVERSION_NAME as NAME,
-            crate::vk::KHR_SAMPLER_YCBCR_CONVERSION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_sampler_ycbcr_conversion";
+        pub const SPEC_VERSION: u32 = 14u32;
         #[doc = "VK_KHR_sampler_ycbcr_conversion device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -16830,6 +16921,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -16893,10 +16991,8 @@ pub mod khr {
     pub mod bind_memory2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_BIND_MEMORY2_NAME as NAME,
-            crate::vk::KHR_BIND_MEMORY2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_bind_memory2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_bind_memory2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -16918,6 +17014,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -16980,10 +17083,8 @@ pub mod khr {
     pub mod maintenance3 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE3_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE3_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance3";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_maintenance3 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17005,6 +17106,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17047,10 +17155,8 @@ pub mod khr {
     pub mod draw_indirect_count {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DRAW_INDIRECT_COUNT_NAME as NAME,
-            crate::vk::KHR_DRAW_INDIRECT_COUNT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_draw_indirect_count";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_draw_indirect_count device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17072,6 +17178,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17142,82 +17255,60 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_subgroup_extended_types"]
     pub mod shader_subgroup_extended_types {
-        pub use {
-            crate::vk::KHR_SHADER_SUBGROUP_EXTENDED_TYPES_NAME as NAME,
-            crate::vk::KHR_SHADER_SUBGROUP_EXTENDED_TYPES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_subgroup_extended_types";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_8bit_storage"]
     pub mod _8bit_storage {
-        pub use {
-            crate::vk::KHR_8BIT_STORAGE_NAME as NAME,
-            crate::vk::KHR_8BIT_STORAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_8bit_storage";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_atomic_int64"]
     pub mod shader_atomic_int64 {
-        pub use {
-            crate::vk::KHR_SHADER_ATOMIC_INT64_NAME as NAME,
-            crate::vk::KHR_SHADER_ATOMIC_INT64_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_atomic_int64";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_clock"]
     pub mod shader_clock {
-        pub use {
-            crate::vk::KHR_SHADER_CLOCK_NAME as NAME,
-            crate::vk::KHR_SHADER_CLOCK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_clock";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_decode_h265"]
     pub mod video_decode_h265 {
-        pub use {
-            crate::vk::KHR_VIDEO_DECODE_H265_NAME as NAME,
-            crate::vk::KHR_VIDEO_DECODE_H265_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_decode_h265";
+        pub const SPEC_VERSION: u32 = 8u32;
     }
     #[doc = "VK_KHR_global_priority"]
     pub mod global_priority {
-        pub use {
-            crate::vk::KHR_GLOBAL_PRIORITY_NAME as NAME,
-            crate::vk::KHR_GLOBAL_PRIORITY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_global_priority";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_driver_properties"]
     pub mod driver_properties {
-        pub use {
-            crate::vk::KHR_DRIVER_PROPERTIES_NAME as NAME,
-            crate::vk::KHR_DRIVER_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_driver_properties";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_float_controls"]
     pub mod shader_float_controls {
-        pub use {
-            crate::vk::KHR_SHADER_FLOAT_CONTROLS_NAME as NAME,
-            crate::vk::KHR_SHADER_FLOAT_CONTROLS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_float_controls";
+        pub const SPEC_VERSION: u32 = 4u32;
     }
     #[doc = "VK_KHR_depth_stencil_resolve"]
     pub mod depth_stencil_resolve {
-        pub use {
-            crate::vk::KHR_DEPTH_STENCIL_RESOLVE_NAME as NAME,
-            crate::vk::KHR_DEPTH_STENCIL_RESOLVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_depth_stencil_resolve";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_swapchain_mutable_format"]
     pub mod swapchain_mutable_format {
-        pub use {
-            crate::vk::KHR_SWAPCHAIN_MUTABLE_FORMAT_NAME as NAME,
-            crate::vk::KHR_SWAPCHAIN_MUTABLE_FORMAT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_swapchain_mutable_format";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_timeline_semaphore"]
     pub mod timeline_semaphore {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_TIMELINE_SEMAPHORE_NAME as NAME,
-            crate::vk::KHR_TIMELINE_SEMAPHORE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_timeline_semaphore";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_timeline_semaphore device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17239,6 +17330,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17312,26 +17410,20 @@ pub mod khr {
     }
     #[doc = "VK_KHR_vulkan_memory_model"]
     pub mod vulkan_memory_model {
-        pub use {
-            crate::vk::KHR_VULKAN_MEMORY_MODEL_NAME as NAME,
-            crate::vk::KHR_VULKAN_MEMORY_MODEL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_vulkan_memory_model";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_KHR_shader_terminate_invocation"]
     pub mod shader_terminate_invocation {
-        pub use {
-            crate::vk::KHR_SHADER_TERMINATE_INVOCATION_NAME as NAME,
-            crate::vk::KHR_SHADER_TERMINATE_INVOCATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_terminate_invocation";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_fragment_shading_rate"]
     pub mod fragment_shading_rate {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_FRAGMENT_SHADING_RATE_NAME as NAME,
-            crate::vk::KHR_FRAGMENT_SHADING_RATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_fragment_shading_rate";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_fragment_shading_rate instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -17416,6 +17508,13 @@ pub mod khr {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_KHR_fragment_shading_rate device-level function pointers"]
         pub struct DeviceFn {
@@ -17454,19 +17553,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_constant_data"]
     pub mod shader_constant_data {
-        pub use {
-            crate::vk::KHR_SHADER_CONSTANT_DATA_NAME as NAME,
-            crate::vk::KHR_SHADER_CONSTANT_DATA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_constant_data";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_dynamic_rendering_local_read"]
     pub mod dynamic_rendering_local_read {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DYNAMIC_RENDERING_LOCAL_READ_NAME as NAME,
-            crate::vk::KHR_DYNAMIC_RENDERING_LOCAL_READ_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_dynamic_rendering_local_read";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_dynamic_rendering_local_read device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17488,6 +17583,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17548,47 +17650,35 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_abort"]
     pub mod shader_abort {
-        pub use {
-            crate::vk::KHR_SHADER_ABORT_NAME as NAME,
-            crate::vk::KHR_SHADER_ABORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_abort";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_quad_control"]
     pub mod shader_quad_control {
-        pub use {
-            crate::vk::KHR_SHADER_QUAD_CONTROL_NAME as NAME,
-            crate::vk::KHR_SHADER_QUAD_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_quad_control";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_spirv_1_4"]
     pub mod spirv_1_4 {
-        pub use {
-            crate::vk::KHR_SPIRV_1_4_NAME as NAME,
-            crate::vk::KHR_SPIRV_1_4_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_spirv_1_4";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_surface_protected_capabilities"]
     pub mod surface_protected_capabilities {
-        pub use {
-            crate::vk::KHR_SURFACE_PROTECTED_CAPABILITIES_NAME as NAME,
-            crate::vk::KHR_SURFACE_PROTECTED_CAPABILITIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_surface_protected_capabilities";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_separate_depth_stencil_layouts"]
     pub mod separate_depth_stencil_layouts {
-        pub use {
-            crate::vk::KHR_SEPARATE_DEPTH_STENCIL_LAYOUTS_NAME as NAME,
-            crate::vk::KHR_SEPARATE_DEPTH_STENCIL_LAYOUTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_separate_depth_stencil_layouts";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_present_wait"]
     pub mod present_wait {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PRESENT_WAIT_NAME as NAME,
-            crate::vk::KHR_PRESENT_WAIT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_present_wait";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_present_wait device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17610,6 +17700,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17648,19 +17745,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_uniform_buffer_standard_layout"]
     pub mod uniform_buffer_standard_layout {
-        pub use {
-            crate::vk::KHR_UNIFORM_BUFFER_STANDARD_LAYOUT_NAME as NAME,
-            crate::vk::KHR_UNIFORM_BUFFER_STANDARD_LAYOUT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_uniform_buffer_standard_layout";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_buffer_device_address"]
     pub mod buffer_device_address {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_BUFFER_DEVICE_ADDRESS_NAME as NAME,
-            crate::vk::KHR_BUFFER_DEVICE_ADDRESS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_buffer_device_address";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_buffer_device_address device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17682,6 +17775,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17762,10 +17862,8 @@ pub mod khr {
     pub mod deferred_host_operations {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DEFERRED_HOST_OPERATIONS_NAME as NAME,
-            crate::vk::KHR_DEFERRED_HOST_OPERATIONS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_deferred_host_operations";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_KHR_deferred_host_operations device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17787,6 +17885,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -17907,10 +18012,8 @@ pub mod khr {
     pub mod pipeline_executable_properties {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PIPELINE_EXECUTABLE_PROPERTIES_NAME as NAME,
-            crate::vk::KHR_PIPELINE_EXECUTABLE_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_pipeline_executable_properties";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_pipeline_executable_properties device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -17932,6 +18035,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -18018,10 +18128,8 @@ pub mod khr {
     pub mod map_memory2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAP_MEMORY2_NAME as NAME,
-            crate::vk::KHR_MAP_MEMORY2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_map_memory2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_map_memory2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -18043,6 +18151,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -18096,40 +18211,30 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_integer_dot_product"]
     pub mod shader_integer_dot_product {
-        pub use {
-            crate::vk::KHR_SHADER_INTEGER_DOT_PRODUCT_NAME as NAME,
-            crate::vk::KHR_SHADER_INTEGER_DOT_PRODUCT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_integer_dot_product";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_pipeline_library"]
     pub mod pipeline_library {
-        pub use {
-            crate::vk::KHR_PIPELINE_LIBRARY_NAME as NAME,
-            crate::vk::KHR_PIPELINE_LIBRARY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_pipeline_library";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_non_semantic_info"]
     pub mod shader_non_semantic_info {
-        pub use {
-            crate::vk::KHR_SHADER_NON_SEMANTIC_INFO_NAME as NAME,
-            crate::vk::KHR_SHADER_NON_SEMANTIC_INFO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_non_semantic_info";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_present_id"]
     pub mod present_id {
-        pub use {
-            crate::vk::KHR_PRESENT_ID_NAME as NAME,
-            crate::vk::KHR_PRESENT_ID_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_present_id";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_encode_queue"]
     pub mod video_encode_queue {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_QUEUE_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_QUEUE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_queue";
+        pub const SPEC_VERSION: u32 = 12u32;
         #[doc = "VK_KHR_video_encode_queue instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -18216,6 +18321,13 @@ pub mod khr {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_KHR_video_encode_queue device-level function pointers"]
         pub struct DeviceFn {
@@ -18274,10 +18386,8 @@ pub mod khr {
     pub mod synchronization2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SYNCHRONIZATION2_NAME as NAME,
-            crate::vk::KHR_SYNCHRONIZATION2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_synchronization2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_synchronization2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -18299,6 +18409,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -18431,10 +18548,8 @@ pub mod khr {
     pub mod device_address_commands {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DEVICE_ADDRESS_COMMANDS_NAME as NAME,
-            crate::vk::KHR_DEVICE_ADDRESS_COMMANDS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_device_address_commands";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_device_address_commands device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -18456,6 +18571,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -18912,40 +19034,30 @@ pub mod khr {
     }
     #[doc = "VK_KHR_fragment_shader_barycentric"]
     pub mod fragment_shader_barycentric {
-        pub use {
-            crate::vk::KHR_FRAGMENT_SHADER_BARYCENTRIC_NAME as NAME,
-            crate::vk::KHR_FRAGMENT_SHADER_BARYCENTRIC_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_fragment_shader_barycentric";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_subgroup_uniform_control_flow"]
     pub mod shader_subgroup_uniform_control_flow {
-        pub use {
-            crate::vk::KHR_SHADER_SUBGROUP_UNIFORM_CONTROL_FLOW_NAME as NAME,
-            crate::vk::KHR_SHADER_SUBGROUP_UNIFORM_CONTROL_FLOW_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_subgroup_uniform_control_flow";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_zero_initialize_workgroup_memory"]
     pub mod zero_initialize_workgroup_memory {
-        pub use {
-            crate::vk::KHR_ZERO_INITIALIZE_WORKGROUP_MEMORY_NAME as NAME,
-            crate::vk::KHR_ZERO_INITIALIZE_WORKGROUP_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_zero_initialize_workgroup_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_workgroup_memory_explicit_layout"]
     pub mod workgroup_memory_explicit_layout {
-        pub use {
-            crate::vk::KHR_WORKGROUP_MEMORY_EXPLICIT_LAYOUT_NAME as NAME,
-            crate::vk::KHR_WORKGROUP_MEMORY_EXPLICIT_LAYOUT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_workgroup_memory_explicit_layout";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_copy_commands2"]
     pub mod copy_commands2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_COPY_COMMANDS2_NAME as NAME,
-            crate::vk::KHR_COPY_COMMANDS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_copy_commands2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_copy_commands2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -18967,6 +19079,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19095,19 +19214,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_format_feature_flags2"]
     pub mod format_feature_flags2 {
-        pub use {
-            crate::vk::KHR_FORMAT_FEATURE_FLAGS2_NAME as NAME,
-            crate::vk::KHR_FORMAT_FEATURE_FLAGS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_format_feature_flags2";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_KHR_ray_tracing_maintenance1"]
     pub mod ray_tracing_maintenance1 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_RAY_TRACING_MAINTENANCE1_NAME as NAME,
-            crate::vk::KHR_RAY_TRACING_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_ray_tracing_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_ray_tracing_maintenance1 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19129,6 +19244,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19168,26 +19290,20 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_untyped_pointers"]
     pub mod shader_untyped_pointers {
-        pub use {
-            crate::vk::KHR_SHADER_UNTYPED_POINTERS_NAME as NAME,
-            crate::vk::KHR_SHADER_UNTYPED_POINTERS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_untyped_pointers";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_portability_enumeration"]
     pub mod portability_enumeration {
-        pub use {
-            crate::vk::KHR_PORTABILITY_ENUMERATION_NAME as NAME,
-            crate::vk::KHR_PORTABILITY_ENUMERATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_portability_enumeration";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance4"]
     pub mod maintenance4 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE4_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE4_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance4";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_maintenance4 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19209,6 +19325,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19291,26 +19414,20 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_subgroup_rotate"]
     pub mod shader_subgroup_rotate {
-        pub use {
-            crate::vk::KHR_SHADER_SUBGROUP_ROTATE_NAME as NAME,
-            crate::vk::KHR_SHADER_SUBGROUP_ROTATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_subgroup_rotate";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_KHR_shader_maximal_reconvergence"]
     pub mod shader_maximal_reconvergence {
-        pub use {
-            crate::vk::KHR_SHADER_MAXIMAL_RECONVERGENCE_NAME as NAME,
-            crate::vk::KHR_SHADER_MAXIMAL_RECONVERGENCE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_maximal_reconvergence";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance5"]
     pub mod maintenance5 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE5_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE5_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance5";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_maintenance5 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19332,6 +19449,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19436,19 +19560,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_present_id2"]
     pub mod present_id2 {
-        pub use {
-            crate::vk::KHR_PRESENT_ID2_NAME as NAME,
-            crate::vk::KHR_PRESENT_ID2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_present_id2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_present_wait2"]
     pub mod present_wait2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PRESENT_WAIT2_NAME as NAME,
-            crate::vk::KHR_PRESENT_WAIT2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_present_wait2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_present_wait2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19470,6 +19590,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19510,19 +19637,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_ray_tracing_position_fetch"]
     pub mod ray_tracing_position_fetch {
-        pub use {
-            crate::vk::KHR_RAY_TRACING_POSITION_FETCH_NAME as NAME,
-            crate::vk::KHR_RAY_TRACING_POSITION_FETCH_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_ray_tracing_position_fetch";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_pipeline_binary"]
     pub mod pipeline_binary {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_PIPELINE_BINARY_NAME as NAME,
-            crate::vk::KHR_PIPELINE_BINARY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_pipeline_binary";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_pipeline_binary device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19544,6 +19667,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19664,19 +19794,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_surface_maintenance1"]
     pub mod surface_maintenance1 {
-        pub use {
-            crate::vk::KHR_SURFACE_MAINTENANCE1_NAME as NAME,
-            crate::vk::KHR_SURFACE_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_surface_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_swapchain_maintenance1"]
     pub mod swapchain_maintenance1 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_SWAPCHAIN_MAINTENANCE1_NAME as NAME,
-            crate::vk::KHR_SWAPCHAIN_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_swapchain_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_swapchain_maintenance1 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19698,6 +19824,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19737,19 +19870,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_internally_synchronized_queues"]
     pub mod internally_synchronized_queues {
-        pub use {
-            crate::vk::KHR_INTERNALLY_SYNCHRONIZED_QUEUES_NAME as NAME,
-            crate::vk::KHR_INTERNALLY_SYNCHRONIZED_QUEUES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_internally_synchronized_queues";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_cooperative_matrix"]
     pub mod cooperative_matrix {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_COOPERATIVE_MATRIX_NAME as NAME,
-            crate::vk::KHR_COOPERATIVE_MATRIX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_cooperative_matrix";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_KHR_cooperative_matrix instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -19812,82 +19941,60 @@ pub mod khr {
     }
     #[doc = "VK_KHR_compute_shader_derivatives"]
     pub mod compute_shader_derivatives {
-        pub use {
-            crate::vk::KHR_COMPUTE_SHADER_DERIVATIVES_NAME as NAME,
-            crate::vk::KHR_COMPUTE_SHADER_DERIVATIVES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_compute_shader_derivatives";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_decode_av1"]
     pub mod video_decode_av1 {
-        pub use {
-            crate::vk::KHR_VIDEO_DECODE_AV1_NAME as NAME,
-            crate::vk::KHR_VIDEO_DECODE_AV1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_decode_av1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_encode_av1"]
     pub mod video_encode_av1 {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_AV1_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_AV1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_av1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_decode_vp9"]
     pub mod video_decode_vp9 {
-        pub use {
-            crate::vk::KHR_VIDEO_DECODE_VP9_NAME as NAME,
-            crate::vk::KHR_VIDEO_DECODE_VP9_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_decode_vp9";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_maintenance1"]
     pub mod video_maintenance1 {
-        pub use {
-            crate::vk::KHR_VIDEO_MAINTENANCE1_NAME as NAME,
-            crate::vk::KHR_VIDEO_MAINTENANCE1_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_maintenance1";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_vertex_attribute_divisor"]
     pub mod vertex_attribute_divisor {
-        pub use {
-            crate::vk::KHR_VERTEX_ATTRIBUTE_DIVISOR_NAME as NAME,
-            crate::vk::KHR_VERTEX_ATTRIBUTE_DIVISOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_vertex_attribute_divisor";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_load_store_op_none"]
     pub mod load_store_op_none {
-        pub use {
-            crate::vk::KHR_LOAD_STORE_OP_NONE_NAME as NAME,
-            crate::vk::KHR_LOAD_STORE_OP_NONE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_load_store_op_none";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_unified_image_layouts"]
     pub mod unified_image_layouts {
-        pub use {
-            crate::vk::KHR_UNIFIED_IMAGE_LAYOUTS_NAME as NAME,
-            crate::vk::KHR_UNIFIED_IMAGE_LAYOUTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_unified_image_layouts";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_float_controls2"]
     pub mod shader_float_controls2 {
-        pub use {
-            crate::vk::KHR_SHADER_FLOAT_CONTROLS2_NAME as NAME,
-            crate::vk::KHR_SHADER_FLOAT_CONTROLS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_float_controls2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_index_type_uint8"]
     pub mod index_type_uint8 {
-        pub use {
-            crate::vk::KHR_INDEX_TYPE_UINT8_NAME as NAME,
-            crate::vk::KHR_INDEX_TYPE_UINT8_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_index_type_uint8";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_line_rasterization"]
     pub mod line_rasterization {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_LINE_RASTERIZATION_NAME as NAME,
-            crate::vk::KHR_LINE_RASTERIZATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_line_rasterization";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_line_rasterization device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -19909,6 +20016,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -19951,10 +20065,8 @@ pub mod khr {
     pub mod calibrated_timestamps {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_CALIBRATED_TIMESTAMPS_NAME as NAME,
-            crate::vk::KHR_CALIBRATED_TIMESTAMPS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_calibrated_timestamps";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_calibrated_timestamps instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -20037,6 +20149,13 @@ pub mod khr {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_KHR_calibrated_timestamps device-level function pointers"]
         pub struct DeviceFn {
@@ -20077,19 +20196,15 @@ pub mod khr {
     }
     #[doc = "VK_KHR_shader_expect_assume"]
     pub mod shader_expect_assume {
-        pub use {
-            crate::vk::KHR_SHADER_EXPECT_ASSUME_NAME as NAME,
-            crate::vk::KHR_SHADER_EXPECT_ASSUME_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_expect_assume";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance6"]
     pub mod maintenance6 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE6_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE6_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance6";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_maintenance6 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -20111,6 +20226,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -20252,10 +20374,8 @@ pub mod khr {
     pub mod copy_memory_indirect {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_COPY_MEMORY_INDIRECT_NAME as NAME,
-            crate::vk::KHR_COPY_MEMORY_INDIRECT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_copy_memory_indirect";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_copy_memory_indirect device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -20277,6 +20397,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -20335,40 +20462,30 @@ pub mod khr {
     }
     #[doc = "VK_KHR_video_encode_intra_refresh"]
     pub mod video_encode_intra_refresh {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_INTRA_REFRESH_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_INTRA_REFRESH_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_intra_refresh";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_encode_quantization_map"]
     pub mod video_encode_quantization_map {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_QUANTIZATION_MAP_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_QUANTIZATION_MAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_quantization_map";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_KHR_shader_relaxed_extended_instruction"]
     pub mod shader_relaxed_extended_instruction {
-        pub use {
-            crate::vk::KHR_SHADER_RELAXED_EXTENDED_INSTRUCTION_NAME as NAME,
-            crate::vk::KHR_SHADER_RELAXED_EXTENDED_INSTRUCTION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_relaxed_extended_instruction";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance7"]
     pub mod maintenance7 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE7_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE7_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance7";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_device_fault"]
     pub mod device_fault {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_DEVICE_FAULT_NAME as NAME,
-            crate::vk::KHR_DEVICE_FAULT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_device_fault";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_device_fault device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -20390,6 +20507,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -20450,75 +20574,55 @@ pub mod khr {
     }
     #[doc = "VK_KHR_maintenance8"]
     pub mod maintenance8 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE8_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE8_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance8";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_shader_fma"]
     pub mod shader_fma {
-        pub use {
-            crate::vk::KHR_SHADER_FMA_NAME as NAME,
-            crate::vk::KHR_SHADER_FMA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_shader_fma";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance9"]
     pub mod maintenance9 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE9_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE9_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance9";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_maintenance2"]
     pub mod video_maintenance2 {
-        pub use {
-            crate::vk::KHR_VIDEO_MAINTENANCE2_NAME as NAME,
-            crate::vk::KHR_VIDEO_MAINTENANCE2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_maintenance2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_video_encode_feedback2"]
     pub mod video_encode_feedback2 {
-        pub use {
-            crate::vk::KHR_VIDEO_ENCODE_FEEDBACK2_NAME as NAME,
-            crate::vk::KHR_VIDEO_ENCODE_FEEDBACK2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_video_encode_feedback2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_depth_clamp_zero_one"]
     pub mod depth_clamp_zero_one {
-        pub use {
-            crate::vk::KHR_DEPTH_CLAMP_ZERO_ONE_NAME as NAME,
-            crate::vk::KHR_DEPTH_CLAMP_ZERO_ONE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_depth_clamp_zero_one";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_robustness2"]
     pub mod robustness2 {
-        pub use {
-            crate::vk::KHR_ROBUSTNESS2_NAME as NAME,
-            crate::vk::KHR_ROBUSTNESS2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_robustness2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_present_mode_fifo_latest_ready"]
     pub mod present_mode_fifo_latest_ready {
-        pub use {
-            crate::vk::KHR_PRESENT_MODE_FIFO_LATEST_READY_NAME as NAME,
-            crate::vk::KHR_PRESENT_MODE_FIFO_LATEST_READY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_present_mode_fifo_latest_ready";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_opacity_micromap"]
     pub mod opacity_micromap {
-        pub use {
-            crate::vk::KHR_OPACITY_MICROMAP_NAME as NAME,
-            crate::vk::KHR_OPACITY_MICROMAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_opacity_micromap";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance10"]
     pub mod maintenance10 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::KHR_MAINTENANCE10_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE10_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance10";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_KHR_maintenance10 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -20540,6 +20644,13 @@ pub mod khr {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -20579,81 +20690,71 @@ pub mod khr {
     }
     #[doc = "VK_KHR_pipeline_library_group_handles"]
     pub mod pipeline_library_group_handles {
-        pub use {
-            crate::vk::KHR_PIPELINE_LIBRARY_GROUP_HANDLES_NAME as NAME,
-            crate::vk::KHR_PIPELINE_LIBRARY_GROUP_HANDLES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_pipeline_library_group_handles";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance11"]
     pub mod maintenance11 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE11_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE11_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance11";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_extended_flags"]
     pub mod extended_flags {
-        pub use {
-            crate::vk::KHR_EXTENDED_FLAGS_NAME as NAME,
-            crate::vk::KHR_EXTENDED_FLAGS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_extended_flags";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_KHR_maintenance12"]
     pub mod maintenance12 {
-        pub use {
-            crate::vk::KHR_MAINTENANCE12_NAME as NAME,
-            crate::vk::KHR_MAINTENANCE12_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_KHR_maintenance12";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged LUNARG"]
 pub mod lunarg {
     #[doc = "VK_LUNARG_direct_driver_loading"]
     pub mod direct_driver_loading {
-        pub use {
-            crate::vk::LUNARG_DIRECT_DRIVER_LOADING_NAME as NAME,
-            crate::vk::LUNARG_DIRECT_DRIVER_LOADING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_LUNARG_direct_driver_loading";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged MESA"]
 pub mod mesa {
     #[doc = "VK_MESA_image_alignment_control"]
     pub mod image_alignment_control {
-        pub use {
-            crate::vk::MESA_IMAGE_ALIGNMENT_CONTROL_NAME as NAME,
-            crate::vk::MESA_IMAGE_ALIGNMENT_CONTROL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_MESA_image_alignment_control";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged MSFT"]
 pub mod msft {
     #[doc = "VK_MSFT_layered_driver"]
     pub mod layered_driver {
-        pub use {
-            crate::vk::MSFT_LAYERED_DRIVER_NAME as NAME,
-            crate::vk::MSFT_LAYERED_DRIVER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_MSFT_layered_driver";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged MVK"]
 pub mod mvk {
     #[doc = "VK_MVK_ios_surface"]
-    #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_metal_surface"]
     pub mod ios_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::MVK_IOS_SURFACE_NAME as NAME,
-            crate::vk::MVK_IOS_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+        pub const NAME: &::core::ffi::CStr = c"VK_MVK_ios_surface";
+        #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_MVK_ios_surface instance-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_EXT_metal_surface"]
         #[derive(Clone)]
         pub struct Instance {
             pub(crate) fp: InstanceFn,
             pub(crate) handle: crate::vk::Instance,
         }
         impl Instance {
+            #[deprecated = "Deprecated by VK_EXT_metal_surface"]
             pub fn load(entry: &crate::Entry, instance: &crate::Instance) -> Self {
                 let handle = instance.handle;
                 let fp = InstanceFn::load(|name| unsafe {
@@ -20708,21 +20809,25 @@ pub mod mvk {
         }
     }
     #[doc = "VK_MVK_macos_surface"]
-    #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_metal_surface"]
     pub mod macos_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::MVK_MACOS_SURFACE_NAME as NAME,
-            crate::vk::MVK_MACOS_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+        pub const NAME: &::core::ffi::CStr = c"VK_MVK_macos_surface";
+        #[deprecated = "Deprecated by VK_EXT_metal_surface"]
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_MVK_macos_surface instance-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_EXT_metal_surface"]
         #[derive(Clone)]
         pub struct Instance {
             pub(crate) fp: InstanceFn,
             pub(crate) handle: crate::vk::Instance,
         }
         impl Instance {
+            #[deprecated = "Deprecated by VK_EXT_metal_surface"]
             pub fn load(entry: &crate::Entry, instance: &crate::Instance) -> Self {
                 let handle = instance.handle;
                 let fp = InstanceFn::load(|name| unsafe {
@@ -20783,10 +20888,8 @@ pub mod nn {
     pub mod vi_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NN_VI_SURFACE_NAME as NAME,
-            crate::vk::NN_VI_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NN_vi_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NN_vi_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -20848,44 +20951,48 @@ pub mod nn {
 #[doc = "Extensions tagged NV"]
 pub mod nv {
     #[doc = "VK_NV_glsl_shader"]
-    #[deprecated = "Deprecated by "]
+    #[doc = ""]
+    #[doc = "Deprecated by "]
     pub mod glsl_shader {
-        pub use {
-            crate::vk::NV_GLSL_SHADER_NAME as NAME,
-            crate::vk::NV_GLSL_SHADER_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by "]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_glsl_shader";
+        #[deprecated = "Deprecated by "]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_dedicated_allocation"]
-    #[deprecated = "Deprecated by VK_KHR_dedicated_allocation"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_dedicated_allocation"]
     pub mod dedicated_allocation {
-        pub use {
-            crate::vk::NV_DEDICATED_ALLOCATION_NAME as NAME,
-            crate::vk::NV_DEDICATED_ALLOCATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_dedicated_allocation"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_dedicated_allocation";
+        #[deprecated = "Deprecated by VK_KHR_dedicated_allocation"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_corner_sampled_image"]
     pub mod corner_sampled_image {
-        pub use {
-            crate::vk::NV_CORNER_SAMPLED_IMAGE_NAME as NAME,
-            crate::vk::NV_CORNER_SAMPLED_IMAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_corner_sampled_image";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_external_memory_capabilities"]
-    #[deprecated = "Deprecated by VK_KHR_external_memory_capabilities"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_external_memory_capabilities"]
     pub mod external_memory_capabilities {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_EXTERNAL_MEMORY_CAPABILITIES_NAME as NAME,
-            crate::vk::NV_EXTERNAL_MEMORY_CAPABILITIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_external_memory_capabilities"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_external_memory_capabilities";
+        #[deprecated = "Deprecated by VK_KHR_external_memory_capabilities"]
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_external_memory_capabilities instance-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_KHR_external_memory_capabilities"]
         #[derive(Clone)]
         pub struct Instance {
             pub(crate) fp: InstanceFn,
             pub(crate) handle: crate::vk::Instance,
         }
         impl Instance {
+            #[deprecated = "Deprecated by VK_KHR_external_memory_capabilities"]
             pub fn load(entry: &crate::Entry, instance: &crate::Instance) -> Self {
                 let handle = instance.handle;
                 let fp = InstanceFn::load(|name| unsafe {
@@ -20945,29 +21052,34 @@ pub mod nv {
         }
     }
     #[doc = "VK_NV_external_memory"]
-    #[deprecated = "Deprecated by VK_KHR_external_memory"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_external_memory"]
     pub mod external_memory {
-        pub use {
-            crate::vk::NV_EXTERNAL_MEMORY_NAME as NAME,
-            crate::vk::NV_EXTERNAL_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_external_memory"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_external_memory";
+        #[deprecated = "Deprecated by VK_KHR_external_memory"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_external_memory_win32"]
-    #[deprecated = "Deprecated by VK_KHR_external_memory_win32"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_external_memory_win32"]
     pub mod external_memory_win32 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_EXTERNAL_MEMORY_WIN32_NAME as NAME,
-            crate::vk::NV_EXTERNAL_MEMORY_WIN32_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_external_memory_win32"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_external_memory_win32";
+        #[deprecated = "Deprecated by VK_KHR_external_memory_win32"]
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_external_memory_win32 device-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_KHR_external_memory_win32"]
         #[derive(Clone)]
         pub struct Device {
             pub(crate) fp: DeviceFn,
             pub(crate) handle: crate::vk::Device,
         }
         impl Device {
+            #[deprecated = "Deprecated by VK_KHR_external_memory_win32"]
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
@@ -20982,6 +21094,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21023,19 +21142,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_win32_keyed_mutex"]
     pub mod win32_keyed_mutex {
-        pub use {
-            crate::vk::NV_WIN32_KEYED_MUTEX_NAME as NAME,
-            crate::vk::NV_WIN32_KEYED_MUTEX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_win32_keyed_mutex";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_clip_space_w_scaling"]
     pub mod clip_space_w_scaling {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_CLIP_SPACE_W_SCALING_NAME as NAME,
-            crate::vk::NV_CLIP_SPACE_W_SCALING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_clip_space_w_scaling";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_clip_space_w_scaling device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -21057,6 +21172,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21098,68 +21220,50 @@ pub mod nv {
     }
     #[doc = "VK_NV_sample_mask_override_coverage"]
     pub mod sample_mask_override_coverage {
-        pub use {
-            crate::vk::NV_SAMPLE_MASK_OVERRIDE_COVERAGE_NAME as NAME,
-            crate::vk::NV_SAMPLE_MASK_OVERRIDE_COVERAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_sample_mask_override_coverage";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_geometry_shader_passthrough"]
     pub mod geometry_shader_passthrough {
-        pub use {
-            crate::vk::NV_GEOMETRY_SHADER_PASSTHROUGH_NAME as NAME,
-            crate::vk::NV_GEOMETRY_SHADER_PASSTHROUGH_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_geometry_shader_passthrough";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_viewport_array2"]
     pub mod viewport_array2 {
-        pub use {
-            crate::vk::NV_VIEWPORT_ARRAY2_NAME as NAME,
-            crate::vk::NV_VIEWPORT_ARRAY2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_viewport_array2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_viewport_swizzle"]
     pub mod viewport_swizzle {
-        pub use {
-            crate::vk::NV_VIEWPORT_SWIZZLE_NAME as NAME,
-            crate::vk::NV_VIEWPORT_SWIZZLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_viewport_swizzle";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_fragment_coverage_to_color"]
     pub mod fragment_coverage_to_color {
-        pub use {
-            crate::vk::NV_FRAGMENT_COVERAGE_TO_COLOR_NAME as NAME,
-            crate::vk::NV_FRAGMENT_COVERAGE_TO_COLOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_fragment_coverage_to_color";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_framebuffer_mixed_samples"]
     pub mod framebuffer_mixed_samples {
-        pub use {
-            crate::vk::NV_FRAMEBUFFER_MIXED_SAMPLES_NAME as NAME,
-            crate::vk::NV_FRAMEBUFFER_MIXED_SAMPLES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_framebuffer_mixed_samples";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_fill_rectangle"]
     pub mod fill_rectangle {
-        pub use {
-            crate::vk::NV_FILL_RECTANGLE_NAME as NAME,
-            crate::vk::NV_FILL_RECTANGLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_fill_rectangle";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_shader_sm_builtins"]
     pub mod shader_sm_builtins {
-        pub use {
-            crate::vk::NV_SHADER_SM_BUILTINS_NAME as NAME,
-            crate::vk::NV_SHADER_SM_BUILTINS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_shader_sm_builtins";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_shading_rate_image"]
     pub mod shading_rate_image {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_SHADING_RATE_IMAGE_NAME as NAME,
-            crate::vk::NV_SHADING_RATE_IMAGE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_shading_rate_image";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_NV_shading_rate_image device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -21181,6 +21285,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21262,21 +21373,25 @@ pub mod nv {
         }
     }
     #[doc = "VK_NV_ray_tracing"]
-    #[deprecated = "Deprecated by VK_KHR_ray_tracing_pipeline"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_KHR_ray_tracing_pipeline"]
     pub mod ray_tracing {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_RAY_TRACING_NAME as NAME,
-            crate::vk::NV_RAY_TRACING_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_KHR_ray_tracing_pipeline"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ray_tracing";
+        #[deprecated = "Deprecated by VK_KHR_ray_tracing_pipeline"]
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_NV_ray_tracing device-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_KHR_ray_tracing_pipeline"]
         #[derive(Clone)]
         pub struct Device {
             pub(crate) fp: DeviceFn,
             pub(crate) handle: crate::vk::Device,
         }
         impl Device {
+            #[deprecated = "Deprecated by VK_KHR_ray_tracing_pipeline"]
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
@@ -21291,6 +21406,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21577,33 +21699,25 @@ pub mod nv {
     }
     #[doc = "VK_NV_representative_fragment_test"]
     pub mod representative_fragment_test {
-        pub use {
-            crate::vk::NV_REPRESENTATIVE_FRAGMENT_TEST_NAME as NAME,
-            crate::vk::NV_REPRESENTATIVE_FRAGMENT_TEST_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_representative_fragment_test";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_shader_subgroup_partitioned"]
     pub mod shader_subgroup_partitioned {
-        pub use {
-            crate::vk::NV_SHADER_SUBGROUP_PARTITIONED_NAME as NAME,
-            crate::vk::NV_SHADER_SUBGROUP_PARTITIONED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_shader_subgroup_partitioned";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_compute_shader_derivatives"]
     pub mod compute_shader_derivatives {
-        pub use {
-            crate::vk::NV_COMPUTE_SHADER_DERIVATIVES_NAME as NAME,
-            crate::vk::NV_COMPUTE_SHADER_DERIVATIVES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_compute_shader_derivatives";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_mesh_shader"]
     pub mod mesh_shader {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_MESH_SHADER_NAME as NAME,
-            crate::vk::NV_MESH_SHADER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_mesh_shader";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_mesh_shader device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -21625,6 +21739,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21711,26 +21832,20 @@ pub mod nv {
     }
     #[doc = "VK_NV_fragment_shader_barycentric"]
     pub mod fragment_shader_barycentric {
-        pub use {
-            crate::vk::NV_FRAGMENT_SHADER_BARYCENTRIC_NAME as NAME,
-            crate::vk::NV_FRAGMENT_SHADER_BARYCENTRIC_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_fragment_shader_barycentric";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_shader_image_footprint"]
     pub mod shader_image_footprint {
-        pub use {
-            crate::vk::NV_SHADER_IMAGE_FOOTPRINT_NAME as NAME,
-            crate::vk::NV_SHADER_IMAGE_FOOTPRINT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_shader_image_footprint";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_scissor_exclusive"]
     pub mod scissor_exclusive {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_SCISSOR_EXCLUSIVE_NAME as NAME,
-            crate::vk::NV_SCISSOR_EXCLUSIVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_scissor_exclusive";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NV_scissor_exclusive device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -21752,6 +21867,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21816,10 +21938,8 @@ pub mod nv {
     pub mod device_diagnostic_checkpoints {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_DEVICE_DIAGNOSTIC_CHECKPOINTS_NAME as NAME,
-            crate::vk::NV_DEVICE_DIAGNOSTIC_CHECKPOINTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_device_diagnostic_checkpoints";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NV_device_diagnostic_checkpoints device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -21841,6 +21961,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -21920,19 +22047,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_dedicated_allocation_image_aliasing"]
     pub mod dedicated_allocation_image_aliasing {
-        pub use {
-            crate::vk::NV_DEDICATED_ALLOCATION_IMAGE_ALIASING_NAME as NAME,
-            crate::vk::NV_DEDICATED_ALLOCATION_IMAGE_ALIASING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_dedicated_allocation_image_aliasing";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_cooperative_matrix"]
     pub mod cooperative_matrix {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COOPERATIVE_MATRIX_NAME as NAME,
-            crate::vk::NV_COOPERATIVE_MATRIX_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cooperative_matrix";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_cooperative_matrix instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -21997,10 +22120,8 @@ pub mod nv {
     pub mod coverage_reduction_mode {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COVERAGE_REDUCTION_MODE_NAME as NAME,
-            crate::vk::NV_COVERAGE_REDUCTION_MODE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_coverage_reduction_mode";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_coverage_reduction_mode instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -22063,10 +22184,8 @@ pub mod nv {
     pub mod device_generated_commands {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_DEVICE_GENERATED_COMMANDS_NAME as NAME,
-            crate::vk::NV_DEVICE_GENERATED_COMMANDS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_device_generated_commands";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_NV_device_generated_commands device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22088,6 +22207,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22230,34 +22356,26 @@ pub mod nv {
     }
     #[doc = "VK_NV_inherited_viewport_scissor"]
     pub mod inherited_viewport_scissor {
-        pub use {
-            crate::vk::NV_INHERITED_VIEWPORT_SCISSOR_NAME as NAME,
-            crate::vk::NV_INHERITED_VIEWPORT_SCISSOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_inherited_viewport_scissor";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_present_barrier"]
     pub mod present_barrier {
-        pub use {
-            crate::vk::NV_PRESENT_BARRIER_NAME as NAME,
-            crate::vk::NV_PRESENT_BARRIER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_present_barrier";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_device_diagnostics_config"]
     pub mod device_diagnostics_config {
-        pub use {
-            crate::vk::NV_DEVICE_DIAGNOSTICS_CONFIG_NAME as NAME,
-            crate::vk::NV_DEVICE_DIAGNOSTICS_CONFIG_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_device_diagnostics_config";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_cuda_kernel_launch"]
     #[cfg(feature = "provisional")]
     pub mod cuda_kernel_launch {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_CUDA_KERNEL_LAUNCH_NAME as NAME,
-            crate::vk::NV_CUDA_KERNEL_LAUNCH_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cuda_kernel_launch";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NV_cuda_kernel_launch device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22279,6 +22397,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22420,20 +22545,25 @@ pub mod nv {
         }
     }
     #[doc = "VK_NV_low_latency"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_NV_low_latency2"]
     pub mod low_latency {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_LOW_LATENCY_NAME as NAME,
-            crate::vk::NV_LOW_LATENCY_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_NV_low_latency2"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_low_latency";
+        #[deprecated = "Deprecated by VK_NV_low_latency2"]
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NV_low_latency device-level functions"]
+        #[doc = ""]
+        #[doc = "Deprecated by VK_NV_low_latency2"]
         #[derive(Clone)]
         pub struct Device {
             pub(crate) fp: DeviceFn,
             pub(crate) handle: crate::vk::Device,
         }
         impl Device {
+            #[deprecated = "Deprecated by VK_NV_low_latency2"]
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
@@ -22448,6 +22578,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22481,8 +22618,7 @@ pub mod nv {
                                 stringify!(set_latency_sleep_mode_legacy_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetLatencySleepModeLegacyNV\0");
+                        let cname = c"vkSetLatencySleepModeLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             set_latency_sleep_mode_legacy_nv
@@ -22501,8 +22637,7 @@ pub mod nv {
                                 stringify!(latency_sleep_legacy_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkLatencySleepLegacyNV\0");
+                        let cname = c"vkLatencySleepLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             latency_sleep_legacy_nv
@@ -22521,8 +22656,7 @@ pub mod nv {
                                 stringify!(set_latency_marker_legacy_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkSetLatencyMarkerLegacyNV\0");
+                        let cname = c"vkSetLatencyMarkerLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             set_latency_marker_legacy_nv
@@ -22540,8 +22674,7 @@ pub mod nv {
                                 stringify!(get_latency_timings_legacy_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetLatencyTimingsLegacyNV\0");
+                        let cname = c"vkGetLatencyTimingsLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_latency_timings_legacy_nv
@@ -22559,9 +22692,7 @@ pub mod nv {
                                 stringify!(queue_notify_out_of_band_legacy_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkQueueNotifyOutOfBandLegacyNV\0",
-                        );
+                        let cname = c"vkQueueNotifyOutOfBandLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             queue_notify_out_of_band_legacy_nv
@@ -22579,8 +22710,7 @@ pub mod nv {
                                 stringify!(get_sleep_status_legacy_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetSleepStatusLegacyNV\0");
+                        let cname = c"vkGetSleepStatusLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_sleep_status_legacy_nv
@@ -22597,9 +22727,7 @@ pub mod nv {
                                 stringify!(shutdown_latency_device_legacy_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkShutdownLatencyDeviceLegacyNV\0",
-                        );
+                        let cname = c"vkShutdownLatencyDeviceLegacyNV";
                         let val = _f(cname);
                         if val.is_null() {
                             shutdown_latency_device_legacy_nv
@@ -22615,10 +22743,8 @@ pub mod nv {
     pub mod fragment_shading_rate_enums {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_FRAGMENT_SHADING_RATE_ENUMS_NAME as NAME,
-            crate::vk::NV_FRAGMENT_SHADING_RATE_ENUMS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_fragment_shading_rate_enums";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_fragment_shading_rate_enums device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22640,6 +22766,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22680,19 +22813,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_ray_tracing_motion_blur"]
     pub mod ray_tracing_motion_blur {
-        pub use {
-            crate::vk::NV_RAY_TRACING_MOTION_BLUR_NAME as NAME,
-            crate::vk::NV_RAY_TRACING_MOTION_BLUR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ray_tracing_motion_blur";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_acquire_winrt_display"]
     pub mod acquire_winrt_display {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_ACQUIRE_WINRT_DISPLAY_NAME as NAME,
-            crate::vk::NV_ACQUIRE_WINRT_DISPLAY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_acquire_winrt_display";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_acquire_winrt_display instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -22772,10 +22901,8 @@ pub mod nv {
     pub mod external_memory_rdma {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_EXTERNAL_MEMORY_RDMA_NAME as NAME,
-            crate::vk::NV_EXTERNAL_MEMORY_RDMA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_external_memory_rdma";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_external_memory_rdma device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22797,6 +22924,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22838,22 +22972,21 @@ pub mod nv {
         }
     }
     #[doc = "VK_NV_displacement_micromap"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_NV_cluster_acceleration_structure"]
     #[cfg(feature = "provisional")]
-    #[deprecated = "Deprecated by VK_NV_cluster_acceleration_structure"]
     pub mod displacement_micromap {
-        pub use {
-            crate::vk::NV_DISPLACEMENT_MICROMAP_NAME as NAME,
-            crate::vk::NV_DISPLACEMENT_MICROMAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_NV_cluster_acceleration_structure"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_displacement_micromap";
+        #[deprecated = "Deprecated by VK_NV_cluster_acceleration_structure"]
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_NV_copy_memory_indirect"]
     pub mod copy_memory_indirect {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COPY_MEMORY_INDIRECT_NAME as NAME,
-            crate::vk::NV_COPY_MEMORY_INDIRECT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_copy_memory_indirect";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_copy_memory_indirect device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22875,6 +23008,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -22942,10 +23082,8 @@ pub mod nv {
     pub mod memory_decompression {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_MEMORY_DECOMPRESSION_NAME as NAME,
-            crate::vk::NV_MEMORY_DECOMPRESSION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_memory_decompression";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_memory_decompression device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -22967,6 +23105,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -23030,10 +23175,8 @@ pub mod nv {
     pub mod device_generated_commands_compute {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_DEVICE_GENERATED_COMMANDS_COMPUTE_NAME as NAME,
-            crate::vk::NV_DEVICE_GENERATED_COMMANDS_COMPUTE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_device_generated_commands_compute";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NV_device_generated_commands_compute device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -23055,6 +23198,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -23135,26 +23285,20 @@ pub mod nv {
     }
     #[doc = "VK_NV_ray_tracing_linear_swept_spheres"]
     pub mod ray_tracing_linear_swept_spheres {
-        pub use {
-            crate::vk::NV_RAY_TRACING_LINEAR_SWEPT_SPHERES_NAME as NAME,
-            crate::vk::NV_RAY_TRACING_LINEAR_SWEPT_SPHERES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ray_tracing_linear_swept_spheres";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_linear_color_attachment"]
     pub mod linear_color_attachment {
-        pub use {
-            crate::vk::NV_LINEAR_COLOR_ATTACHMENT_NAME as NAME,
-            crate::vk::NV_LINEAR_COLOR_ATTACHMENT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_linear_color_attachment";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_application_driver_state"]
     pub mod application_driver_state {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_APPLICATION_DRIVER_STATE_NAME as NAME,
-            crate::vk::NV_APPLICATION_DRIVER_STATE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_application_driver_state";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_application_driver_state instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -23203,9 +23347,7 @@ pub mod nv {
                                 stringify!(get_application_driver_state_data_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetApplicationDriverStateDataNV\0",
-                        );
+                        let cname = c"vkGetApplicationDriverStateDataNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_application_driver_state_data_nv
@@ -23223,9 +23365,7 @@ pub mod nv {
                                 stringify!(restore_application_driver_state_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkRestoreApplicationDriverStateNV\0",
-                        );
+                        let cname = c"vkRestoreApplicationDriverStateNV";
                         let val = _f(cname);
                         if val.is_null() {
                             restore_application_driver_state_nv
@@ -23241,10 +23381,8 @@ pub mod nv {
     pub mod optical_flow {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_OPTICAL_FLOW_NAME as NAME,
-            crate::vk::NV_OPTICAL_FLOW_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_optical_flow";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_optical_flow instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -23328,6 +23466,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -23431,19 +23576,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_ray_tracing_invocation_reorder"]
     pub mod ray_tracing_invocation_reorder {
-        pub use {
-            crate::vk::NV_RAY_TRACING_INVOCATION_REORDER_NAME as NAME,
-            crate::vk::NV_RAY_TRACING_INVOCATION_REORDER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ray_tracing_invocation_reorder";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_cooperative_vector"]
     pub mod cooperative_vector {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COOPERATIVE_VECTOR_NAME as NAME,
-            crate::vk::NV_COOPERATIVE_VECTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cooperative_vector";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_NV_cooperative_vector instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -23526,6 +23667,13 @@ pub mod nv {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_NV_cooperative_vector device-level function pointers"]
         pub struct DeviceFn {
@@ -23584,19 +23732,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_extended_sparse_address_space"]
     pub mod extended_sparse_address_space {
-        pub use {
-            crate::vk::NV_EXTENDED_SPARSE_ADDRESS_SPACE_NAME as NAME,
-            crate::vk::NV_EXTENDED_SPARSE_ADDRESS_SPACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_extended_sparse_address_space";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_low_latency2"]
     pub mod low_latency2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_LOW_LATENCY2_NAME as NAME,
-            crate::vk::NV_LOW_LATENCY2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_low_latency2";
+        pub const SPEC_VERSION: u32 = 3u32;
         #[doc = "VK_NV_low_latency2 device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -23618,6 +23762,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -23733,42 +23884,35 @@ pub mod nv {
         }
     }
     #[doc = "VK_NV_per_stage_descriptor_set"]
-    #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+    #[doc = ""]
+    #[doc = "Deprecated by VK_EXT_descriptor_heap"]
     pub mod per_stage_descriptor_set {
-        pub use {
-            crate::vk::NV_PER_STAGE_DESCRIPTOR_SET_NAME as NAME,
-            crate::vk::NV_PER_STAGE_DESCRIPTOR_SET_SPEC_VERSION as SPEC_VERSION,
-        };
+        #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_per_stage_descriptor_set";
+        #[deprecated = "Deprecated by VK_EXT_descriptor_heap"]
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_descriptor_pool_overallocation"]
     pub mod descriptor_pool_overallocation {
-        pub use {
-            crate::vk::NV_DESCRIPTOR_POOL_OVERALLOCATION_NAME as NAME,
-            crate::vk::NV_DESCRIPTOR_POOL_OVERALLOCATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_descriptor_pool_overallocation";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_display_stereo"]
     pub mod display_stereo {
-        pub use {
-            crate::vk::NV_DISPLAY_STEREO_NAME as NAME,
-            crate::vk::NV_DISPLAY_STEREO_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_display_stereo";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_raw_access_chains"]
     pub mod raw_access_chains {
-        pub use {
-            crate::vk::NV_RAW_ACCESS_CHAINS_NAME as NAME,
-            crate::vk::NV_RAW_ACCESS_CHAINS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_raw_access_chains";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_external_compute_queue"]
     pub mod external_compute_queue {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_EXTERNAL_COMPUTE_QUEUE_NAME as NAME,
-            crate::vk::NV_EXTERNAL_COMPUTE_QUEUE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_external_compute_queue";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_external_compute_queue instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -23850,6 +23994,13 @@ pub mod nv {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_NV_external_compute_queue device-level function pointers"]
         pub struct DeviceFn {
@@ -23909,33 +24060,25 @@ pub mod nv {
     }
     #[doc = "VK_NV_command_buffer_inheritance"]
     pub mod command_buffer_inheritance {
-        pub use {
-            crate::vk::NV_COMMAND_BUFFER_INHERITANCE_NAME as NAME,
-            crate::vk::NV_COMMAND_BUFFER_INHERITANCE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_command_buffer_inheritance";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_shader_atomic_float16_vector"]
     pub mod shader_atomic_float16_vector {
-        pub use {
-            crate::vk::NV_SHADER_ATOMIC_FLOAT16_VECTOR_NAME as NAME,
-            crate::vk::NV_SHADER_ATOMIC_FLOAT16_VECTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_shader_atomic_float16_vector";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_ray_tracing_validation"]
     pub mod ray_tracing_validation {
-        pub use {
-            crate::vk::NV_RAY_TRACING_VALIDATION_NAME as NAME,
-            crate::vk::NV_RAY_TRACING_VALIDATION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ray_tracing_validation";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_cluster_acceleration_structure"]
     pub mod cluster_acceleration_structure {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_CLUSTER_ACCELERATION_STRUCTURE_NAME as NAME,
-            crate::vk::NV_CLUSTER_ACCELERATION_STRUCTURE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cluster_acceleration_structure";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_NV_cluster_acceleration_structure device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -23957,6 +24100,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24020,10 +24170,8 @@ pub mod nv {
     pub mod partitioned_acceleration_structure {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_PARTITIONED_ACCELERATION_STRUCTURE_NAME as NAME,
-            crate::vk::NV_PARTITIONED_ACCELERATION_STRUCTURE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_partitioned_acceleration_structure";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_partitioned_acceleration_structure device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24045,6 +24193,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24106,19 +24261,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_push_constant_bank"]
     pub mod push_constant_bank {
-        pub use {
-            crate::vk::NV_PUSH_CONSTANT_BANK_NAME as NAME,
-            crate::vk::NV_PUSH_CONSTANT_BANK_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_push_constant_bank";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_cooperative_matrix2"]
     pub mod cooperative_matrix2 {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COOPERATIVE_MATRIX2_NAME as NAME,
-            crate::vk::NV_COOPERATIVE_MATRIX2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cooperative_matrix2";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_cooperative_matrix2 instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -24179,19 +24330,15 @@ pub mod nv {
     }
     #[doc = "VK_NV_present_metering"]
     pub mod present_metering {
-        pub use {
-            crate::vk::NV_PRESENT_METERING_NAME as NAME,
-            crate::vk::NV_PRESENT_METERING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_present_metering";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_compute_occupancy_priority"]
     pub mod compute_occupancy_priority {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_COMPUTE_OCCUPANCY_PRIORITY_NAME as NAME,
-            crate::vk::NV_COMPUTE_OCCUPANCY_PRIORITY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_compute_occupancy_priority";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_compute_occupancy_priority device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24213,6 +24360,13 @@ pub mod nv {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24254,10 +24408,8 @@ pub mod nv {
     pub mod internal_handle {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NV_INTERNAL_HANDLE_NAME as NAME,
-            crate::vk::NV_INTERNAL_HANDLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_internal_handle";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_NV_internal_handle instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -24304,9 +24456,7 @@ pub mod nv {
                                 stringify!(get_physical_device_internal_handle_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetPhysicalDeviceInternalHandleNV\0",
-                        );
+                        let cname = c"vkGetPhysicalDeviceInternalHandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_physical_device_internal_handle_nv
@@ -24340,6 +24490,13 @@ pub mod nv {
                 self.handle
             }
         }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
+            }
+        }
         #[derive(Clone)]
         #[doc = "Raw VK_NV_internal_handle device-level function pointers"]
         pub struct DeviceFn {
@@ -24365,8 +24522,7 @@ pub mod nv {
                                 stringify!(get_device_internal_handle_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetDeviceInternalHandleNV\0");
+                        let cname = c"vkGetDeviceInternalHandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_device_internal_handle_nv
@@ -24384,8 +24540,7 @@ pub mod nv {
                                 stringify!(get_queue_internal_handle_nv)
                             ))
                         }
-                        let cname =
-                            CStr::from_bytes_with_nul_unchecked(b"vkGetQueueInternalHandleNV\0");
+                        let cname = c"vkGetQueueInternalHandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_queue_internal_handle_nv
@@ -24403,9 +24558,7 @@ pub mod nv {
                                 stringify!(get_command_buffer_internal_handle_nv)
                             ))
                         }
-                        let cname = CStr::from_bytes_with_nul_unchecked(
-                            b"vkGetCommandBufferInternalHandleNV\0",
-                        );
+                        let cname = c"vkGetCommandBufferInternalHandleNV";
                         let val = _f(cname);
                         if val.is_null() {
                             get_command_buffer_internal_handle_nv
@@ -24419,38 +24572,28 @@ pub mod nv {
     }
     #[doc = "VK_NV_cooperative_matrix_decode_vector"]
     pub mod cooperative_matrix_decode_vector {
-        pub use {
-            crate::vk::NV_COOPERATIVE_MATRIX_DECODE_VECTOR_NAME as NAME,
-            crate::vk::NV_COOPERATIVE_MATRIX_DECODE_VECTOR_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_cooperative_matrix_decode_vector";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_private_data_base_handle"]
     pub mod private_data_base_handle {
-        pub use {
-            crate::vk::NV_PRIVATE_DATA_BASE_HANDLE_NAME as NAME,
-            crate::vk::NV_PRIVATE_DATA_BASE_HANDLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_private_data_base_handle";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_ycbcr_image_mipmaps"]
     pub mod ycbcr_image_mipmaps {
-        pub use {
-            crate::vk::NV_YCBCR_IMAGE_MIPMAPS_NAME as NAME,
-            crate::vk::NV_YCBCR_IMAGE_MIPMAPS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_ycbcr_image_mipmaps";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_video_encode_downsampled_pictures"]
     pub mod video_encode_downsampled_pictures {
-        pub use {
-            crate::vk::NV_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_NAME as NAME,
-            crate::vk::NV_VIDEO_ENCODE_DOWNSAMPLED_PICTURES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_video_encode_downsampled_pictures";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_NV_video_encode_rate_limited_quantization_map"]
     pub mod video_encode_rate_limited_quantization_map {
-        pub use {
-            crate::vk::NV_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_NAME as NAME,
-            crate::vk::NV_VIDEO_ENCODE_RATE_LIMITED_QUANTIZATION_MAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NV_video_encode_rate_limited_quantization_map";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged NVX"]
@@ -24459,10 +24602,8 @@ pub mod nvx {
     pub mod binary_import {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NVX_BINARY_IMPORT_NAME as NAME,
-            crate::vk::NVX_BINARY_IMPORT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NVX_binary_import";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_NVX_binary_import device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24484,6 +24625,13 @@ pub mod nvx {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24604,10 +24752,8 @@ pub mod nvx {
     pub mod image_view_handle {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::NVX_IMAGE_VIEW_HANDLE_NAME as NAME,
-            crate::vk::NVX_IMAGE_VIEW_HANDLE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NVX_image_view_handle";
+        pub const SPEC_VERSION: u32 = 4u32;
         #[doc = "VK_NVX_image_view_handle device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24629,6 +24775,13 @@ pub mod nvx {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24728,10 +24881,8 @@ pub mod nvx {
     }
     #[doc = "VK_NVX_multiview_per_view_attributes"]
     pub mod multiview_per_view_attributes {
-        pub use {
-            crate::vk::NVX_MULTIVIEW_PER_VIEW_ATTRIBUTES_NAME as NAME,
-            crate::vk::NVX_MULTIVIEW_PER_VIEW_ATTRIBUTES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_NVX_multiview_per_view_attributes";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged OHOS"]
@@ -24740,10 +24891,8 @@ pub mod ohos {
     pub mod external_memory {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::OHOS_EXTERNAL_MEMORY_NAME as NAME,
-            crate::vk::OHOS_EXTERNAL_MEMORY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_OHOS_external_memory";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_OHOS_external_memory device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24765,6 +24914,13 @@ pub mod ohos {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24827,10 +24983,8 @@ pub mod ohos {
     pub mod surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::OHOS_SURFACE_NAME as NAME,
-            crate::vk::OHOS_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_OHOS_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_OHOS_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -24893,47 +25047,35 @@ pub mod ohos {
 pub mod qcom {
     #[doc = "VK_QCOM_render_pass_shader_resolve"]
     pub mod render_pass_shader_resolve {
-        pub use {
-            crate::vk::QCOM_RENDER_PASS_SHADER_RESOLVE_NAME as NAME,
-            crate::vk::QCOM_RENDER_PASS_SHADER_RESOLVE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_render_pass_shader_resolve";
+        pub const SPEC_VERSION: u32 = 4u32;
     }
     #[doc = "VK_QCOM_cooperative_matrix_conversion"]
     pub mod cooperative_matrix_conversion {
-        pub use {
-            crate::vk::QCOM_COOPERATIVE_MATRIX_CONVERSION_NAME as NAME,
-            crate::vk::QCOM_COOPERATIVE_MATRIX_CONVERSION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_cooperative_matrix_conversion";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_elapsed_timer_query"]
     pub mod elapsed_timer_query {
-        pub use {
-            crate::vk::QCOM_ELAPSED_TIMER_QUERY_NAME as NAME,
-            crate::vk::QCOM_ELAPSED_TIMER_QUERY_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_elapsed_timer_query";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_render_pass_transform"]
     pub mod render_pass_transform {
-        pub use {
-            crate::vk::QCOM_RENDER_PASS_TRANSFORM_NAME as NAME,
-            crate::vk::QCOM_RENDER_PASS_TRANSFORM_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_render_pass_transform";
+        pub const SPEC_VERSION: u32 = 5u32;
     }
     #[doc = "VK_QCOM_render_pass_store_ops"]
     pub mod render_pass_store_ops {
-        pub use {
-            crate::vk::QCOM_RENDER_PASS_STORE_OPS_NAME as NAME,
-            crate::vk::QCOM_RENDER_PASS_STORE_OPS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_render_pass_store_ops";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_QCOM_queue_perf_hint"]
     pub mod queue_perf_hint {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QCOM_QUEUE_PERF_HINT_NAME as NAME,
-            crate::vk::QCOM_QUEUE_PERF_HINT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_queue_perf_hint";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_QCOM_queue_perf_hint device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -24955,6 +25097,13 @@ pub mod qcom {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -24994,26 +25143,20 @@ pub mod qcom {
     }
     #[doc = "VK_QCOM_image_processing3"]
     pub mod image_processing3 {
-        pub use {
-            crate::vk::QCOM_IMAGE_PROCESSING3_NAME as NAME,
-            crate::vk::QCOM_IMAGE_PROCESSING3_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_image_processing3";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_shader_multiple_wait_queues"]
     pub mod shader_multiple_wait_queues {
-        pub use {
-            crate::vk::QCOM_SHADER_MULTIPLE_WAIT_QUEUES_NAME as NAME,
-            crate::vk::QCOM_SHADER_MULTIPLE_WAIT_QUEUES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_shader_multiple_wait_queues";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_tile_shading"]
     pub mod tile_shading {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QCOM_TILE_SHADING_NAME as NAME,
-            crate::vk::QCOM_TILE_SHADING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_tile_shading";
+        pub const SPEC_VERSION: u32 = 2u32;
         #[doc = "VK_QCOM_tile_shading device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -25035,6 +25178,13 @@ pub mod qcom {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -25112,33 +25262,25 @@ pub mod qcom {
     }
     #[doc = "VK_QCOM_rotated_copy_commands"]
     pub mod rotated_copy_commands {
-        pub use {
-            crate::vk::QCOM_ROTATED_COPY_COMMANDS_NAME as NAME,
-            crate::vk::QCOM_ROTATED_COPY_COMMANDS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_rotated_copy_commands";
+        pub const SPEC_VERSION: u32 = 2u32;
     }
     #[doc = "VK_QCOM_fragment_density_map_offset"]
     pub mod fragment_density_map_offset {
-        pub use {
-            crate::vk::QCOM_FRAGMENT_DENSITY_MAP_OFFSET_NAME as NAME,
-            crate::vk::QCOM_FRAGMENT_DENSITY_MAP_OFFSET_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_fragment_density_map_offset";
+        pub const SPEC_VERSION: u32 = 3u32;
     }
     #[doc = "VK_QCOM_image_processing"]
     pub mod image_processing {
-        pub use {
-            crate::vk::QCOM_IMAGE_PROCESSING_NAME as NAME,
-            crate::vk::QCOM_IMAGE_PROCESSING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_image_processing";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_tile_properties"]
     pub mod tile_properties {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QCOM_TILE_PROPERTIES_NAME as NAME,
-            crate::vk::QCOM_TILE_PROPERTIES_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_tile_properties";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_QCOM_tile_properties device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -25160,6 +25302,13 @@ pub mod qcom {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -25222,54 +25371,40 @@ pub mod qcom {
     }
     #[doc = "VK_QCOM_multiview_per_view_viewports"]
     pub mod multiview_per_view_viewports {
-        pub use {
-            crate::vk::QCOM_MULTIVIEW_PER_VIEW_VIEWPORTS_NAME as NAME,
-            crate::vk::QCOM_MULTIVIEW_PER_VIEW_VIEWPORTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_multiview_per_view_viewports";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_multiview_per_view_render_areas"]
     pub mod multiview_per_view_render_areas {
-        pub use {
-            crate::vk::QCOM_MULTIVIEW_PER_VIEW_RENDER_AREAS_NAME as NAME,
-            crate::vk::QCOM_MULTIVIEW_PER_VIEW_RENDER_AREAS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_multiview_per_view_render_areas";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_image_processing2"]
     pub mod image_processing2 {
-        pub use {
-            crate::vk::QCOM_IMAGE_PROCESSING2_NAME as NAME,
-            crate::vk::QCOM_IMAGE_PROCESSING2_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_image_processing2";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_filter_cubic_weights"]
     pub mod filter_cubic_weights {
-        pub use {
-            crate::vk::QCOM_FILTER_CUBIC_WEIGHTS_NAME as NAME,
-            crate::vk::QCOM_FILTER_CUBIC_WEIGHTS_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_filter_cubic_weights";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_ycbcr_degamma"]
     pub mod ycbcr_degamma {
-        pub use {
-            crate::vk::QCOM_YCBCR_DEGAMMA_NAME as NAME,
-            crate::vk::QCOM_YCBCR_DEGAMMA_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_ycbcr_degamma";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_filter_cubic_clamp"]
     pub mod filter_cubic_clamp {
-        pub use {
-            crate::vk::QCOM_FILTER_CUBIC_CLAMP_NAME as NAME,
-            crate::vk::QCOM_FILTER_CUBIC_CLAMP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_filter_cubic_clamp";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_QCOM_tile_memory_heap"]
     pub mod tile_memory_heap {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QCOM_TILE_MEMORY_HEAP_NAME as NAME,
-            crate::vk::QCOM_TILE_MEMORY_HEAP_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_tile_memory_heap";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_QCOM_tile_memory_heap device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -25291,6 +25426,13 @@ pub mod qcom {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -25330,10 +25472,8 @@ pub mod qcom {
     }
     #[doc = "VK_QCOM_data_graph_model"]
     pub mod data_graph_model {
-        pub use {
-            crate::vk::QCOM_DATA_GRAPH_MODEL_NAME as NAME,
-            crate::vk::QCOM_DATA_GRAPH_MODEL_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QCOM_data_graph_model";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged QNX"]
@@ -25342,10 +25482,8 @@ pub mod qnx {
     pub mod screen_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QNX_SCREEN_SURFACE_NAME as NAME,
-            crate::vk::QNX_SCREEN_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QNX_screen_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_QNX_screen_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -25431,10 +25569,8 @@ pub mod qnx {
     pub mod external_memory_screen_buffer {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::QNX_EXTERNAL_MEMORY_SCREEN_BUFFER_NAME as NAME,
-            crate::vk::QNX_EXTERNAL_MEMORY_SCREEN_BUFFER_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_QNX_external_memory_screen_buffer";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_QNX_external_memory_screen_buffer device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -25456,6 +25592,13 @@ pub mod qnx {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -25499,26 +25642,20 @@ pub mod qnx {
 pub mod sec {
     #[doc = "VK_SEC_amigo_profiling"]
     pub mod amigo_profiling {
-        pub use {
-            crate::vk::SEC_AMIGO_PROFILING_NAME as NAME,
-            crate::vk::SEC_AMIGO_PROFILING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_SEC_amigo_profiling";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_SEC_pipeline_cache_incremental_mode"]
     pub mod pipeline_cache_incremental_mode {
-        pub use {
-            crate::vk::SEC_PIPELINE_CACHE_INCREMENTAL_MODE_NAME as NAME,
-            crate::vk::SEC_PIPELINE_CACHE_INCREMENTAL_MODE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_SEC_pipeline_cache_incremental_mode";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_SEC_ubm_surface"]
     pub mod ubm_surface {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::SEC_UBM_SURFACE_NAME as NAME,
-            crate::vk::SEC_UBM_SURFACE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_SEC_ubm_surface";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_SEC_ubm_surface instance-level functions"]
         #[derive(Clone)]
         pub struct Instance {
@@ -25602,36 +25739,28 @@ pub mod sec {
     }
     #[doc = "VK_SEC_throttle_hint"]
     pub mod throttle_hint {
-        pub use {
-            crate::vk::SEC_THROTTLE_HINT_NAME as NAME,
-            crate::vk::SEC_THROTTLE_HINT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_SEC_throttle_hint";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
 #[doc = "Extensions tagged VALVE"]
 pub mod valve {
     #[doc = "VK_VALVE_mutable_descriptor_type"]
     pub mod mutable_descriptor_type {
-        pub use {
-            crate::vk::VALVE_MUTABLE_DESCRIPTOR_TYPE_NAME as NAME,
-            crate::vk::VALVE_MUTABLE_DESCRIPTOR_TYPE_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_mutable_descriptor_type";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_VALVE_video_encode_rgb_conversion"]
     pub mod video_encode_rgb_conversion {
-        pub use {
-            crate::vk::VALVE_VIDEO_ENCODE_RGB_CONVERSION_NAME as NAME,
-            crate::vk::VALVE_VIDEO_ENCODE_RGB_CONVERSION_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_video_encode_rgb_conversion";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_VALVE_descriptor_set_host_mapping"]
     pub mod descriptor_set_host_mapping {
         use crate::vk::*;
         use core::ffi::*;
-        pub use {
-            crate::vk::VALVE_DESCRIPTOR_SET_HOST_MAPPING_NAME as NAME,
-            crate::vk::VALVE_DESCRIPTOR_SET_HOST_MAPPING_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_descriptor_set_host_mapping";
+        pub const SPEC_VERSION: u32 = 1u32;
         #[doc = "VK_VALVE_descriptor_set_host_mapping device-level functions"]
         #[derive(Clone)]
         pub struct Device {
@@ -25653,6 +25782,13 @@ pub mod valve {
             #[inline]
             pub fn device(&self) -> crate::vk::Device {
                 self.handle
+            }
+        }
+        impl ::core::fmt::Debug for Device {
+            fn fmt(&self, f: &mut ::core::fmt::Formatter<'_>) -> ::core::fmt::Result {
+                f.debug_struct("Device")
+                    .field("handle", &self.handle)
+                    .finish_non_exhaustive()
             }
         }
         #[derive(Clone)]
@@ -25714,23 +25850,17 @@ pub mod valve {
     }
     #[doc = "VK_VALVE_fragment_density_map_layered"]
     pub mod fragment_density_map_layered {
-        pub use {
-            crate::vk::VALVE_FRAGMENT_DENSITY_MAP_LAYERED_NAME as NAME,
-            crate::vk::VALVE_FRAGMENT_DENSITY_MAP_LAYERED_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_fragment_density_map_layered";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_VALVE_shader_mixed_float_dot_product"]
     pub mod shader_mixed_float_dot_product {
-        pub use {
-            crate::vk::VALVE_SHADER_MIXED_FLOAT_DOT_PRODUCT_NAME as NAME,
-            crate::vk::VALVE_SHADER_MIXED_FLOAT_DOT_PRODUCT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_shader_mixed_float_dot_product";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
     #[doc = "VK_VALVE_buffer_device_address_allocation_alignment"]
     pub mod buffer_device_address_allocation_alignment {
-        pub use {
-            crate::vk::VALVE_BUFFER_DEVICE_ADDRESS_ALLOCATION_ALIGNMENT_NAME as NAME,
-            crate::vk::VALVE_BUFFER_DEVICE_ADDRESS_ALLOCATION_ALIGNMENT_SPEC_VERSION as SPEC_VERSION,
-        };
+        pub const NAME: &::core::ffi::CStr = c"VK_VALVE_buffer_device_address_allocation_alignment";
+        pub const SPEC_VERSION: u32 = 1u32;
     }
 }
