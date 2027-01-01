@@ -24,5 +24,5 @@ vk-parse = { version = "0.23", features = ["vkxml-convert"] }
 vkxml = "0.3"
 
 [dependencies.syn]
-version = "2.0"
+version = "3.0"
 features = ["full", "extra-traits"]
