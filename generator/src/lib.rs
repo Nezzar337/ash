@@ -2527,6 +2527,7 @@ struct PreprocessedMember<'a> {
     deprecated: Option<TokenStream>,
 }
 
+#[allow(clippy::too_many_arguments)]
 pub fn generate_struct(
     struct_: &vkxml::Struct,
     provided_by: &ProvidedBy<'_>,
