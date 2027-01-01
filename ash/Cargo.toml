@@ -47,5 +47,3 @@ no-dev-version = true
 all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
 
-[hints]
-mostly-unused = true
