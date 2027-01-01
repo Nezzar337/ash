@@ -2804,15 +2804,15 @@ pub mod ext {
         #[derive(Clone)]
         #[doc = "Raw VK_EXT_transform_feedback device-level function pointers"]
         pub struct DeviceFn {
-            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_bind_transform_feedback_buffers_ext: PFN_vkCmdBindTransformFeedbackBuffersEXT,
-            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_begin_transform_feedback_ext: PFN_vkCmdBeginTransformFeedbackEXT,
-            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_end_transform_feedback_ext: PFN_vkCmdEndTransformFeedbackEXT,
             pub cmd_begin_query_indexed_ext: PFN_vkCmdBeginQueryIndexedEXT,
             pub cmd_end_query_indexed_ext: PFN_vkCmdEndQueryIndexedEXT,
-            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-buffer-commands>"]
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_draw_indirect_byte_count_ext: PFN_vkCmdDrawIndirectByteCountEXT,
         }
         unsafe impl Send for DeviceFn {}
@@ -8264,6 +8264,7 @@ pub mod ext {
             pub cmd_set_color_blend_equation_ext: PFN_vkCmdSetColorBlendEquationEXT,
             pub cmd_set_color_write_mask_ext: PFN_vkCmdSetColorWriteMaskEXT,
             pub cmd_set_tessellation_domain_origin_ext: PFN_vkCmdSetTessellationDomainOriginEXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_set_rasterization_stream_ext: PFN_vkCmdSetRasterizationStreamEXT,
             pub cmd_set_conservative_rasterization_mode_ext:
                 PFN_vkCmdSetConservativeRasterizationModeEXT,
@@ -9057,6 +9058,7 @@ pub mod ext {
             pub cmd_set_color_blend_enable_ext: PFN_vkCmdSetColorBlendEnableEXT,
             pub cmd_set_color_blend_equation_ext: PFN_vkCmdSetColorBlendEquationEXT,
             pub cmd_set_color_write_mask_ext: PFN_vkCmdSetColorWriteMaskEXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_set_rasterization_stream_ext: PFN_vkCmdSetRasterizationStreamEXT,
             pub cmd_set_conservative_rasterization_mode_ext:
                 PFN_vkCmdSetConservativeRasterizationModeEXT,
@@ -18597,9 +18599,13 @@ pub mod khr {
             pub cmd_draw_indirect_count2_khr: PFN_vkCmdDrawIndirectCount2KHR,
             pub cmd_draw_indexed_indirect_count2_khr: PFN_vkCmdDrawIndexedIndirectCount2KHR,
             pub cmd_begin_conditional_rendering2_ext: PFN_vkCmdBeginConditionalRendering2EXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_bind_transform_feedback_buffers2_ext: PFN_vkCmdBindTransformFeedbackBuffers2EXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_begin_transform_feedback2_ext: PFN_vkCmdBeginTransformFeedback2EXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_end_transform_feedback2_ext: PFN_vkCmdEndTransformFeedback2EXT,
+            #[doc = "Deprecated: <https://docs.vulkan.org/spec/latest/appendices/legacy.html#legacy-transform-feedback>"]
             pub cmd_draw_indirect_byte_count2_ext: PFN_vkCmdDrawIndirectByteCount2EXT,
             pub cmd_draw_mesh_tasks_indirect2_ext: PFN_vkCmdDrawMeshTasksIndirect2EXT,
             pub cmd_draw_mesh_tasks_indirect_count2_ext: PFN_vkCmdDrawMeshTasksIndirectCount2EXT,

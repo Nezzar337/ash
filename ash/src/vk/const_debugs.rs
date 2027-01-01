@@ -2369,6 +2369,7 @@ impl fmt::Debug for DriverId {
             Self::MOMOTEN => Some("MOMOTEN"),
             Self::AURORA_BOREALIS => Some("AURORA_BOREALIS"),
             Self::MESA_DORAJI => Some("MESA_DORAJI"),
+            Self::MESA_ETNAVK => Some("MESA_ETNAVK"),
             _ => None,
         };
         if let Some(x) = name {
