@@ -46,6 +46,7 @@ pub mod ray_tracing_pipeline;
 pub mod sampler_ycbcr_conversion;
 pub mod surface;
 pub mod swapchain;
+pub mod swapchain_maintenance1;
 pub mod synchronization2;
 pub mod timeline_semaphore;
 pub mod video_decode_queue;
