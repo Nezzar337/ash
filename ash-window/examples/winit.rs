@@ -111,9 +111,9 @@ fn main() -> Result<(), Box<dyn Error>> {
         let surface_fn = ash::khr::surface::Instance::load(&entry, &instance);
 
         let mut app = App {
-            entry: entry,
-            instance: instance,
-            surface_fn: surface_fn,
+            entry,
+            instance,
+            surface_fn,
             window: None,
             surface: None,
         };

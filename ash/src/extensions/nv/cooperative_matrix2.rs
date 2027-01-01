@@ -6,7 +6,6 @@ use core::mem;
 use core::ptr;
 
 impl crate::nv::cooperative_matrix2::Instance {
-
     /// Retrieve the number of elements to pass to [`get_physical_device_cooperative_matrix_flexible_dimensions_properties()`][Self::get_physical_device_cooperative_matrix_flexible_dimensions_properties()]
     #[inline]
     pub unsafe fn get_physical_device_cooperative_matrix_flexible_dimensions_properties_len(
