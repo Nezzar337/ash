@@ -16,7 +16,7 @@ categories = [
     "rendering::graphics-api"
 ]
 edition = "2021"
-rust-version = "1.83.0"
+rust-version = "1.88.0"
 
 [dependencies]
 ash = { package = "ash_zeo", path = "../ash", version = "0.38", default-features = false, features = ["std"] }
