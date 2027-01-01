@@ -257,8 +257,9 @@ where
     loop {
         let mut count = N::default();
         f(&mut count, ptr::null_mut()).result()?;
-        let mut data =
-            Vec::with_capacity(count.try_into().expect("`N` failed to convert to `usize`"));
+        let mut data = Vec::new();
+        data.try_reserve(count.try_into().expect("`N` failed to convert to `usize`"))
+            .map_err(|_| vk::Result::ERROR_OUT_OF_HOST_MEMORY)?;
 
         let err_code = f(&mut count, data.as_mut_ptr());
         if err_code != vk::Result::INCOMPLETE {
@@ -286,7 +287,9 @@ where
 pub(crate) unsafe fn read_into_uninitialized_binary_vector(
     mut f: impl FnMut(&mut usize, *mut ffi::c_void) -> vk::Result,
 ) -> VkResult<Vec<u8>> {
-    let mut data = Vec::<u8>::with_capacity(4096);
+    let mut data = Vec::<u8>::new();
+    data.try_reserve(4096)
+        .map_err(|_| vk::Result::ERROR_OUT_OF_HOST_MEMORY)?;
     let mut count = data.capacity();
     let mut err_code = f(&mut count, data.as_mut_ptr().cast());
     if err_code == vk::Result::ERROR_NOT_ENOUGH_SPACE_KHR {
@@ -294,7 +297,8 @@ pub(crate) unsafe fn read_into_uninitialized_binary_vector(
             count > data.capacity(),
             "Implementation should have updated the value to be higher than the initial request"
         );
-        data.reserve(count);
+        data.try_reserve(count)
+            .map_err(|_| vk::Result::ERROR_OUT_OF_HOST_MEMORY)?;
         err_code = f(&mut count, data.as_mut_ptr().cast());
         debug_assert_ne!(
             err_code,
