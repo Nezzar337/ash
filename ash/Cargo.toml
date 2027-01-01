@@ -19,7 +19,7 @@ categories = [
     "rendering::graphics-api"
 ]
 edition = "2021"
-rust-version = "1.83.0"
+rust-version = "1.88.0"
 
 [lib]
 name = "ash"
